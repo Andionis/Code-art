@@ -1,12 +1,12 @@
 // Lyric video «Ansiedad» (Fuerza Regida). Pedido del creador para este video:
 // - el fondo a color y en su formato (horizontal, sin recortar): ocupa la franja FY..FY+FH del lienzo, y el render
 //   final se recorta a esa franja (1080 × 806);
-// - sin destellos ni latidos; la letra en blanco, sin color, con otro estilo: minúsculas, Figtree Medium, espaciada,
-//   una palabra por pantalla que entra subiendo y se desvanece.
+// - sin destellos ni latidos; la letra como la imagen que mandó: Anton, mayúsculas, gris claro, sin brillo,
+//   una sola línea de 3 palabras o más.
 // El fondo, en bucle de ida y vuelta al 0,75. Al final, la letra se va y la música sigue mientras todo se funde a negro.
 import * as k from "#kit";
 import { v } from "#voz";
-import { loadImage } from "@napi-rs/canvas";
+import { loadImage, GlobalFonts } from "@napi-rs/canvas";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 export const desde = 0;
@@ -40,40 +40,38 @@ function fondo(g, t) {
   g.fillStyle = s; g.fillRect(0, FY, FW, FH);
 }
 
-// --- la letra: una palabra por pantalla, en minúsculas, blanca
-const TAM = 64, Y = FY + FH - 150;
-const fuente = `500 ${TAM}px Figtree`;
-const ESP = 6; // espacio entre letras
+// --- la letra: Anton (gruesa y estrecha), en mayúsculas, gris claro y sin brillo; una sola línea de 3 palabras o más
+GlobalFonts.registerFromPath(new URL("letra/Anton-Regular.ttf", raiz).pathname, "Anton");
+const GRIS = "#d4d4d6", TAM0 = 120, MAXW = 960, Y = FY + FH * 0.6;
+const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
-function anchoCon(g, s) {
-  let w = 0;
-  for (const c of s) w += g.measureText(c).width + ESP;
-  return w - ESP;
+// los trozos: cada frase, en grupos de 3 palabras (si sobran 1 o 2, van con el último grupo)
+const trozos = [];
+for (const f of v.frases) {
+  const ws = v.palabras.filter((w) => w.frase === f.n);
+  const n = Math.max(1, Math.floor(ws.length / 3));
+  for (let j = 0, i0 = 0; j < n; j++) {
+    const c = Math.ceil((ws.length - i0) / (n - j));
+    const ps = ws.slice(i0, i0 + c); i0 += c;
+    trozos.push({ texto: ps.map((w) => limpia(w.texto)).join(" "), inicio: ps[0].inicio, fin: ps[ps.length - 1].fin });
+  }
 }
-function escribe(g, s, x, y) {
-  let cx = x - anchoCon(g, s) / 2;
-  for (const c of s) { g.fillText(c, cx, y); cx += g.measureText(c).width + ESP; }
-}
-
-const palabras = v.palabras.map((w) => ({ w, texto: w.texto.replace(/[.,:"]/g, "").toLowerCase() }));
 
 function letra(g, t) {
-  g.font = fuente; g.textAlign = "left"; g.textBaseline = "alphabetic";
-  palabras.forEach((p, i) => {
-    const sig = palabras[i + 1];
-    const a = p.w.inicio - 0.08;
-    // se queda hasta la siguiente palabra (o, si hay un silencio largo, hasta 0,6 s después de cantarla)
-    const z = sig ? Math.min(sig.w.inicio - 0.08, Math.max(p.w.fin + 0.6, a + 0.5)) : FUNDE + 0.6;
-    if (t < a || t > z + 0.18) return;
-    const ent = k.suave(k.tramo(t, a, a + 0.22));
-    const sal = 1 - k.suave(k.tramo(t, z, z + 0.18));
-    const al = ent * sal;
-    if (al <= 0) return;
+  trozos.forEach((tr, i) => {
+    const sig = trozos[i + 1];
+    const a = tr.inicio - 0.1;
+    const z = sig ? Math.min(sig.inicio - 0.1, Math.max(tr.fin + 0.8, a + 0.8)) : FUNDE + 0.4;
+    if (t < a || t > z + 0.15) return;
+    const ent = k.suave(k.tramo(t, a, a + 0.12)), sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
+    if (ent * sal <= 0) return;
+    let tam = TAM0; g.font = `${tam}px Anton`;
+    while (g.measureText(tr.texto).width > MAXW && tam > 60) { tam -= 4; g.font = `${tam}px Anton`; }
     g.save();
-    g.globalAlpha = al;
-    g.shadowColor = "rgba(0,0,0,0.75)"; g.shadowBlur = 14; g.shadowOffsetY = 3;
-    g.fillStyle = "#ffffff";
-    escribe(g, p.texto, 540, Y + 18 * (1 - ent));
+    g.globalAlpha = ent * sal;
+    g.textAlign = "center"; g.textBaseline = "middle";
+    g.fillStyle = GRIS;
+    g.fillText(tr.texto, 540, Y);
     g.restore();
   });
 }
