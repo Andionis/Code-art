@@ -1,0 +1,60 @@
+{
+  "titulo": "Lyric video lyric-ansiedad-fuerza-regida",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Otra vez otra en mi cama, qué puta ansiedad",
+      "clave": "cama"
+    },
+    {
+      "texto": "Suena el timbre y tú en mi celular",
+      "clave": "timbre"
+    },
+    {
+      "texto": "Vieras qué agüite me da contestar",
+      "clave": "aguite"
+    },
+    {
+      "texto": "Tú no me entiendes ni me entenderás",
+      "clave": "entiendes"
+    },
+    {
+      "texto": "Otra vez con pleitos, deja de pelear",
+      "clave": "pleitos"
+    },
+    {
+      "texto": "Todo lo que hago es por ti nomás",
+      "clave": "ti"
+    },
+    {
+      "texto": "Sabes que te amo, tú eres la especial",
+      "clave": "amo"
+    },
+    {
+      "texto": "Las otras capillas pa' un rato nomás",
+      "clave": "capillas"
+    },
+    {
+      "texto": "Pero entiéndeme, mija",
+      "clave": "entiendeme"
+    },
+    {
+      "texto": "Es la vida de artista",
+      "clave": "artista"
+    },
+    {
+      "texto": "Me la navego entre loquera, desvergue de güeras",
+      "clave": "navego"
+    },
+    {
+      "texto": "Y nomás la ansiedad no se va",
+      "clave": "ansiedad"
+    }
+  ],
+  "lyric": {
+    "bn": true,
+    "funde": 47,
+    "marca": false
+  }
+}

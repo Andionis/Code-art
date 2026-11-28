@@ -1,0 +1,673 @@
+{
+  "firma": "cancion",
+  "duracion": 48.3,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Otra vez otra en mi cama, qué puta ansiedad",
+      "clave": "cama",
+      "inicio": 6.82,
+      "fin": 10.74
+    },
+    {
+      "n": 2,
+      "texto": "Suena el timbre y tú en mi celular",
+      "clave": "timbre",
+      "inicio": 11.28,
+      "fin": 13.88
+    },
+    {
+      "n": 3,
+      "texto": "Vieras qué agüite me da contestar",
+      "clave": "aguite",
+      "inicio": 14.56,
+      "fin": 17.38
+    },
+    {
+      "n": 4,
+      "texto": "Tú no me entiendes ni me entenderás",
+      "clave": "entiendes",
+      "inicio": 17.94,
+      "fin": 20.58
+    },
+    {
+      "n": 5,
+      "texto": "Otra vez con pleitos, deja de pelear",
+      "clave": "pleitos",
+      "inicio": 21.02,
+      "fin": 24.08
+    },
+    {
+      "n": 6,
+      "texto": "Todo lo que hago es por ti nomás",
+      "clave": "ti",
+      "inicio": 24.7,
+      "fin": 27.48
+    },
+    {
+      "n": 7,
+      "texto": "Sabes que te amo, tú eres la especial",
+      "clave": "amo",
+      "inicio": 28.02,
+      "fin": 30.84
+    },
+    {
+      "n": 8,
+      "texto": "Las otras capillas pa' un rato nomás",
+      "clave": "capillas",
+      "inicio": 31.38,
+      "fin": 33.94
+    },
+    {
+      "n": 9,
+      "texto": "Pero entiéndeme, mija",
+      "clave": "entiendeme",
+      "inicio": 34.18,
+      "fin": 35.88
+    },
+    {
+      "n": 10,
+      "texto": "Es la vida de artista",
+      "clave": "artista",
+      "inicio": 38.1,
+      "fin": 39.8
+    },
+    {
+      "n": 11,
+      "texto": "Me la navego entre loquera, desvergue de güeras",
+      "clave": "navego",
+      "inicio": 40.5,
+      "fin": 43.327
+    },
+    {
+      "n": 12,
+      "texto": "Y nomás la ansiedad no se va",
+      "clave": "ansiedad",
+      "inicio": 43.327,
+      "fin": 46.46
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Otra",
+      "inicio": 6.82,
+      "fin": 7.52,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vez",
+      "inicio": 7.58,
+      "fin": 7.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "otra",
+      "inicio": 7.9,
+      "fin": 8.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 8.22,
+      "fin": 8.3,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 8.32,
+      "fin": 8.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cama,",
+      "inicio": 8.56,
+      "fin": 9.1,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "qué",
+      "inicio": 9.24,
+      "fin": 9.38,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "puta",
+      "inicio": 9.54,
+      "fin": 9.86,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ansiedad",
+      "inicio": 9.9,
+      "fin": 10.74,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Suena",
+      "inicio": 11.28,
+      "fin": 11.58,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 11.64,
+      "fin": 11.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "timbre",
+      "inicio": 11.86,
+      "fin": 12.42,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 12.44,
+      "fin": 12.52,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 12.6,
+      "fin": 12.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 12.72,
+      "fin": 12.82,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 12.86,
+      "fin": 13,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "celular",
+      "inicio": 13.1,
+      "fin": 13.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Vieras",
+      "inicio": 14.56,
+      "fin": 15.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 15.079,
+      "fin": 15.16,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "agüite",
+      "inicio": 15.219,
+      "fin": 15.9,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "me",
+      "inicio": 15.96,
+      "fin": 16.08,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "da",
+      "inicio": 16.12,
+      "fin": 16.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "contestar",
+      "inicio": 16.38,
+      "fin": 17.38,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Tú",
+      "inicio": 17.94,
+      "fin": 18.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 18.18,
+      "fin": 18.36,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 18.4,
+      "fin": 18.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "entiendes",
+      "inicio": 18.52,
+      "fin": 19.28,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "ni",
+      "inicio": 19.34,
+      "fin": 19.46,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 19.52,
+      "fin": 19.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "entenderás",
+      "inicio": 19.62,
+      "fin": 20.58,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Otra",
+      "inicio": 21.02,
+      "fin": 21.48,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "vez",
+      "inicio": 21.54,
+      "fin": 21.74,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 21.82,
+      "fin": 22.02,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pleitos,",
+      "inicio": 22.08,
+      "fin": 22.66,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "deja",
+      "inicio": 22.72,
+      "fin": 23.14,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 23.2,
+      "fin": 23.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pelear",
+      "inicio": 23.42,
+      "fin": 24.08,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Todo",
+      "inicio": 24.7,
+      "fin": 24.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.94,
+      "fin": 25.06,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 25.16,
+      "fin": 25.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hago",
+      "inicio": 25.34,
+      "fin": 25.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 26.06,
+      "fin": 26.22,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 26.3,
+      "fin": 26.42,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ti",
+      "inicio": 26.6,
+      "fin": 26.7,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "nomás",
+      "inicio": 26.76,
+      "fin": 27.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Sabes",
+      "inicio": 28.02,
+      "fin": 28.3,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 28.36,
+      "fin": 28.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 28.58,
+      "fin": 28.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "amo,",
+      "inicio": 28.82,
+      "fin": 29.28,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "tú",
+      "inicio": 29.42,
+      "fin": 29.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "eres",
+      "inicio": 29.56,
+      "fin": 29.8,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 29.86,
+      "fin": 29.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "especial",
+      "inicio": 30,
+      "fin": 30.84,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Las",
+      "inicio": 31.38,
+      "fin": 31.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "otras",
+      "inicio": 31.58,
+      "fin": 31.9,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "capillas",
+      "inicio": 31.98,
+      "fin": 32.72,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "pa'",
+      "inicio": 32.78,
+      "fin": 32.86,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 32.92,
+      "fin": 33,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "rato",
+      "inicio": 33.06,
+      "fin": 33.48,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "nomás",
+      "inicio": 33.54,
+      "fin": 33.94,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 34.18,
+      "fin": 34.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "entiéndeme,",
+      "inicio": 34.32,
+      "fin": 34.92,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "mija",
+      "inicio": 35.08,
+      "fin": 35.88,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Es",
+      "inicio": 38.1,
+      "fin": 38.22,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 38.26,
+      "fin": 38.34,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "vida",
+      "inicio": 38.4,
+      "fin": 38.58,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 38.6,
+      "fin": 38.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "artista",
+      "inicio": 38.7,
+      "fin": 39.8,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Me",
+      "inicio": 40.5,
+      "fin": 40.62,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 40.66,
+      "fin": 40.8,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "navego",
+      "inicio": 40.88,
+      "fin": 41.26,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "entre",
+      "inicio": 41.3,
+      "fin": 41.54,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "loquera,",
+      "inicio": 41.6,
+      "fin": 42.038,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "desvergue",
+      "inicio": 42.14,
+      "fin": 42.62,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 42.68,
+      "fin": 42.82,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "güeras",
+      "inicio": 42.88,
+      "fin": 43.327,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 43.327,
+      "fin": 43.407,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "nomás",
+      "inicio": 43.42,
+      "fin": 43.78,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 44,
+      "fin": 44.1,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "ansiedad",
+      "inicio": 44.14,
+      "fin": 44.96,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "no",
+      "inicio": 45.68,
+      "fin": 45.96,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 46.06,
+      "fin": 46.22,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 46.28,
+      "fin": 46.46,
+      "frase": 12,
+      "clave": false
+    }
+  ]
+}
