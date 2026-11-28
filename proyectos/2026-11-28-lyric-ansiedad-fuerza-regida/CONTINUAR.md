@@ -33,3 +33,5 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Fondo: la grabación de pantalla (horizontal, 11,8 s), sin el final casi negro (0–10,8 s), recortada en vertical siguiendo al artista (centros 0,68 / 0,55 / 0,5, cortes 2,97 y 6,3 s), aclarada (eq gamma 1,8); en ida y vuelta al 0,75 (plano de Certero).
 - Mismo estilo: sin marca, sin latidos, una palabra por pantalla. Final: tras «no se va» la letra se va y la música sigue y se desvanece (47 → 48,3).
 - [x] Borrador v1: revisar/Ansiedad Fuerza Regida v1 (borrador).mp4
+- [x] Borrador v2 (lo pidió): fondo a color y en su formato, sin recortar (render 1080×1920 con el video en la franja y=556..1362, luego ffmpeg crop=1080:806:0:556 → video horizontal 1080×806); sin destellos (quitado el fogonazo del plano y el fotograma blanco 190 del fondo, que venía del corte del original); letra blanca, minúsculas, Figtree Medium espaciada, una palabra por pantalla. Plano propio en video/planos/01-letra.js.
+  Para el final: render sin --borrador, el mismo crop y luego --poner-audio.
