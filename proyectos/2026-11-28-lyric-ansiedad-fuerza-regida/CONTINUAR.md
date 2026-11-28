@@ -37,3 +37,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
   Para el final: render sin --borrador, el mismo crop y luego --poner-audio.
 - [x] Borrador v3: letra como la imagen que mandó (Anton, en letra/ del proyecto; mayúsculas, gris #d4d4d6, sin brillo), una línea de 3 palabras o más (grupos de 3 por frase).
 - [x] Borrador v4: letra como la foto (Sofia Sans Extra Condensed Black, en letra/ del proyecto, gris #d0d0d2, esquinas algo redondeadas con un trazo fino), 60 px, una línea de 3+ palabras que salen palabra a palabra con la música.
+- [x] Aprobado v4. Final a 60 fps, 1080×806 (formato del fondo): salida/2026-11-28-lyric-ansiedad-fuerza-regida/Fuerza Regida - Ansiedad (letra).mp4. Guardado como plantilla en plantillas.md («Lyric video estilo Ansiedad»).
