@@ -10,7 +10,11 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - Escena 1 v1, corregida: «No quiero marca de agua» (en todos), «que el video termine en el último fragmento del comienzo» (acaba en la cucharita de cerca con 1.000.000.000 t) y «que diga sígueme al final con un botón»: cierre de la voz «Sígueme para más.» y botón «Seguir» que se aprieta.
 
+- Borrador completo v1 enseñado (revisar/completo v1 (borrador).mp4). Miniatura: portada 1 → salida/.../flyer.jpg; descripciones hechas.
+
 ## Pendiente del creador
+
+- Aprobar el borrador completo v1.
 
 -
 
@@ -26,7 +30,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 3 (el átomo y el estadio, -29.2): aprobada en v1
   - [x] escena 4 (los neutrones y las canicas, -40.6): aprobada en v1
   - [x] escena 5 (las comparaciones, -53.8): aprobada en v1
-  - [ ] escena 6 (remate y cierre, -62)
+  - [x] escena 6 (remate y cierre, -61.44): hecha; va en el borrador completo
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
