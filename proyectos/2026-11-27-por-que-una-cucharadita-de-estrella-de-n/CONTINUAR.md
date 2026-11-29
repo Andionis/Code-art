@@ -25,7 +25,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 2 (la estrella, -20.2): aprobada en v1
   - [x] escena 3 (el átomo y el estadio, -29.2): aprobada en v1
   - [x] escena 4 (los neutrones y las canicas, -40.6): aprobada en v1
-  - [ ] escena 5 (las comparaciones, -53.4)
+  - [x] escena 5 (las comparaciones, -53.8): aprobada en v1
   - [ ] escena 6 (remate y cierre, -62)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)

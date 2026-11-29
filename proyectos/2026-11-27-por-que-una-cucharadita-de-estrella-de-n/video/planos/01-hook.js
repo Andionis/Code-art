@@ -55,7 +55,7 @@ const az = k.azar(77);
 const motas = Array.from({ length: 40 }, () => ({ t0: az() * 3, dx: (az() - 0.5) * 90, v: 60 + az() * 80, s: 10 + az() * 22 }));
 const polvo = Array.from({ length: 50 }, () => ({ a: -Math.PI * az(), v: 200 + az() * 500, s: 30 + az() * 60 }));
 
-export function dibuja(g, t) {
+export function dibuja(g, t, o = {}) {
   const a = angulo(t), z = zoom(t);
   const P = t < Ti ? [P0[0], cayendo(t).y] : enPlato(a);
   // el golpe sacude la imagen un instante
@@ -96,5 +96,5 @@ export function dibuja(g, t) {
   g.restore();
   // la cifra: corre en «mil millones» y para en «toneladas»
   const cuenta = entra(tr(t, Tmil - 0.1, Tton + 0.1)), al = tr(t, Tmil - 0.3, Tmil);
-  if (al > 0) k.pastilla(g, 540, 1235, k.fmt(Math.round(1e9 * cuenta)), "t", "170,205,255", al, 104);
+  if (al > 0 && !o.sinCifra) k.pastilla(g, 540, 1235, k.fmt(Math.round(1e9 * cuenta)), "t", "170,205,255", al, 104);
 }
