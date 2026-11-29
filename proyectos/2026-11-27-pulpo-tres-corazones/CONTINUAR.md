@@ -26,7 +26,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 2: la sangre azul (hasta 10,8 s)
   - [x] escena 3: las branquias y la manguera (hasta 19,35 s)
   - [x] escena 4: los corazones y nadar (hasta 32,75 s)
-  - [ ] escena 5: caminar (hasta 37,0 s)
+  - [x] escena 5: caminar (hasta 37,0 s)
   - [ ] escena 6: el remate y el cierre, con el botón SÍGUEME (hasta el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
