@@ -331,9 +331,9 @@ export function pulpo(g, c, t, o) {
   const hasta = S.brazos ?? 1;
   if (hasta > 0.02) for (const p of V.brazos) trazo(g, p, f, alS * (S.salida ?? 1), 7, hasta);
   // los tres corazones
-  const alC = L.al ?? 1;
-  corazon(g, ANAT.corB[0][0], ANAT.corB[0][1], 34, L.b[0], L.on[0], alC);
-  corazon(g, ANAT.corB[1][0], ANAT.corB[1][1], 34, L.b[1], L.on[1], alC);
-  corazon(g, ANAT.corG[0], ANAT.corG[1], 62, L.b[2], L.on[2], alC);
+  const alC = Array.isArray(L.al) ? L.al : [L.al ?? 1, L.al ?? 1, L.al ?? 1];
+  corazon(g, ANAT.corB[0][0], ANAT.corB[0][1], 34, L.b[0], L.on[0], alC[0]);
+  corazon(g, ANAT.corB[1][0], ANAT.corB[1][1], 34, L.b[1], L.on[1], alC[1]);
+  corazon(g, ANAT.corG[0], ANAT.corG[1], 62, L.b[2], L.on[2], alC[2]);
   g.restore();
 }
