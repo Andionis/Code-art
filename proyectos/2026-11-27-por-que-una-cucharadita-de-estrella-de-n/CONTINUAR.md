@@ -14,7 +14,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pendiente del creador
 
-- Aprobar el borrador completo v1.
+- Nada: entregado. Falta solo su visto bueno a lo aprendido.
 
 -
 
@@ -31,9 +31,9 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 4 (los neutrones y las canicas, -40.6): aprobada en v1
   - [x] escena 5 (las comparaciones, -53.8): aprobada en v1
   - [x] escena 6 (remate y cierre, -61.44): hecha; va en el borrador completo
-- [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
+- [x] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
-- [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
+- [x] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
       propuesto
 
 ## Para seguir en un chat nuevo

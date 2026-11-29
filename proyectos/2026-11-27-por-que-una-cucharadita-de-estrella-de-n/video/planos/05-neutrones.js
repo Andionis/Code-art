@@ -60,6 +60,8 @@ export function dibuja(g, t) {
     }
     return;
   }
+  // el brillo azul de cada núcleo se apaga poco a poco mientras se juntan (sin salto al empezar)
+  for (const a of ATS) { const [x, y] = centroAt(a.i, a.j, t); k.brillo(g, x, y, RN * 5, "azul", 0.35 * (1 - tr(u, 0, 0.5))); }
   // las bolitas se juntan hasta llenar la pantalla, y siguen apretadas, temblando
   const aprieta = su(tr(t, Tpeg - 0.1, Tcan - 0.4));
   for (const s of ASIG) {
