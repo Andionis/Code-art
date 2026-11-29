@@ -19,7 +19,7 @@ export const momentos = { llega: Tpul, tres: Ttres, detiene: Tdet, nada: Tnada }
 const camY = claves([[0, -900], [Tpul + 0.25, 230], [Tuno, 210], [Tuno + 0.7, 40], [Tnada, 40], [Tnada + 0.7, -230]]);
 const camS = claves([[0, 0.42], [Tpul + 0.25, 1.0], [Tuno, 1.02], [Tuno + 0.7, 1.45], [Tnada, 1.45], [Tnada + 0.7, 1.05]]);
 const azC = k.azar(91);
-const CHORRO = Array.from({ length: 40 }, () => ({ d: azC() * 0.3, x: (azC() - 0.5) * 220, v: 250 + azC() * 450, r: 8 + azC() * 26 }));
+const CHORRO = Array.from({ length: 40 }, () => ({ d: azC() * 0.2, x: (azC() - 0.5) * 220, v: 250 + azC() * 450, r: 8 + azC() * 26 }));
 const paraG = (t) => su(tr(t, Tdet - 0.05, Tdet + 0.35));
 const fase = integra((t) => 70 * (1 - 0.7 * paraG(t)), 8);
 
@@ -39,7 +39,7 @@ export function dibuja(g, t) {
   // el chorro de agua que lo empuja: burbujas que salen por debajo del manto
   // el chorro de agua que lo empuja: burbujas que salen por debajo del manto y se quedan atrás
   for (const q of CHORRO) {
-    const sp = tr(t, Tnada + q.d, Tnada + q.d + 0.7);
+    const sp = tr(t, Tnada + q.d, Tnada + q.d + 0.5);
     if (sp <= 0 || sp >= 1) continue;
     const wy = 200 - 330 * k.entra(tr(Tnada + q.d, Tnada, Tnada + 0.65)) + 40 + q.v * k.entra(sp);
     const x = 540 + (q.x * (1 + 1.5 * sp) - c.x) * c.s, y = 960 + (wy - c.y) * c.s, r = q.r * c.s;
