@@ -91,7 +91,7 @@ function suelo(g, c, t, yS) {
   g.lineTo(1080, 1920); g.lineTo(0, 1920); g.closePath(); g.fill();
   // la luz del agua sobre la arena
   g.save(); g.beginPath(); g.rect(0, sy, 1080, 1920); g.clip();
-  g.globalCompositeOperation = "screen"; g.globalAlpha = 0.32;
+  g.globalCompositeOperation = "screen"; g.globalAlpha = 0.18;
   g.drawImage(k.causticas, -300 - ((c.x * c.s * 0.8) % 600) + 30 * Math.sin(t * 0.7), sy - 100, 1800, 1400);
   g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.3; g.drawImage(k.manchas, -200 - ((c.x * c.s) % 400), sy, 1600, 1600);
   g.restore();
