@@ -36,3 +36,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v2 (lo pidió): 1080×806 (4:3) como Ansiedad; fondo recortado crop=1170:873:0:180 de las tomas unidas (fondo/fondo-43.mp4), formato.json y=556.
 - [x] Aprobado v2. Final 60 fps 1080×806: salida/2026-11-30-lyric-lambo/El Lambo (letra).mp4
 - [x] Audio cambiado por el mp3 en calidad (audio/cancion-hq.mp3): mismo tramo = 187,478 s del mp3 (grabación + 182,328 s), funde 35,95 relativo. Final rehecho.
+- [x] Lo pidió: «que empiece con desvanecido» → sobre el final: fade de imagen desde negro 0,8 s y de audio 0,3 s (ffmpeg, crf 14).
