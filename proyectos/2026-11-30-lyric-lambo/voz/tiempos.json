@@ -1,0 +1,813 @@
+{
+  "firma": "cancion",
+  "duracion": 36.75,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "El Lambo quiero que lo guíe'",
+      "clave": "quiero",
+      "inicio": 0.18,
+      "fin": 1.36
+    },
+    {
+      "n": 2,
+      "texto": "Diamante' en mi Rolex Chandelier",
+      "clave": "chandelier",
+      "inicio": 2.16,
+      "fin": 3.7
+    },
+    {
+      "n": 3,
+      "texto": "Glock en oro peine clear",
+      "clave": "glock",
+      "inicio": 4.8,
+      "fin": 6.36
+    },
+    {
+      "n": 4,
+      "texto": "Cuando quiere bxcho, me mira y se ríe",
+      "clave": "cuando",
+      "inicio": 6.56,
+      "fin": 8.22
+    },
+    {
+      "n": 5,
+      "texto": "Bellaqueando casi me vengo",
+      "clave": "bellaqueando",
+      "inicio": 8.82,
+      "fin": 10.84
+    },
+    {
+      "n": 6,
+      "texto": "¿Cómo te pierdo si no te tengo?",
+      "clave": "pierdo",
+      "inicio": 11,
+      "fin": 13.12
+    },
+    {
+      "n": 7,
+      "texto": "Mami, te pongo el de'o en el cxlo",
+      "clave": "pongo",
+      "inicio": 13.3,
+      "fin": 15.36
+    },
+    {
+      "n": 8,
+      "texto": "Mientra' te lo meto yo y te estrangulo",
+      "clave": "estrangulo",
+      "inicio": 15.42,
+      "fin": 17.68
+    },
+    {
+      "n": 9,
+      "texto": "Tu txtito en mi boca mojá'",
+      "clave": "txtito",
+      "inicio": 18.56,
+      "fin": 20.307
+    },
+    {
+      "n": 10,
+      "texto": "Otra perquito como Nicky Jam",
+      "clave": "perquito",
+      "inicio": 20.72,
+      "fin": 22.82
+    },
+    {
+      "n": 11,
+      "texto": "Bing bong, bing bong, como Yai",
+      "clave": "bing",
+      "inicio": 23.14,
+      "fin": 25.12
+    },
+    {
+      "n": 12,
+      "texto": "Pxrra, pxrra, como Lil Naay",
+      "clave": "pxrra",
+      "inicio": 25.18,
+      "fin": 26.988
+    },
+    {
+      "n": 13,
+      "texto": "Ven con toa' tus amiga', tráete las más pxta', bebé, que yo ando con mis diablo'",
+      "clave": "traete",
+      "inicio": 26.88,
+      "fin": 31.513
+    },
+    {
+      "n": 14,
+      "texto": "Las muñequitas de la mafia con el Cartel de Medellín como Pablo",
+      "clave": "munequitas",
+      "inicio": 31.84,
+      "fin": 36.174
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.18,
+      "fin": 0.26,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Lambo",
+      "inicio": 0.28,
+      "fin": 0.52,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "quiero",
+      "inicio": 0.56,
+      "fin": 0.8,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 0.84,
+      "fin": 0.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 1,
+      "fin": 1.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "guíe'",
+      "inicio": 1.16,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Diamante'",
+      "inicio": 2.16,
+      "fin": 2.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 2.6,
+      "fin": 2.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 2.74,
+      "fin": 2.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Rolex",
+      "inicio": 2.88,
+      "fin": 3.14,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Chandelier",
+      "inicio": 3.14,
+      "fin": 3.7,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Glock",
+      "inicio": 4.8,
+      "fin": 4.96,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 5,
+      "fin": 5.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "oro",
+      "inicio": 5.18,
+      "fin": 5.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "peine",
+      "inicio": 5.38,
+      "fin": 5.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "clear",
+      "inicio": 5.7,
+      "fin": 6.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 6.56,
+      "fin": 6.8,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "quiere",
+      "inicio": 6.84,
+      "fin": 7.1,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "bxcho,",
+      "inicio": 7.16,
+      "fin": 7.34,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 7.44,
+      "fin": 7.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "mira",
+      "inicio": 7.56,
+      "fin": 7.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 7.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 7.86,
+      "fin": 7.98,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ríe",
+      "inicio": 8.06,
+      "fin": 8.22,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Bellaqueando",
+      "inicio": 8.82,
+      "fin": 9.52,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.6,
+      "fin": 9.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 10.02,
+      "fin": 10.14,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "vengo",
+      "inicio": 10.32,
+      "fin": 10.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 11,
+      "fin": 11.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 11.28,
+      "fin": 11.38,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "pierdo",
+      "inicio": 11.48,
+      "fin": 11.82,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "si",
+      "inicio": 11.92,
+      "fin": 12.06,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 12.12,
+      "fin": 12.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 12.32,
+      "fin": 12.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tengo?",
+      "inicio": 12.6,
+      "fin": 13.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Mami,",
+      "inicio": 13.3,
+      "fin": 13.5,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 13.58,
+      "fin": 13.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pongo",
+      "inicio": 13.76,
+      "fin": 14.02,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "el",
+      "inicio": 14.08,
+      "fin": 14.18,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de'o",
+      "inicio": 14.22,
+      "fin": 14.44,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 14.5,
+      "fin": 14.6,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 14.68,
+      "fin": 14.82,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cxlo",
+      "inicio": 14.88,
+      "fin": 15.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Mientra'",
+      "inicio": 15.42,
+      "fin": 15.647,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 15.72,
+      "fin": 15.82,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.88,
+      "fin": 15.98,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "meto",
+      "inicio": 16.06,
+      "fin": 16.38,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 16.33,
+      "fin": 16.42,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 16.52,
+      "fin": 16.6,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 16.68,
+      "fin": 16.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "estrangulo",
+      "inicio": 16.84,
+      "fin": 17.68,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Tu",
+      "inicio": 18.56,
+      "fin": 18.64,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "txtito",
+      "inicio": 18.7,
+      "fin": 19.16,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 19.2,
+      "fin": 19.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 19.32,
+      "fin": 19.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "boca",
+      "inicio": 19.48,
+      "fin": 19.76,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mojá'",
+      "inicio": 19.84,
+      "fin": 20.307,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Otra",
+      "inicio": 20.72,
+      "fin": 20.92,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "perquito",
+      "inicio": 20.98,
+      "fin": 21.5,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "como",
+      "inicio": 21.58,
+      "fin": 21.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Nicky",
+      "inicio": 21.9,
+      "fin": 22.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Jam",
+      "inicio": 22.34,
+      "fin": 22.82,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Bing",
+      "inicio": 23.14,
+      "fin": 23.4,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "bong,",
+      "inicio": 23.4,
+      "fin": 23.66,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "bing",
+      "inicio": 23.74,
+      "fin": 23.97,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "bong,",
+      "inicio": 23.97,
+      "fin": 24.2,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 24.26,
+      "fin": 24.52,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Yai",
+      "inicio": 24.58,
+      "fin": 25.12,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Pxrra,",
+      "inicio": 25.18,
+      "fin": 25.54,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "pxrra,",
+      "inicio": 25.74,
+      "fin": 26.1,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "como",
+      "inicio": 26.3,
+      "fin": 26.54,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Lil",
+      "inicio": 26.62,
+      "fin": 26.857,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Naay",
+      "inicio": 26.807,
+      "fin": 26.988,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Ven",
+      "inicio": 26.88,
+      "fin": 27.1,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 27.46,
+      "fin": 27.54,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "toa'",
+      "inicio": 27.46,
+      "fin": 27.604,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 27.68,
+      "fin": 27.8,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "amiga',",
+      "inicio": 27.92,
+      "fin": 28.237,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "tráete",
+      "inicio": 28.38,
+      "fin": 28.68,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "las",
+      "inicio": 28.8,
+      "fin": 28.96,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 28.94,
+      "fin": 29.1,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "pxta',",
+      "inicio": 29.16,
+      "fin": 29.4,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "bebé,",
+      "inicio": 29.54,
+      "fin": 29.84,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 29.92,
+      "fin": 30.02,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 30.06,
+      "fin": 30.14,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "ando",
+      "inicio": 30.18,
+      "fin": 30.42,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 30.48,
+      "fin": 30.62,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "mis",
+      "inicio": 30.68,
+      "fin": 30.82,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "diablo'",
+      "inicio": 30.88,
+      "fin": 31.513,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "Las",
+      "inicio": 31.84,
+      "fin": 31.96,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "muñequitas",
+      "inicio": 32.04,
+      "fin": 32.76,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 32.8,
+      "fin": 32.9,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 32.96,
+      "fin": 33.06,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "mafia",
+      "inicio": 33.14,
+      "fin": 33.46,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 33.56,
+      "fin": 33.66,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 33.796,
+      "fin": 33.907,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Cartel",
+      "inicio": 33.907,
+      "fin": 34.24,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 34.32,
+      "fin": 34.42,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Medellín",
+      "inicio": 34.5,
+      "fin": 34.98,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 35.06,
+      "fin": 35.34,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Pablo",
+      "inicio": 35.46,
+      "fin": 36.174,
+      "frase": 14,
+      "clave": false
+    }
+  ]
+}

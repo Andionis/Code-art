@@ -1,0 +1,69 @@
+{
+  "titulo": "Lyric video lyric-lambo",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "El Lambo quiero que lo guíe'",
+      "clave": "quiero"
+    },
+    {
+      "texto": "Diamante' en mi Rolex Chandelier",
+      "clave": "chandelier"
+    },
+    {
+      "texto": "Glock en oro peine clear",
+      "clave": "glock"
+    },
+    {
+      "texto": "Cuando quiere bxcho, me mira y se ríe",
+      "clave": "cuando"
+    },
+    {
+      "texto": "Bellaqueando casi me vengo",
+      "clave": "bellaqueando"
+    },
+    {
+      "texto": "¿Cómo te pierdo si no te tengo?",
+      "clave": "pierdo"
+    },
+    {
+      "texto": "Mami, te pongo el de'o en el cxlo",
+      "clave": "pongo"
+    },
+    {
+      "texto": "Mientra' te lo meto yo y te estrangulo",
+      "clave": "estrangulo"
+    },
+    {
+      "texto": "Tu txtito en mi boca mojá'",
+      "clave": "txtito"
+    },
+    {
+      "texto": "Otra perquito como Nicky Jam",
+      "clave": "perquito"
+    },
+    {
+      "texto": "Bing bong, bing bong, como Yai",
+      "clave": "bing"
+    },
+    {
+      "texto": "Pxrra, pxrra, como Lil Naay",
+      "clave": "pxrra"
+    },
+    {
+      "texto": "Ven con toa' tus amiga', tráete las más pxta', bebé, que yo ando con mis diablo'",
+      "clave": "traete"
+    },
+    {
+      "texto": "Las muñequitas de la mafia con el Cartel de Medellín como Pablo",
+      "clave": "munequitas"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 35.95,
+    "marca": false,
+    "velocidad": 0.75
+  }
+}
