@@ -33,3 +33,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Canción: su grabación 4712910c (mp4), desde 5,15 s («el Lambo») hasta 41,9; funde 41,1.
 - Lo pidió: «en cada palabra vulgar ponle una x» → bxcho, cxlo, txtito, pxrra, pxta'.
 - [x] Borrador v1: revisar/El Lambo v1 (borrador).mp4
+- [x] Borrador v2 (lo pidió): 1080×806 (4:3) como Ansiedad; fondo recortado crop=1170:873:0:180 de las tomas unidas (fondo/fondo-43.mp4), formato.json y=556.
