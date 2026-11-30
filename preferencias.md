@@ -31,3 +31,7 @@
   de letra en pantalla.
 - Al final, la letra termina y la música sigue sonando, sin letra, mientras imagen y música se desvanecen hasta acabar.
 - Fondo de video en blanco y negro, letra a color.
+- «Le digo que me haga un video de estilo ansiedad y no lo hace… Quiero que guarde todo esto en archivos para que
+  solamente yo le diga y lo haga»: cuando diga «estilo Ansiedad» (o «como el de Ansiedad»), se hace con
+  `plantillas.md`, «Lyric video estilo Ansiedad», sin preguntar nada más que lo que falte (fondo, canción y desde qué
+  segundo, letra).

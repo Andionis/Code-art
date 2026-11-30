@@ -40,34 +40,38 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
 
 ## Lyric video estilo «Ansiedad» (Fuerza Regida)
 
-Cuando pida «un lyric video estilo Ansiedad». Aprobado en `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`
-(final: `salida/2026-11-28-lyric-ansiedad-fuerza-regida/`). Se parte de ese proyecto: se copian su plano
-(`video/planos/01-letra.js`) y su tipografía (`letra/`), no se rehacen. Su `CONTINUAR.md` dice cómo se hizo.
+Cuando diga «estilo Ansiedad», «como el de Ansiedad» o similar (`preferencias.md`). Hazlo directamente: no preguntes
+el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`
+(final en `salida/2026-11-28-lyric-ansiedad-fuerza-regida/`). No lleva guion, voz ni cierre: la canción es la voz.
 
-**Lo que se le pide** (solo lo que falte): el video de fondo, la canción (o el video del que sacar el audio) y desde
-qué segundo empieza, y la letra. La letra se comprueba con lo que se oye; los ad-libs entre paréntesis no salen.
+**Lo que se le pide** (en un solo mensaje, solo lo que falte; si ya lo mandó, no se pide):
+1. el video de fondo;
+2. la canción: un mp3, o un video del que se saca el audio (puede ser el mismo video de fondo); y desde qué segundo
+   empieza (si no lo dice, desde donde empieza a cantar, con 1-2 s de música antes);
+3. la letra (si no la manda, se saca de lo que se oye, o del texto en pantalla si el video la trae, y se le enseña).
 
-**Cómo se hace:**
-1. `preparar.mjs` como en el lyric de arriba (`--desde`, `--hasta` antes de lo que no se quiere, `--funde` en la
-   última palabra, `--sin-marca`); `audio/golpes.json` se renombra a `golpes-sin-usar.json` (sin latidos).
-2. Se copia el plano del proyecto modelo y su `letra/`. El fondo se rehace **sin recortar y a color**:
-   `ffmpeg -i fondo/original.* -vf "scale=1080:-2,fps=30" fondo/f/f%04d.jpg`. Si no es 1080 × 806, se ajustan en el
-   plano `FH` (su alto a 1080 de ancho) y `FY = (1920 - FH) / 2`, redondeado a par.
-3. Fotogramas blancos del fondo (destellos de un corte, `signalstats` YAVG muy alto): se cambian por el de al lado.
-4. Render (borrador o final) y luego se recorta a la franja del video, antes de poner el audio:
-   `ffmpeg -i tmp.mp4 -vf "crop=1080:FH:0:FY" -c:v libx264 -crf 16 -pix_fmt yuv420p -an tmp-crop.mp4` y
-   `preparar.mjs … --poner-audio tmp-crop.mp4`. El video final queda en el formato del fondo (horizontal si lo es).
+**Cómo se hace** (todo con un comando, `node piezas/lyric/estilo-ansiedad.mjs --ayuda`):
+1. La letra en un .txt de la carpeta temporal, una línea por frase tal cual la escribió (sin los paréntesis).
+2. `--hasta`: antes de lo que no se quiere (el cierre o el sonido de TikTok, otra estrofa); unos 1-2 s después de la
+   última palabra, para que la música siga un momento. `--funde`: el segundo de la canción en que acaba la última
+   palabra (míralo en lo oído: `audio/oido.json`).
+3. Preparar: `node piezas/lyric/estilo-ansiedad.mjs lyric-<canción> --cancion … --desde … --hasta … --letra …
+   --fondo … --funde …`. Deja el fondo a color en su formato (sin recortar), sin destellos, y el plano puesto.
+   Si la letra sincronizada no cuadra con lo oído, corrige `voz/tiempos.json` a mano.
+4. Mira 2-3 momentos con `ver.mjs` y haz el borrador: `node piezas/lyric/estilo-ansiedad.mjs <proyecto> --borrador
+   --titulo "<Canción>"`. Enséñaselo.
+5. Aprobado: `node piezas/lyric/estilo-ansiedad.mjs <proyecto> --final --salida "<Artista> - <Canción> (letra).mp4"`.
+   Sin miniatura ni descripciones, salvo que las pida.
 
-**El look aprobado:**
-- Fondo: a color, en su formato, sin recortar ni oscurecer (solo una sombra suave abajo para leer la letra); en
-  bucle de ida y vuelta (hacia delante y en reverso) al 75 % (`"velocidad"` en `guion.json` → `"lyric"`), con los
-  fotogramas mezclados para que no dé tirones.
-- Sin destellos, sin latidos ni zoom al ritmo, sin marca de agua.
-- Letra: Sofia Sans Extra Condensed Black (la más parecida a la foto que mandó: gruesa, estrecha, esquinas algo
-  redondeadas), mayúsculas, gris claro `#d0d0d2`, sin brillo ni color, 60 px. Una sola línea, abajo al centro, de
-  3 palabras o más (cada frase en grupos de 3); las palabras aparecen una a una cuando se cantan.
+**El look aprobado** (en `piezas/planos/letra-ansiedad.js`; no se cambia salvo que lo pida):
+- Fondo: a color, en su formato original, sin recortar (el video final queda en ese formato: horizontal si el fondo
+  lo es), sin oscurecer (solo una sombra suave abajo para leer la letra). En bucle de ida y vuelta (hacia delante y
+  en reverso) al 75 %, con los fotogramas mezclados para que no dé tirones.
+- Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo, sin marca de agua.
+- Letra: Sofia Sans Extra Condensed Black (`letra/`, la más parecida a la foto que mandó: gruesa, estrecha, esquinas
+  algo redondeadas), mayúsculas, gris claro `#d0d0d2`, sin brillo ni color, 60 px. Una sola línea, abajo al centro,
+  de 3 palabras o más (cada frase en grupos de 3); las palabras aparecen una a una cuando se cantan. Sin ad-libs.
 - Final: tras la última palabra la letra se va, la música sigue un momento y imagen y música se desvanecen a negro.
-- Sin miniatura ni descripciones, salvo que las pida.
 
 ## Promo en celular: «comenta la palabra» (~25 s)
 
