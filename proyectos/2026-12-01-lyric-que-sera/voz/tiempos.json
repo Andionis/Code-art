@@ -1,568 +1,624 @@
 {
  "firma": "cancion",
- "duracion": 43.6,
+ "duracion": 46.74,
  "frases": [
   {
    "n": 1,
-   "texto": "Ohhhhhhhhh, ¿qué será?, ¿qué será? Que jura el profeta, canta el poeta",
+   "texto": "Ohhhhhhhhh, ¿qué será?",
    "clave": "ohhhhhhhhh",
-   "inicio": 0.02,
-   "fin": 6.78
+   "inicio": 0.3,
+   "fin": 5.35
   },
   {
    "n": 2,
-   "texto": "Y están gritando en la maqueta, oh, ¿qué será?",
-   "clave": "gritando",
-   "inicio": 6.86,
-   "fin": 10.66
+   "texto": "¿Qué será?",
+   "clave": "sera",
+   "inicio": 5.4,
+   "fin": 7.25
   },
   {
    "n": 3,
-   "texto": "Ohhhhhhhhh, ¿qué será?",
-   "clave": "ohhhhhhhhh",
-   "inicio": 11.02,
-   "fin": 13.4
+   "texto": "Que jura el profeta",
+   "clave": "profeta",
+   "inicio": 7.32,
+   "fin": 8.56
   },
   {
    "n": 4,
-   "texto": "Que me despierta por la noche",
-   "clave": "despierta",
-   "inicio": 14.94,
-   "fin": 17.52
+   "texto": "Canta el poeta",
+   "clave": "canta",
+   "inicio": 8.68,
+   "fin": 9.88
   },
   {
    "n": 5,
-   "texto": "Y me hace temblar, me hace llorar",
-   "clave": "temblar",
-   "inicio": 17.96,
-   "fin": 20.88
+   "texto": "Y están gritando en la maqueta",
+   "clave": "gritando",
+   "inicio": 9.96,
+   "fin": 12.56
   },
   {
    "n": 6,
-   "texto": "Ohhhhhhhh, ¿qué será?",
-   "clave": "ohhhhhhhh",
-   "inicio": 22.1,
-   "fin": 24.05
+   "texto": "Oh, ¿qué será?",
+   "clave": "sera",
+   "inicio": 12.76,
+   "fin": 13.76
   },
   {
    "n": 7,
-   "texto": "Son fantasmas, somos fantasmas",
-   "clave": "fantasmas",
-   "inicio": 25.6,
-   "fin": 28.26
+   "texto": "Ohhhhhhhhh, ¿qué será?",
+   "clave": "ohhhhhhhhh",
+   "inicio": 14.4,
+   "fin": 16.54
   },
   {
    "n": 8,
-   "texto": "Siento la puerta tocar tres veces, oh, ¿quién será?",
-   "clave": "siento",
-   "inicio": 28.28,
-   "fin": 32.02
+   "texto": "Que me despierta por la noche",
+   "clave": "despierta",
+   "inicio": 18.04,
+   "fin": 20.62
   },
   {
    "n": 9,
-   "texto": "Ohhhhhhhhh, ¿qué será?",
-   "clave": "ohhhhhhhhh",
-   "inicio": 33.75,
-   "fin": 36.2
+   "texto": "Y me hace temblar",
+   "clave": "temblar",
+   "inicio": 21.06,
+   "fin": 22.54
   },
   {
    "n": 10,
-   "texto": "Van suspirando por las alcobas",
-   "clave": "suspirando",
-   "inicio": 36.341,
-   "fin": 38.94
+   "texto": "Me hace llorar",
+   "clave": "llorar",
+   "inicio": 22.76,
+   "fin": 23.98
   },
   {
    "n": 11,
-   "texto": "Y susurrando versos de trova, ponte a escuchar",
+   "texto": "Ohhhhhhhh, ¿qué será?",
+   "clave": "ohhhhhhhh",
+   "inicio": 25.24,
+   "fin": 27.1
+  },
+  {
+   "n": 12,
+   "texto": "Son fantasmas",
+   "clave": "fantasmas",
+   "inicio": 28.7,
+   "fin": 29.88
+  },
+  {
+   "n": 13,
+   "texto": "Somos fantasmas",
+   "clave": "fantasmas",
+   "inicio": 30.02,
+   "fin": 31.36
+  },
+  {
+   "n": 14,
+   "texto": "Siento la puerta tocar tres veces",
+   "clave": "siento",
+   "inicio": 31.38,
+   "fin": 33.92
+  },
+  {
+   "n": 15,
+   "texto": "Oh, ¿quién será?",
+   "clave": "quien",
+   "inicio": 34.12,
+   "fin": 35.12
+  },
+  {
+   "n": 16,
+   "texto": "Ohhhhhhhhh, ¿qué será?",
+   "clave": "ohhhhhhhhh",
+   "inicio": 36.8,
+   "fin": 39.3
+  },
+  {
+   "n": 17,
+   "texto": "Van suspirando por las alcobas",
+   "clave": "suspirando",
+   "inicio": 39.440999999999995,
+   "fin": 42.04
+  },
+  {
+   "n": 18,
+   "texto": "Y susurrando versos de trova",
    "clave": "susurrando",
-   "inicio": 39.04,
-   "fin": 42.84
+   "inicio": 42.14,
+   "fin": 44.56
+  },
+  {
+   "n": 19,
+   "texto": "Ponte a escuchar",
+   "clave": "escuchar",
+   "inicio": 44.74,
+   "fin": 45.94
   }
  ],
  "palabras": [
   {
    "texto": "Ohhhhhhhhh,",
-   "inicio": 0.02,
-   "fin": 1.2,
+   "inicio": 0.3,
+   "fin": 4.3,
    "frase": 1,
    "clave": true
   },
   {
    "texto": "¿qué",
-   "inicio": 1.3,
-   "fin": 1.84,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "será?,",
-   "inicio": 1.9,
-   "fin": 2.25,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "¿qué",
-   "inicio": 2.3,
-   "fin": 3,
+   "inicio": 4.6,
+   "fin": 4.94,
    "frase": 1,
    "clave": false
   },
   {
    "texto": "será?",
-   "inicio": 3.2,
-   "fin": 4.15,
+   "inicio": 5.08,
+   "fin": 5.35,
    "frase": 1,
    "clave": false
   },
   {
+   "texto": "¿Qué",
+   "inicio": 5.4,
+   "fin": 6.1,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "será?",
+   "inicio": 5.7,
+   "fin": 7.25,
+   "frase": 2,
+   "clave": true
+  },
+  {
    "texto": "Que",
-   "inicio": 4.22,
-   "fin": 4.28,
-   "frase": 1,
+   "inicio": 7.32,
+   "fin": 7.38,
+   "frase": 3,
    "clave": false
   },
   {
    "texto": "jura",
-   "inicio": 4.4,
-   "fin": 4.68,
-   "frase": 1,
+   "inicio": 7.5,
+   "fin": 7.78,
+   "frase": 3,
    "clave": false
   },
   {
    "texto": "el",
-   "inicio": 4.72,
-   "fin": 4.8,
-   "frase": 1,
+   "inicio": 7.82,
+   "fin": 7.9,
+   "frase": 3,
    "clave": false
   },
   {
-   "texto": "profeta,",
-   "inicio": 4.86,
-   "fin": 5.46,
-   "frase": 1,
-   "clave": false
+   "texto": "profeta",
+   "inicio": 7.96,
+   "fin": 8.56,
+   "frase": 3,
+   "clave": true
   },
   {
-   "texto": "canta",
-   "inicio": 5.58,
-   "fin": 6,
-   "frase": 1,
-   "clave": false
+   "texto": "Canta",
+   "inicio": 8.68,
+   "fin": 9.1,
+   "frase": 4,
+   "clave": true
   },
   {
    "texto": "el",
-   "inicio": 6.04,
-   "fin": 6.16,
-   "frase": 1,
+   "inicio": 9.14,
+   "fin": 9.26,
+   "frase": 4,
    "clave": false
   },
   {
    "texto": "poeta",
-   "inicio": 6.22,
-   "fin": 6.78,
-   "frase": 1,
+   "inicio": 9.32,
+   "fin": 9.88,
+   "frase": 4,
    "clave": false
   },
   {
    "texto": "Y",
-   "inicio": 6.86,
-   "fin": 6.9,
-   "frase": 2,
+   "inicio": 9.96,
+   "fin": 10,
+   "frase": 5,
    "clave": false
   },
   {
    "texto": "están",
-   "inicio": 6.94,
-   "fin": 7.28,
-   "frase": 2,
+   "inicio": 10.04,
+   "fin": 10.38,
+   "frase": 5,
    "clave": false
   },
   {
    "texto": "gritando",
-   "inicio": 7.34,
-   "fin": 8.08,
-   "frase": 2,
+   "inicio": 10.44,
+   "fin": 11.18,
+   "frase": 5,
    "clave": true
   },
   {
    "texto": "en",
-   "inicio": 8.3,
-   "fin": 8.42,
-   "frase": 2,
+   "inicio": 11.4,
+   "fin": 11.52,
+   "frase": 5,
    "clave": false
   },
   {
    "texto": "la",
-   "inicio": 8.5,
-   "fin": 8.62,
-   "frase": 2,
+   "inicio": 11.6,
+   "fin": 11.72,
+   "frase": 5,
    "clave": false
   },
   {
-   "texto": "maqueta,",
-   "inicio": 8.72,
-   "fin": 9.46,
-   "frase": 2,
+   "texto": "maqueta",
+   "inicio": 11.82,
+   "fin": 12.56,
+   "frase": 5,
    "clave": false
   },
   {
-   "texto": "oh,",
-   "inicio": 9.66,
-   "fin": 9.88,
-   "frase": 2,
+   "texto": "Oh,",
+   "inicio": 12.76,
+   "fin": 12.98,
+   "frase": 6,
    "clave": false
   },
   {
    "texto": "¿qué",
-   "inicio": 9.92,
-   "fin": 10.12,
-   "frase": 2,
+   "inicio": 13.02,
+   "fin": 13.22,
+   "frase": 6,
    "clave": false
   },
   {
    "texto": "será?",
-   "inicio": 10.24,
-   "fin": 10.66,
-   "frase": 2,
-   "clave": false
+   "inicio": 13.34,
+   "fin": 13.76,
+   "frase": 6,
+   "clave": true
   },
   {
    "texto": "Ohhhhhhhhh,",
-   "inicio": 11.02,
-   "fin": 12.4,
-   "frase": 3,
+   "inicio": 14.4,
+   "fin": 15.4,
+   "frase": 7,
    "clave": true
   },
   {
    "texto": "¿qué",
-   "inicio": 12.45,
-   "fin": 12.65,
-   "frase": 3,
+   "inicio": 15.52,
+   "fin": 15.74,
+   "frase": 7,
    "clave": false
   },
   {
    "texto": "será?",
-   "inicio": 12.76,
-   "fin": 13.4,
-   "frase": 3,
+   "inicio": 15.84,
+   "fin": 16.54,
+   "frase": 7,
    "clave": false
   },
   {
    "texto": "Que",
-   "inicio": 14.94,
-   "fin": 15.08,
-   "frase": 4,
+   "inicio": 18.04,
+   "fin": 18.18,
+   "frase": 8,
    "clave": false
   },
   {
    "texto": "me",
-   "inicio": 15.14,
-   "fin": 15.3,
-   "frase": 4,
+   "inicio": 18.24,
+   "fin": 18.4,
+   "frase": 8,
    "clave": false
   },
   {
    "texto": "despierta",
-   "inicio": 15.34,
-   "fin": 16.44,
-   "frase": 4,
+   "inicio": 18.44,
+   "fin": 19.54,
+   "frase": 8,
    "clave": true
   },
   {
    "texto": "por",
-   "inicio": 16.54,
-   "fin": 16.76,
-   "frase": 4,
+   "inicio": 19.64,
+   "fin": 19.86,
+   "frase": 8,
    "clave": false
   },
   {
    "texto": "la",
-   "inicio": 16.82,
-   "fin": 16.94,
-   "frase": 4,
+   "inicio": 19.92,
+   "fin": 20.04,
+   "frase": 8,
    "clave": false
   },
   {
    "texto": "noche",
-   "inicio": 17.02,
-   "fin": 17.52,
-   "frase": 4,
+   "inicio": 20.12,
+   "fin": 20.62,
+   "frase": 8,
    "clave": false
   },
   {
    "texto": "Y",
-   "inicio": 17.96,
-   "fin": 18.1,
-   "frase": 5,
+   "inicio": 21.06,
+   "fin": 21.2,
+   "frase": 9,
    "clave": false
   },
   {
    "texto": "me",
-   "inicio": 18.26,
-   "fin": 18.44,
-   "frase": 5,
+   "inicio": 21.36,
+   "fin": 21.54,
+   "frase": 9,
    "clave": false
   },
   {
    "texto": "hace",
-   "inicio": 18.5,
-   "fin": 18.84,
-   "frase": 5,
+   "inicio": 21.6,
+   "fin": 21.94,
+   "frase": 9,
    "clave": false
   },
   {
-   "texto": "temblar,",
-   "inicio": 18.92,
-   "fin": 19.44,
-   "frase": 5,
+   "texto": "temblar",
+   "inicio": 22.02,
+   "fin": 22.54,
+   "frase": 9,
    "clave": true
   },
   {
-   "texto": "me",
-   "inicio": 19.66,
-   "fin": 19.84,
-   "frase": 5,
+   "texto": "Me",
+   "inicio": 22.76,
+   "fin": 22.94,
+   "frase": 10,
    "clave": false
   },
   {
    "texto": "hace",
-   "inicio": 19.88,
-   "fin": 20.22,
-   "frase": 5,
+   "inicio": 22.98,
+   "fin": 23.32,
+   "frase": 10,
    "clave": false
   },
   {
    "texto": "llorar",
-   "inicio": 20.28,
-   "fin": 20.88,
-   "frase": 5,
-   "clave": false
+   "inicio": 23.38,
+   "fin": 23.98,
+   "frase": 10,
+   "clave": true
   },
   {
    "texto": "Ohhhhhhhh,",
-   "inicio": 22.1,
-   "fin": 22.6,
-   "frase": 6,
+   "inicio": 25.24,
+   "fin": 25.7,
+   "frase": 11,
    "clave": true
   },
   {
    "texto": "¿qué",
-   "inicio": 23.2,
-   "fin": 23.4,
-   "frase": 6,
+   "inicio": 26.3,
+   "fin": 26.5,
+   "frase": 11,
    "clave": false
   },
   {
    "texto": "será?",
-   "inicio": 23.45,
-   "fin": 24.05,
-   "frase": 6,
+   "inicio": 26.54,
+   "fin": 27.1,
+   "frase": 11,
    "clave": false
   },
   {
    "texto": "Son",
-   "inicio": 25.6,
-   "fin": 25.8,
-   "frase": 7,
-   "clave": false
-  },
-  {
-   "texto": "fantasmas,",
-   "inicio": 25.98,
-   "fin": 26.78,
-   "frase": 7,
-   "clave": true
-  },
-  {
-   "texto": "somos",
-   "inicio": 26.92,
-   "fin": 27.32,
-   "frase": 7,
+   "inicio": 28.7,
+   "fin": 28.9,
+   "frase": 12,
    "clave": false
   },
   {
    "texto": "fantasmas",
-   "inicio": 27.38,
-   "fin": 28.26,
-   "frase": 7,
+   "inicio": 29.08,
+   "fin": 29.88,
+   "frase": 12,
+   "clave": true
+  },
+  {
+   "texto": "Somos",
+   "inicio": 30.02,
+   "fin": 30.42,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "fantasmas",
+   "inicio": 30.48,
+   "fin": 31.36,
+   "frase": 13,
    "clave": true
   },
   {
    "texto": "Siento",
-   "inicio": 28.28,
-   "fin": 28.82,
-   "frase": 8,
+   "inicio": 31.38,
+   "fin": 31.92,
+   "frase": 14,
    "clave": true
   },
   {
    "texto": "la",
-   "inicio": 28.9,
-   "fin": 29.019,
-   "frase": 8,
+   "inicio": 32,
+   "fin": 32.119,
+   "frase": 14,
    "clave": false
   },
   {
    "texto": "puerta",
-   "inicio": 29.12,
-   "fin": 29.559,
-   "frase": 8,
+   "inicio": 32.22,
+   "fin": 32.659,
+   "frase": 14,
    "clave": false
   },
   {
    "texto": "tocar",
-   "inicio": 29.62,
-   "fin": 29.98,
-   "frase": 8,
+   "inicio": 32.72,
+   "fin": 33.08,
+   "frase": 14,
    "clave": false
   },
   {
    "texto": "tres",
-   "inicio": 30.06,
-   "fin": 30.28,
-   "frase": 8,
+   "inicio": 33.16,
+   "fin": 33.38,
+   "frase": 14,
    "clave": false
   },
   {
-   "texto": "veces,",
-   "inicio": 30.36,
-   "fin": 30.82,
-   "frase": 8,
+   "texto": "veces",
+   "inicio": 33.46,
+   "fin": 33.92,
+   "frase": 14,
    "clave": false
   },
   {
-   "texto": "oh,",
-   "inicio": 31.02,
-   "fin": 31.2,
-   "frase": 8,
+   "texto": "Oh,",
+   "inicio": 34.12,
+   "fin": 34.3,
+   "frase": 15,
    "clave": false
   },
   {
    "texto": "¿quién",
-   "inicio": 31.26,
-   "fin": 31.5,
-   "frase": 8,
-   "clave": false
+   "inicio": 34.36,
+   "fin": 34.6,
+   "frase": 15,
+   "clave": true
   },
   {
    "texto": "será?",
-   "inicio": 31.62,
-   "fin": 32.02,
-   "frase": 8,
+   "inicio": 34.72,
+   "fin": 35.12,
+   "frase": 15,
    "clave": false
   },
   {
    "texto": "Ohhhhhhhhh,",
-   "inicio": 33.75,
-   "fin": 33.95,
-   "frase": 9,
+   "inicio": 36.8,
+   "fin": 36.98,
+   "frase": 16,
    "clave": true
   },
   {
    "texto": "¿qué",
-   "inicio": 34,
-   "fin": 34.2,
-   "frase": 9,
+   "inicio": 37,
+   "fin": 37.2,
+   "frase": 16,
    "clave": false
   },
   {
    "texto": "será?",
-   "inicio": 34.22,
-   "fin": 36.2,
-   "frase": 9,
+   "inicio": 37.24,
+   "fin": 39.3,
+   "frase": 16,
    "clave": false
   },
   {
    "texto": "Van",
-   "inicio": 36.341,
-   "fin": 36.42,
-   "frase": 10,
+   "inicio": 39.440999999999995,
+   "fin": 39.52,
+   "frase": 17,
    "clave": false
   },
   {
    "texto": "suspirando",
-   "inicio": 36.5,
-   "fin": 37.46,
-   "frase": 10,
+   "inicio": 39.6,
+   "fin": 40.56,
+   "frase": 17,
    "clave": true
   },
   {
    "texto": "por",
-   "inicio": 37.58,
-   "fin": 37.76,
-   "frase": 10,
+   "inicio": 40.68,
+   "fin": 40.86,
+   "frase": 17,
    "clave": false
   },
   {
    "texto": "las",
-   "inicio": 37.82,
-   "fin": 38.06,
-   "frase": 10,
+   "inicio": 40.92,
+   "fin": 41.16,
+   "frase": 17,
    "clave": false
   },
   {
    "texto": "alcobas",
-   "inicio": 38.1,
-   "fin": 38.94,
-   "frase": 10,
+   "inicio": 41.2,
+   "fin": 42.04,
+   "frase": 17,
    "clave": false
   },
   {
    "texto": "Y",
-   "inicio": 39.04,
-   "fin": 39.12,
-   "frase": 11,
+   "inicio": 42.14,
+   "fin": 42.22,
+   "frase": 18,
    "clave": false
   },
   {
    "texto": "susurrando",
-   "inicio": 39.18,
-   "fin": 40.2,
-   "frase": 11,
+   "inicio": 42.28,
+   "fin": 43.3,
+   "frase": 18,
    "clave": true
   },
   {
    "texto": "versos",
-   "inicio": 40.26,
-   "fin": 40.74,
-   "frase": 11,
+   "inicio": 43.36,
+   "fin": 43.84,
+   "frase": 18,
    "clave": false
   },
   {
    "texto": "de",
-   "inicio": 40.78,
-   "fin": 40.88,
-   "frase": 11,
+   "inicio": 43.88,
+   "fin": 43.98,
+   "frase": 18,
    "clave": false
   },
   {
-   "texto": "trova,",
-   "inicio": 40.98,
-   "fin": 41.46,
-   "frase": 11,
+   "texto": "trova",
+   "inicio": 44.08,
+   "fin": 44.56,
+   "frase": 18,
    "clave": false
   },
   {
-   "texto": "ponte",
-   "inicio": 41.64,
-   "fin": 42.02,
-   "frase": 11,
+   "texto": "Ponte",
+   "inicio": 44.74,
+   "fin": 45.12,
+   "frase": 19,
    "clave": false
   },
   {
    "texto": "a",
-   "inicio": 42.04,
-   "fin": 42.08,
-   "frase": 11,
+   "inicio": 45.14,
+   "fin": 45.18,
+   "frase": 19,
    "clave": false
   },
   {
    "texto": "escuchar",
-   "inicio": 42.14,
-   "fin": 42.84,
-   "frase": 11,
-   "clave": false
+   "inicio": 45.24,
+   "fin": 45.94,
+   "frase": 19,
+   "clave": true
   }
  ]
 }

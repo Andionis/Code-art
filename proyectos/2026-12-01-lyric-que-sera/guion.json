@@ -4,12 +4,28 @@
   "subtitulos": "no",
   "frases": [
     {
-      "texto": "Ohhhhhhhhh, ¿qué será?, ¿qué será? Que jura el profeta, canta el poeta",
+      "texto": "Ohhhhhhhhh, ¿qué será?",
       "clave": "ohhhhhhhhh"
     },
     {
-      "texto": "Y están gritando en la maqueta, oh, ¿qué será?",
+      "texto": "¿Qué será?",
+      "clave": "sera"
+    },
+    {
+      "texto": "Que jura el profeta",
+      "clave": "profeta"
+    },
+    {
+      "texto": "Canta el poeta",
+      "clave": "canta"
+    },
+    {
+      "texto": "Y están gritando en la maqueta",
       "clave": "gritando"
+    },
+    {
+      "texto": "Oh, ¿qué será?",
+      "clave": "sera"
     },
     {
       "texto": "Ohhhhhhhhh, ¿qué será?",
@@ -20,20 +36,32 @@
       "clave": "despierta"
     },
     {
-      "texto": "Y me hace temblar, me hace llorar",
+      "texto": "Y me hace temblar",
       "clave": "temblar"
+    },
+    {
+      "texto": "Me hace llorar",
+      "clave": "llorar"
     },
     {
       "texto": "Ohhhhhhhh, ¿qué será?",
       "clave": "ohhhhhhhh"
     },
     {
-      "texto": "Son fantasmas, somos fantasmas",
+      "texto": "Son fantasmas",
       "clave": "fantasmas"
     },
     {
-      "texto": "Siento la puerta tocar tres veces, oh, ¿quién será?",
+      "texto": "Somos fantasmas",
+      "clave": "fantasmas"
+    },
+    {
+      "texto": "Siento la puerta tocar tres veces",
       "clave": "siento"
+    },
+    {
+      "texto": "Oh, ¿quién será?",
+      "clave": "quien"
     },
     {
       "texto": "Ohhhhhhhhh, ¿qué será?",
@@ -44,13 +72,17 @@
       "clave": "suspirando"
     },
     {
-      "texto": "Y susurrando versos de trova, ponte a escuchar",
+      "texto": "Y susurrando versos de trova",
       "clave": "susurrando"
+    },
+    {
+      "texto": "Ponte a escuchar",
+      "clave": "escuchar"
     }
   ],
   "lyric": {
     "bn": false,
-    "funde": 42.84,
+    "funde": 45.94,
     "marca": false,
     "velocidad": 1
   }
