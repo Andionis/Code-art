@@ -12,6 +12,10 @@
       "clave": "gritando"
     },
     {
+      "texto": "Ohhhhhhhhh, ¿qué será?",
+      "clave": "ohhhhhhhhh"
+    },
+    {
       "texto": "Que me despierta por la noche",
       "clave": "despierta"
     },
@@ -20,12 +24,20 @@
       "clave": "temblar"
     },
     {
+      "texto": "Ohhhhhhhh, ¿qué será?",
+      "clave": "ohhhhhhhh"
+    },
+    {
       "texto": "Son fantasmas, somos fantasmas",
       "clave": "fantasmas"
     },
     {
       "texto": "Siento la puerta tocar tres veces, oh, ¿quién será?",
       "clave": "siento"
+    },
+    {
+      "texto": "Ohhhhhhhhh, ¿qué será?",
+      "clave": "ohhhhhhhhh"
     },
     {
       "texto": "Van suspirando por las alcobas",
