@@ -1,940 +1,954 @@
 {
   "language_code": "spa",
   "language_probability": 1,
-  "text": "Oh, ¿qué será? Que burla el profeta, canta el poeta y están gritando en la banqueta. Oh, ¿qué será? Oh, ¿qué será? Que me despierta por la noche y me hace temblar, me hace llorar. Oh, ¿qué será? Son fantasmas, somos fantasmas. Siento la puerta tocar tres veces. Oh, ¿quién será? Oh, ¿qué será? Va suspirando por las alcobas y susurrando besos de droga. ¿Con quién escucha?",
+  "text": "Uh, ¿qué será? Que burla el profeta, canta el poeta y están gritando en la banqueta. Oh, ¿qué será? Uh, ¿qué será? Que me despierta por la noche y me hace temblar, me hace llorar. Uh, ¿qué será? Son fantasmas, somos fantasmas. Siento la puerta tocar tres veces. Oh, ¿quién será? Uh, ¿qué será? Va suspirando por las alcobas y susurrando un beso te roba. Oh, ¿quién escucha?",
   "words": [
     {
-      "text": "Oh,",
-      "start": 2.94,
-      "end": 3.08,
+      "text": "Uh,",
+      "start": 2.44,
+      "end": 2.5,
       "type": "word",
-      "logprob": -0.29231605583724257
+      "logprob": -0.5078080037686353
     },
     {
       "text": " ",
-      "start": 3.08,
-      "end": 3.08,
+      "start": 2.5,
+      "end": 2.66,
       "type": "spacing",
-      "logprob": -0.009833111427724361
+      "logprob": -0.004581549670547247
     },
     {
       "text": "¿qué",
-      "start": 4.76,
-      "end": 4.96,
+      "start": 2.66,
+      "end": 2.86,
       "type": "word",
-      "logprob": -0.004372717812657356
+      "logprob": -0.003100491827353835
     },
     {
       "text": " ",
-      "start": 4.96,
-      "end": 5.1,
+      "start": 2.86,
+      "end": 3,
       "type": "spacing",
-      "logprob": -0.000310730334604159
+      "logprob": -0.0002426806604489684
     },
     {
       "text": "será?",
-      "start": 5.14,
-      "end": 5.76,
+      "start": 3,
+      "end": 3.66,
       "type": "word",
-      "logprob": -0.006603699293918908
+      "logprob": -0.0630563917569816
     },
     {
       "text": " ",
-      "start": 5.76,
-      "end": 5.76,
+      "start": 3.66,
+      "end": 3.66,
       "type": "spacing",
       "logprob": 0
     },
     {
       "text": "Que",
-      "start": 7.32,
-      "end": 7.42,
+      "start": 5.2,
+      "end": 5.32,
       "type": "word",
-      "logprob": -0.0916360393166542
+      "logprob": -0.0023097521625459194
     },
     {
       "text": " ",
-      "start": 7.42,
-      "end": 7.5,
+      "start": 5.32,
+      "end": 5.4,
       "type": "spacing",
-      "logprob": -1.5004512071609497
+      "logprob": -0.846640408039093
     },
     {
       "text": "burla",
-      "start": 7.52,
-      "end": 7.74,
+      "start": 5.42,
+      "end": 5.64,
       "type": "word",
-      "logprob": -0.943804407119751
+      "logprob": -0.5216540321707726
     },
     {
       "text": " ",
-      "start": 7.74,
-      "end": 7.78,
+      "start": 5.64,
+      "end": 5.68,
       "type": "spacing",
-      "logprob": -0.14331333339214325
+      "logprob": -0.2018595188856125
     },
     {
       "text": "el",
-      "start": 7.78,
+      "start": 5.68,
+      "end": 5.78,
+      "type": "word",
+      "logprob": -0.2018595188856125
+    },
+    {
+      "text": " ",
+      "start": 5.78,
+      "end": 5.84,
+      "type": "spacing",
+      "logprob": -0.001341753639280796
+    },
+    {
+      "text": "profeta,",
+      "start": 5.84,
+      "end": 6.46,
+      "type": "word",
+      "logprob": -0.0007170682820287766
+    },
+    {
+      "text": " ",
+      "start": 6.46,
+      "end": 6.58,
+      "type": "spacing",
+      "logprob": -0.011390771716833115
+    },
+    {
+      "text": "canta",
+      "start": 6.58,
+      "end": 7,
+      "type": "word",
+      "logprob": -0.002355875022476539
+    },
+    {
+      "text": " ",
+      "start": 7,
+      "end": 7.04,
+      "type": "spacing",
+      "logprob": -0.0008095800876617432
+    },
+    {
+      "text": "el",
+      "start": 7.04,
+      "end": 7.12,
+      "type": "word",
+      "logprob": -0.0008095800876617432
+    },
+    {
+      "text": " ",
+      "start": 7.12,
+      "end": 7.22,
+      "type": "spacing",
+      "logprob": -0.0030578067526221275
+    },
+    {
+      "text": "poeta",
+      "start": 7.22,
+      "end": 7.76,
+      "type": "word",
+      "logprob": -0.0030578067526221275
+    },
+    {
+      "text": " ",
+      "start": 7.76,
+      "end": 7.82,
+      "type": "spacing",
+      "logprob": -0.008802184835076332
+    },
+    {
+      "text": "y",
+      "start": 7.82,
       "end": 7.88,
       "type": "word",
-      "logprob": -0.14331333339214325
+      "logprob": -0.008802184835076332
     },
     {
       "text": " ",
       "start": 7.88,
       "end": 7.94,
       "type": "spacing",
-      "logprob": -0.0012441283324733377
-    },
-    {
-      "text": "profeta,",
-      "start": 7.94,
-      "end": 8.56,
-      "type": "word",
-      "logprob": -0.0006699241312162485
-    },
-    {
-      "text": " ",
-      "start": 8.56,
-      "end": 8.68,
-      "type": "spacing",
-      "logprob": -0.16084952652454376
-    },
-    {
-      "text": "canta",
-      "start": 8.68,
-      "end": 9.1,
-      "type": "word",
-      "logprob": -0.032272514083888384
-    },
-    {
-      "text": " ",
-      "start": 9.1,
-      "end": 9.14,
-      "type": "spacing",
-      "logprob": -0.0005340342177078128
-    },
-    {
-      "text": "el",
-      "start": 9.14,
-      "end": 9.24,
-      "type": "word",
-      "logprob": -0.0005340342177078128
-    },
-    {
-      "text": " ",
-      "start": 9.24,
-      "end": 9.32,
-      "type": "spacing",
-      "logprob": -0.0006350646144710481
-    },
-    {
-      "text": "poeta",
-      "start": 9.32,
-      "end": 9.86,
-      "type": "word",
-      "logprob": -0.0006350646144710481
-    },
-    {
-      "text": " ",
-      "start": 9.86,
-      "end": 9.92,
-      "type": "spacing",
-      "logprob": -0.002930515445768833
-    },
-    {
-      "text": "y",
-      "start": 9.92,
-      "end": 9.98,
-      "type": "word",
-      "logprob": -0.002930515445768833
-    },
-    {
-      "text": " ",
-      "start": 9.98,
-      "end": 10.04,
-      "type": "spacing",
-      "logprob": -0.008029325865209103
+      "logprob": -0.005565030965954065
     },
     {
       "text": "están",
-      "start": 10.04,
-      "end": 10.38,
+      "start": 7.94,
+      "end": 8.28,
       "type": "word",
-      "logprob": -0.008029325865209103
+      "logprob": -0.005565030965954065
     },
     {
       "text": " ",
-      "start": 10.38,
-      "end": 10.44,
+      "start": 8.28,
+      "end": 8.34,
       "type": "spacing",
-      "logprob": -0.03540156036615372
+      "logprob": -0.0033629550598561764
     },
     {
       "text": "gritando",
-      "start": 10.44,
-      "end": 11.18,
+      "start": 8.34,
+      "end": 9.08,
       "type": "word",
-      "logprob": -0.017720091715091257
+      "logprob": -0.0017106233517552027
     },
     {
       "text": " ",
-      "start": 11.18,
-      "end": 11.38,
+      "start": 9.08,
+      "end": 9.28,
       "type": "spacing",
-      "logprob": -0.00002372236667724792
+      "logprob": -0.000007867782187531702
     },
     {
       "text": "en",
-      "start": 11.38,
-      "end": 11.52,
+      "start": 9.28,
+      "end": 9.42,
       "type": "word",
-      "logprob": -0.00002372236667724792
+      "logprob": -0.000007867782187531702
     },
     {
       "text": " ",
-      "start": 11.52,
-      "end": 11.58,
+      "start": 9.42,
+      "end": 9.48,
       "type": "spacing",
-      "logprob": -0.000005960446742392378
+      "logprob": -0.000005483612312673358
     },
     {
       "text": "la",
-      "start": 11.6,
-      "end": 11.7,
+      "start": 9.48,
+      "end": 9.6,
       "type": "word",
-      "logprob": -0.000005960446742392378
+      "logprob": -0.000005483612312673358
     },
     {
       "text": " ",
-      "start": 11.7,
-      "end": 11.82,
+      "start": 9.6,
+      "end": 9.7,
       "type": "spacing",
-      "logprob": -0.718130350112915
+      "logprob": -0.8015358448028564
     },
     {
       "text": "banqueta.",
-      "start": 11.82,
-      "end": 12.58,
+      "start": 9.7,
+      "end": 10.48,
       "type": "word",
-      "logprob": -0.24563325473314357
+      "logprob": -0.2833000040554907
     },
     {
       "text": " ",
-      "start": 12.58,
-      "end": 12.78,
+      "start": 10.48,
+      "end": 10.68,
       "type": "spacing",
-      "logprob": -0.06322342902421951
+      "logprob": -0.6960738897323608
     },
     {
       "text": "Oh,",
-      "start": 12.78,
-      "end": 12.98,
+      "start": 10.68,
+      "end": 10.88,
       "type": "word",
-      "logprob": -0.04215185342945915
+      "logprob": -0.4640568096577529
     },
     {
       "text": " ",
-      "start": 12.98,
-      "end": 13.02,
+      "start": 10.88,
+      "end": 10.92,
       "type": "spacing",
-      "logprob": -0.003218353958800435
+      "logprob": -0.00764515670016408
     },
     {
       "text": "¿qué",
-      "start": 13.02,
-      "end": 13.2,
+      "start": 10.92,
+      "end": 11.1,
       "type": "word",
-      "logprob": -0.0014608166820835322
+      "logprob": -0.00306991275283508
     },
     {
       "text": " ",
-      "start": 13.2,
-      "end": 13.36,
+      "start": 11.1,
+      "end": 11.26,
       "type": "spacing",
-      "logprob": -0.00014804698002990335
+      "logprob": -0.0001656871900195256
     },
     {
       "text": "será?",
-      "start": 13.36,
-      "end": 13.86,
+      "start": 11.26,
+      "end": 11.76,
       "type": "word",
-      "logprob": -0.0001219184650835814
+      "logprob": -0.00014368358970386907
     },
     {
       "text": " ",
-      "start": 13.86,
-      "end": 14.2,
+      "start": 11.76,
+      "end": 12.1,
       "type": "spacing",
       "logprob": 0
     },
     {
-      "text": "Oh,",
-      "start": 14.28,
-      "end": 14.5,
+      "text": "Uh,",
+      "start": 12.12,
+      "end": 12.4,
       "type": "word",
-      "logprob": -0.09710527455111635
+      "logprob": -0.0002722199214986176
     },
     {
       "text": " ",
-      "start": 14.5,
-      "end": 14.52,
+      "start": 12.4,
+      "end": 12.58,
       "type": "spacing",
-      "logprob": -0.00017772526189219207
+      "logprob": -0.0001935771433636546
     },
     {
       "text": "¿qué",
-      "start": 14.52,
-      "end": 15.7,
+      "start": 12.58,
+      "end": 13.6,
       "type": "word",
-      "logprob": -0.00027944540852331556
+      "logprob": -0.00047813983110245317
     },
     {
       "text": " ",
-      "start": 15.7,
-      "end": 15.9,
+      "start": 13.6,
+      "end": 13.8,
       "type": "spacing",
-      "logprob": -0.00012444675667211413
+      "logprob": -0.0001113352773245424
     },
     {
       "text": "será?",
-      "start": 15.9,
-      "end": 16.52,
+      "start": 13.8,
+      "end": 14.42,
       "type": "word",
-      "logprob": -0.00020238474244251847
+      "logprob": -0.00032717811409384013
     },
     {
       "text": " ",
-      "start": 16.52,
-      "end": 16.52,
+      "start": 14.42,
+      "end": 14.42,
       "type": "spacing",
       "logprob": 0
     },
     {
       "text": "Que",
-      "start": 18.06,
-      "end": 18.18,
+      "start": 15.96,
+      "end": 16.079,
       "type": "word",
-      "logprob": -0.0005772831500507891
+      "logprob": -0.0007659838884137571
     },
     {
       "text": " ",
-      "start": 18.18,
-      "end": 18.26,
+      "start": 16.079,
+      "end": 16.16,
       "type": "spacing",
-      "logprob": -0.00018714107864070684
+      "logprob": -0.00015245705435518175
     },
     {
       "text": "me",
-      "start": 18.26,
-      "end": 18.38,
+      "start": 16.16,
+      "end": 16.28,
       "type": "word",
-      "logprob": -0.00018714107864070684
+      "logprob": -0.00015245705435518175
     },
     {
       "text": " ",
-      "start": 18.38,
-      "end": 18.44,
+      "start": 16.28,
+      "end": 16.34,
       "type": "spacing",
-      "logprob": -0.00009393251093570143
+      "logprob": -0.00011085849109804258
     },
     {
       "text": "despierta",
-      "start": 18.44,
-      "end": 19.52,
+      "start": 16.34,
+      "end": 17.42,
       "type": "word",
-      "logprob": -0.0005202452577779897
+      "logprob": -0.0006972869539620458
     },
     {
       "text": " ",
-      "start": 19.52,
-      "end": 19.66,
+      "start": 17.42,
+      "end": 17.54,
       "type": "spacing",
-      "logprob": -0.0000213382354559144
+      "logprob": -0.00012027494085486978
     },
     {
       "text": "por",
-      "start": 19.66,
+      "start": 17.54,
+      "end": 17.76,
+      "type": "word",
+      "logprob": -0.00012027494085486978
+    },
+    {
+      "text": " ",
+      "start": 17.76,
+      "end": 17.82,
+      "type": "spacing",
+      "logprob": -0.000005364403477869928
+    },
+    {
+      "text": "la",
+      "start": 17.82,
+      "end": 17.92,
+      "type": "word",
+      "logprob": -0.000005364403477869928
+    },
+    {
+      "text": " ",
+      "start": 17.92,
+      "end": 18.02,
+      "type": "spacing",
+      "logprob": -0.0002356490003876388
+    },
+    {
+      "text": "noche",
+      "start": 18.02,
+      "end": 18.52,
+      "type": "word",
+      "logprob": -0.0002356490003876388
+    },
+    {
+      "text": " ",
+      "start": 18.52,
+      "end": 18.52,
+      "type": "spacing",
+      "logprob": -0.000041960789531003684
+    },
+    {
+      "text": "y",
+      "start": 19.02,
+      "end": 19.1,
+      "type": "word",
+      "logprob": -0.000041960789531003684
+    },
+    {
+      "text": " ",
+      "start": 19.1,
+      "end": 19.26,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "me",
+      "start": 19.26,
+      "end": 19.46,
+      "type": "word",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": " ",
+      "start": 19.46,
+      "end": 19.52,
+      "type": "spacing",
+      "logprob": -0.00001597391747054644
+    },
+    {
+      "text": "hace",
+      "start": 19.52,
       "end": 19.86,
       "type": "word",
-      "logprob": -0.0000213382354559144
+      "logprob": -0.00001597391747054644
     },
     {
       "text": " ",
       "start": 19.86,
       "end": 19.92,
       "type": "spacing",
-      "logprob": -0.0000023841830625315197
-    },
-    {
-      "text": "la",
-      "start": 19.92,
-      "end": 20.02,
-      "type": "word",
-      "logprob": -0.0000023841830625315197
-    },
-    {
-      "text": " ",
-      "start": 20.02,
-      "end": 20.12,
-      "type": "spacing",
-      "logprob": -0.00025412190007045865
-    },
-    {
-      "text": "noche",
-      "start": 20.14,
-      "end": 20.62,
-      "type": "word",
-      "logprob": -0.00025412190007045865
-    },
-    {
-      "text": " ",
-      "start": 20.62,
-      "end": 20.62,
-      "type": "spacing",
-      "logprob": -0.00009274052717955783
-    },
-    {
-      "text": "y",
-      "start": 21.12,
-      "end": 21.2,
-      "type": "word",
-      "logprob": -0.00009274052717955783
-    },
-    {
-      "text": " ",
-      "start": 21.2,
-      "end": 21.36,
-      "type": "spacing",
-      "logprob": -0.00000250339189733495
-    },
-    {
-      "text": "me",
-      "start": 21.36,
-      "end": 21.56,
-      "type": "word",
-      "logprob": -0.00000250339189733495
-    },
-    {
-      "text": " ",
-      "start": 21.56,
-      "end": 21.62,
-      "type": "spacing",
-      "logprob": -0.00003123234637314454
-    },
-    {
-      "text": "hace",
-      "start": 21.62,
-      "end": 21.96,
-      "type": "word",
-      "logprob": -0.00003123234637314454
-    },
-    {
-      "text": " ",
-      "start": 21.96,
-      "end": 22.04,
-      "type": "spacing",
-      "logprob": -0.00023588736075907946
+      "logprob": -0.0003197873884346336
     },
     {
       "text": "temblar,",
-      "start": 22.04,
-      "end": 22.54,
+      "start": 19.92,
+      "end": 20.44,
       "type": "word",
-      "logprob": -0.00020296385355322855
+      "logprob": -0.00024266453999644
     },
     {
       "text": " ",
-      "start": 22.54,
-      "end": 22.76,
+      "start": 20.44,
+      "end": 20.66,
       "type": "spacing",
-      "logprob": -0.000003576272320060525
+      "logprob": -0.000004172316494077677
     },
     {
       "text": "me",
-      "start": 22.76,
-      "end": 22.94,
+      "start": 20.66,
+      "end": 20.84,
       "type": "word",
-      "logprob": -0.000003576272320060525
+      "logprob": -0.000004172316494077677
     },
     {
       "text": " ",
-      "start": 22.94,
-      "end": 22.98,
+      "start": 20.84,
+      "end": 20.88,
       "type": "spacing",
-      "logprob": -0.007671656087040901
+      "logprob": -0.00031990656862035394
     },
     {
       "text": "hace",
-      "start": 23,
-      "end": 23.32,
+      "start": 20.9,
+      "end": 21.22,
       "type": "word",
-      "logprob": -0.007671656087040901
+      "logprob": -0.00031990656862035394
     },
     {
       "text": " ",
-      "start": 23.32,
-      "end": 23.38,
+      "start": 21.22,
+      "end": 21.28,
       "type": "spacing",
-      "logprob": -0.00009059495641849935
+      "logprob": -0.00007676783570786938
     },
     {
       "text": "llorar.",
-      "start": 23.38,
-      "end": 24,
+      "start": 21.28,
+      "end": 21.88,
       "type": "word",
-      "logprob": -0.000053812126550058436
+      "logprob": -0.00004533190245378397
     },
     {
       "text": " ",
-      "start": 24,
-      "end": 24.02,
+      "start": 21.88,
+      "end": 22.22,
       "type": "spacing",
       "logprob": 0
     },
     {
-      "text": "Oh,",
-      "start": 24.32,
-      "end": 24.52,
+      "text": "Uh,",
+      "start": 22.24,
+      "end": 22.42,
       "type": "word",
-      "logprob": -0.00008165354787100416
+      "logprob": -0.00018499043411187208
     },
     {
       "text": " ",
-      "start": 24.52,
-      "end": 24.52,
+      "start": 22.42,
+      "end": 22.42,
       "type": "spacing",
-      "logprob": -0.00011920218821614981
+      "logprob": -0.00015925093612167984
     },
     {
       "text": "¿qué",
-      "start": 26.22,
-      "end": 26.42,
+      "start": 24.12,
+      "end": 24.32,
       "type": "word",
-      "logprob": -0.00023987749591469765
+      "logprob": -0.0004779576884175185
     },
     {
       "text": " ",
-      "start": 26.42,
-      "end": 26.58,
+      "start": 24.32,
+      "end": 24.48,
       "type": "spacing",
-      "logprob": -0.00010549465514486656
+      "logprob": -0.00008570780482841656
     },
     {
       "text": "será?",
-      "start": 26.58,
-      "end": 27.2,
+      "start": 24.48,
+      "end": 25.1,
       "type": "word",
-      "logprob": -0.0000904753054783214
+      "logprob": -0.00007404979587590787
     },
     {
       "text": " ",
-      "start": 27.2,
-      "end": 27.38,
+      "start": 25.1,
+      "end": 25.28,
       "type": "spacing",
       "logprob": 0
     },
     {
       "text": "Son",
-      "start": 28.76,
-      "end": 29.02,
+      "start": 26.64,
+      "end": 26.9,
       "type": "word",
-      "logprob": -0.000539634027518332
+      "logprob": -0.0004741021548397839
     },
     {
       "text": " ",
-      "start": 29.02,
-      "end": 29.1,
+      "start": 26.9,
+      "end": 27,
       "type": "spacing",
-      "logprob": -0.00019453064305707812
+      "logprob": -0.00022480344341602176
     },
     {
       "text": "fantasmas,",
-      "start": 29.1,
-      "end": 29.92,
+      "start": 27,
+      "end": 27.78,
       "type": "word",
-      "logprob": -0.00015743808326078578
+      "logprob": -0.00017131076456280425
     },
     {
       "text": " ",
-      "start": 29.92,
-      "end": 30.04,
+      "start": 27.78,
+      "end": 27.94,
       "type": "spacing",
-      "logprob": -0.000028490614567999728
+      "logprob": -0.00004756337511935271
     },
     {
       "text": "somos",
-      "start": 30.04,
-      "end": 30.42,
+      "start": 27.94,
+      "end": 28.32,
       "type": "word",
-      "logprob": -0.000028490614567999728
+      "logprob": -0.00004756337511935271
     },
     {
       "text": " ",
-      "start": 30.42,
-      "end": 30.48,
+      "start": 28.32,
+      "end": 28.38,
       "type": "spacing",
-      "logprob": -0.00007319182623177767
+      "logprob": -0.00007891343557275832
     },
     {
       "text": "fantasmas.",
-      "start": 30.48,
-      "end": 31.3,
+      "start": 28.38,
+      "end": 29.2,
       "type": "word",
-      "logprob": -0.007966406115156133
+      "logprob": -0.018055784851458156
     },
     {
       "text": " ",
-      "start": 31.3,
-      "end": 31.4,
+      "start": 29.2,
+      "end": 29.3,
       "type": "spacing",
-      "logprob": -0.0003743662964552641
+      "logprob": -0.000692961853928864
     },
     {
       "text": "Siento",
-      "start": 31.4,
-      "end": 31.94,
+      "start": 29.3,
+      "end": 29.84,
       "type": "word",
-      "logprob": -0.00048726718523539603
+      "logprob": -0.0006135402654763311
     },
     {
       "text": " ",
-      "start": 31.94,
-      "end": 32.02,
+      "start": 29.84,
+      "end": 29.92,
       "type": "spacing",
-      "logprob": -5.960462772236497e-7
+      "logprob": -8.344646857949556e-7
     },
     {
       "text": "la",
-      "start": 32.02,
-      "end": 32.119,
+      "start": 29.92,
+      "end": 30.02,
       "type": "word",
-      "logprob": -5.960462772236497e-7
+      "logprob": -8.344646857949556e-7
     },
     {
       "text": " ",
-      "start": 32.119,
-      "end": 32.22,
+      "start": 30.02,
+      "end": 30.12,
       "type": "spacing",
-      "logprob": -0.0018289043800905347
+      "logprob": -0.0010519453790038824
     },
     {
       "text": "puerta",
-      "start": 32.22,
-      "end": 32.659,
+      "start": 30.12,
+      "end": 30.56,
       "type": "word",
-      "logprob": -0.0018289043800905347
+      "logprob": -0.0010519453790038824
     },
     {
       "text": " ",
-      "start": 32.659,
-      "end": 32.74,
+      "start": 30.56,
+      "end": 30.64,
       "type": "spacing",
-      "logprob": -0.0009274948388338089
+      "logprob": -0.0009129646932706237
     },
     {
       "text": "tocar",
-      "start": 32.74,
-      "end": 33.08,
+      "start": 30.64,
+      "end": 30.98,
       "type": "word",
-      "logprob": -0.0009274948388338089
+      "logprob": -0.0009129646932706237
     },
     {
       "text": " ",
-      "start": 33.08,
-      "end": 33.16,
+      "start": 30.98,
+      "end": 31.06,
       "type": "spacing",
-      "logprob": -0.0001282609737245366
+      "logprob": -0.000256982195423916
     },
     {
       "text": "tres",
-      "start": 33.16,
-      "end": 33.38,
+      "start": 31.06,
+      "end": 31.28,
       "type": "word",
-      "logprob": -0.0001282609737245366
+      "logprob": -0.000256982195423916
     },
     {
       "text": " ",
-      "start": 33.38,
-      "end": 33.48,
+      "start": 31.28,
+      "end": 31.36,
       "type": "spacing",
-      "logprob": -0.00003886147169396281
+      "logprob": -0.00010585224663373083
     },
     {
       "text": "veces.",
-      "start": 33.48,
-      "end": 33.96,
+      "start": 31.38,
+      "end": 31.86,
       "type": "word",
-      "logprob": -0.0005672717525158077
+      "logprob": -0.0019432944124370504
     },
     {
       "text": " ",
-      "start": 33.96,
-      "end": 34.14,
+      "start": 31.86,
+      "end": 32.04,
       "type": "spacing",
-      "logprob": -0.021017687395215034
+      "logprob": -0.07074712216854095
     },
     {
       "text": "Oh,",
-      "start": 34.14,
-      "end": 34.3,
+      "start": 32.04,
+      "end": 32.2,
       "type": "word",
-      "logprob": -0.014014930759913113
+      "logprob": -0.04717023169481157
     },
     {
       "text": " ",
-      "start": 34.3,
-      "end": 34.36,
+      "start": 32.2,
+      "end": 32.259,
       "type": "spacing",
-      "logprob": -0.00004410646579344757
+      "logprob": -0.00003242440288886428
     },
     {
       "text": "¿quién",
-      "start": 34.36,
-      "end": 34.62,
+      "start": 32.259,
+      "end": 32.52,
       "type": "word",
-      "logprob": -0.0004952428068160467
+      "logprob": -0.0008860600404053306
     },
     {
       "text": " ",
-      "start": 34.62,
-      "end": 34.74,
+      "start": 32.52,
+      "end": 32.619,
       "type": "spacing",
-      "logprob": -0.00014494798961095512
+      "logprob": -0.00015138434537220746
     },
     {
       "text": "será?",
-      "start": 34.74,
-      "end": 35.12,
+      "start": 32.619,
+      "end": 33.02,
       "type": "word",
-      "logprob": -0.00011681669675454032
+      "logprob": -0.00012227572387928375
     },
     {
       "text": " ",
-      "start": 35.12,
-      "end": 35.12,
+      "start": 33.02,
+      "end": 33.02,
       "type": "spacing",
       "logprob": 0
     },
     {
-      "text": "Oh,",
-      "start": 35.46,
-      "end": 35.56,
+      "text": "Uh,",
+      "start": 33.36,
+      "end": 33.46,
       "type": "word",
-      "logprob": -0.00005888685139628554
+      "logprob": -0.00018749015309064512
     },
     {
       "text": " ",
-      "start": 35.56,
-      "end": 35.56,
+      "start": 33.46,
+      "end": 33.46,
       "type": "spacing",
-      "logprob": -0.00008487341256113723
+      "logprob": -0.0001137191939051263
     },
     {
       "text": "¿qué",
-      "start": 36.9,
-      "end": 37.12,
+      "start": 34.8,
+      "end": 35.02,
       "type": "word",
-      "logprob": -0.00011821863699879032
+      "logprob": -0.0001311513642576756
     },
     {
       "text": " ",
-      "start": 37.12,
-      "end": 37.26,
+      "start": 35.02,
+      "end": 35.16,
       "type": "spacing",
-      "logprob": -0.00008964136941358447
+      "logprob": -0.00009190614218823612
     },
     {
       "text": "será?",
-      "start": 37.26,
-      "end": 37.82,
+      "start": 35.16,
+      "end": 35.72,
       "type": "word",
-      "logprob": -0.00007450257344316924
+      "logprob": -0.00009219221683451906
     },
     {
       "text": " ",
-      "start": 37.82,
-      "end": 38.06,
+      "start": 35.72,
+      "end": 35.96,
       "type": "spacing",
       "logprob": 0
     },
     {
       "text": "Va",
-      "start": 39.38,
-      "end": 39.5,
+      "start": 37.28,
+      "end": 37.4,
       "type": "word",
-      "logprob": -0.10976725816726685
+      "logprob": -0.04988748952746391
     },
     {
       "text": " ",
-      "start": 39.5,
-      "end": 39.58,
+      "start": 37.4,
+      "end": 37.48,
       "type": "spacing",
-      "logprob": -0.0012688927818089724
+      "logprob": -0.001256391522474587
     },
     {
       "text": "suspirando",
-      "start": 39.6,
-      "end": 40.56,
+      "start": 37.48,
+      "end": 38.46,
       "type": "word",
-      "logprob": -0.0005538550147321075
+      "logprob": -0.0005543139355722815
     },
     {
       "text": " ",
-      "start": 40.56,
-      "end": 40.7,
+      "start": 38.46,
+      "end": 38.58,
       "type": "spacing",
-      "logprob": -0.0000015497195136049413
+      "logprob": -0.000001311301275563892
     },
     {
       "text": "por",
-      "start": 40.7,
-      "end": 40.86,
+      "start": 38.58,
+      "end": 38.76,
       "type": "word",
-      "logprob": -0.0000015497195136049413
+      "logprob": -0.000001311301275563892
     },
     {
       "text": " ",
-      "start": 40.86,
-      "end": 40.92,
+      "start": 38.76,
+      "end": 38.82,
       "type": "spacing",
-      "logprob": -0.00003015949550899677
+      "logprob": -0.000004529942543740617
     },
     {
       "text": "las",
-      "start": 40.94,
-      "end": 41.16,
+      "start": 38.82,
+      "end": 39.06,
       "type": "word",
-      "logprob": -0.00003015949550899677
+      "logprob": -0.000004529942543740617
     },
     {
       "text": " ",
-      "start": 41.16,
-      "end": 41.22,
+      "start": 39.06,
+      "end": 39.1,
       "type": "spacing",
-      "logprob": -0.0032491295132786036
+      "logprob": -0.0031226943247020245
     },
     {
       "text": "alcobas",
-      "start": 41.22,
-      "end": 42.04,
+      "start": 39.1,
+      "end": 39.94,
       "type": "word",
-      "logprob": -0.0016041561841900278
+      "logprob": -0.0015612347870046506
     },
     {
       "text": " ",
-      "start": 42.04,
-      "end": 42.12,
+      "start": 39.94,
+      "end": 40.02,
       "type": "spacing",
-      "logprob": -0.00006151010165922344
+      "logprob": -0.00010299152199877426
     },
     {
       "text": "y",
-      "start": 42.12,
-      "end": 42.2,
+      "start": 40.02,
+      "end": 40.1,
       "type": "word",
-      "logprob": -0.00006151010165922344
+      "logprob": -0.00010299152199877426
     },
     {
       "text": " ",
-      "start": 42.2,
-      "end": 42.3,
+      "start": 40.1,
+      "end": 40.2,
       "type": "spacing",
-      "logprob": -0.0006505518686026335
+      "logprob": -0.0010665925219655037
     },
     {
       "text": "susurrando",
-      "start": 42.3,
-      "end": 43.3,
+      "start": 40.2,
+      "end": 41.06,
       "type": "word",
-      "logprob": -0.0012056962645146997
+      "logprob": -0.002012476365780458
     },
     {
       "text": " ",
-      "start": 43.3,
-      "end": 43.38,
+      "start": 41.06,
+      "end": 41.12,
       "type": "spacing",
-      "logprob": -0.05941687896847725
+      "logprob": -0.02071285992860794
     },
     {
-      "text": "besos",
-      "start": 43.38,
-      "end": 43.8,
+      "text": "un",
+      "start": 41.12,
+      "end": 41.22,
       "type": "word",
-      "logprob": -0.03565522950630111
+      "logprob": -0.02071285992860794
     },
     {
       "text": " ",
-      "start": 43.8,
-      "end": 43.88,
+      "start": 41.22,
+      "end": 41.3,
       "type": "spacing",
-      "logprob": -0.6307564973831177
+      "logprob": -0.01009288989007473
     },
     {
-      "text": "de",
-      "start": 43.88,
-      "end": 43.98,
+      "text": "beso",
+      "start": 41.3,
+      "end": 41.66,
       "type": "word",
-      "logprob": -0.6307564973831177
+      "logprob": -0.01009288989007473
     },
     {
       "text": " ",
-      "start": 43.98,
-      "end": 44.08,
+      "start": 41.66,
+      "end": 41.76,
       "type": "spacing",
-      "logprob": -0.43325817584991455
+      "logprob": -0.6026491522789001
     },
     {
-      "text": "droga.",
-      "start": 44.08,
-      "end": 44.6,
+      "text": "te",
+      "start": 41.76,
+      "end": 41.9,
       "type": "word",
-      "logprob": -0.36319294820229214
+      "logprob": -0.6026491522789001
     },
     {
       "text": " ",
-      "start": 44.6,
-      "end": 44.72,
+      "start": 41.9,
+      "end": 42.04,
       "type": "spacing",
-      "logprob": -0.11162158101797104
+      "logprob": -0.05453626811504364
     },
     {
-      "text": "¿Con",
-      "start": 44.72,
-      "end": 44.96,
+      "text": "roba.",
+      "start": 42.04,
+      "end": 42.48,
       "type": "word",
-      "logprob": -0.3407392334192991
+      "logprob": -0.022188941994681955
     },
     {
       "text": " ",
-      "start": 44.96,
-      "end": 45.04,
+      "start": 42.48,
+      "end": 42.62,
       "type": "spacing",
-      "logprob": -0.0038520910311490297
+      "logprob": -0.450480192899704
     },
     {
-      "text": "quién",
-      "start": 45.04,
-      "end": 45.2,
+      "text": "Oh,",
+      "start": 42.62,
+      "end": 42.62,
       "type": "word",
-      "logprob": -0.0038520910311490297
+      "logprob": -0.30032326776290574
     },
     {
       "text": " ",
-      "start": 45.2,
-      "end": 45.22,
+      "start": 42.62,
+      "end": 42.94,
       "type": "spacing",
-      "logprob": -0.31838202476501465
+      "logprob": -0.017824934795498848
+    },
+    {
+      "text": "¿quién",
+      "start": 42.94,
+      "end": 43.1,
+      "type": "word",
+      "logprob": -0.018069618071118992
+    },
+    {
+      "text": " ",
+      "start": 43.1,
+      "end": 43.12,
+      "type": "spacing",
+      "logprob": -0.03924371674656868
     },
     {
       "text": "escucha?",
-      "start": 45.22,
-      "end": 45.9,
+      "start": 43.12,
+      "end": 43.8,
       "type": "word",
-      "logprob": -0.2786659182602307
+      "logprob": -0.03436951088224305
     }
   ],
-  "transcription_id": "mkoasQxIt824XLDkfZye",
-  "audio_duration_secs": 46.7431875
+  "transcription_id": "VDwtIzxbiJgA48BG9hch",
+  "audio_duration_secs": 44.6431875
 }
