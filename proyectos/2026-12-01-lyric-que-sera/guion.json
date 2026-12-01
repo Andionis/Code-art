@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-que-sera",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Ohhhhhhhhh, ¿qué será?, ¿qué será? Que jura el profeta, canta el poeta",
+      "clave": "ohhhhhhhhh"
+    },
+    {
+      "texto": "Y están gritando en la maqueta, oh, ¿qué será?",
+      "clave": "gritando"
+    },
+    {
+      "texto": "Que me despierta por la noche",
+      "clave": "despierta"
+    },
+    {
+      "texto": "Y me hace temblar, me hace llorar",
+      "clave": "temblar"
+    },
+    {
+      "texto": "Son fantasmas, somos fantasmas",
+      "clave": "fantasmas"
+    },
+    {
+      "texto": "Siento la puerta tocar tres veces, oh, ¿quién será?",
+      "clave": "siento"
+    },
+    {
+      "texto": "Van suspirando por las alcobas",
+      "clave": "suspirando"
+    },
+    {
+      "texto": "Y susurrando versos de trova, ponte a escuchar",
+      "clave": "susurrando"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 42.9,
+    "marca": false,
+    "velocidad": 0.75
+  }
+}
