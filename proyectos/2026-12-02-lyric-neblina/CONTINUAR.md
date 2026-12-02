@@ -27,3 +27,10 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Para seguir en un chat nuevo
 
 Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el proyecto 2026-12-02-lyric-neblina»**.
+
+## Este video
+- Canción: Anuel AA – Neblina (mp3), de 157,95 a 178,75 s (el puente «Ella dice que te ama…»); funde 20,3 s.
+- Fondo: grabación de pantalla (1080×698), ida y vuelta al 0,75.
+- v2 (lo pidió): la vuelta del fondo frena suave y se mezcla con transparencia; letra blanca #ffffff (plano propio en video/planos/01-letra.js).
+- v3 (lo pidió): con «entiende la situación», «woh-oh, oh-oh» y «oh-oh, oh-oh» (tiempos corregidos a mano con lo oído).
+- [x] Aprobado v3. Final 60 fps: salida/2026-12-02-lyric-neblina/Anuel AA - Neblina (letra).mp4
