@@ -2,17 +2,57 @@
   "titulo": "Cómo cruza el océano un mensaje de WhatsApp",
   "idioma": "es",
   "subtitulos": "arriba",
+  "voz": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ"
+  },
   "frases": [
-    { "texto": "¿Cómo llega tu WhatsApp al otro lado del océano en menos de un segundo?", "clave": "océano", "hook": true },
-    { "texto": "No va por el cielo ni por un satélite: va por el fondo del mar.", "clave": "fondo", "hook": true },
-    { "texto": "En el camino, tu mensaje se convierte en pulsos de luz.", "clave": "luz" },
-    { "texto": "Y esa luz viaja por un hilo de vidrio tan fino como un pelo.", "clave": "pelo" },
-    { "texto": "Ese hilo va dentro de un cable del grosor de una manguera, tirado en el fondo del océano.", "clave": "manguera" },
-    { "texto": "Hay casi 600 cables así, y juntos le darían más de 30 vueltas a la Tierra.", "dicho": "Hay casi seiscientos cables así, y juntos le darían más de treinta vueltas a la Tierra.", "clave": "vueltas" },
-    { "texto": "Por ahí pasa casi todo lo que viaja entre continentes: más del 99 %.", "dicho": "Por ahí pasa casi todo lo que viaja entre continentes: más del noventa y nueve por ciento.", "clave": "99 %" },
-    { "texto": "Y la luz va tan rápido que cruza el océano en menos de una décima de segundo.", "clave": "décima" },
-    { "texto": "¿Y qué los rompe? No los tiburones: la mayoría de las veces, las anclas y las redes de los barcos.", "clave": "anclas" },
-    { "texto": "Así que tu mensaje no vuela: bucea.", "clave": "bucea" },
-    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+    {
+      "texto": "¿Cómo llega tu WhatsApp al otro lado del océano en menos de un segundo?",
+      "clave": "océano",
+      "hook": true
+    },
+    {
+      "texto": "No va por el cielo ni por un satélite: va por el fondo del mar.",
+      "clave": "fondo",
+      "hook": true
+    },
+    {
+      "texto": "En el camino, tu mensaje se convierte en pulsos de luz.",
+      "clave": "luz"
+    },
+    {
+      "texto": "Y esa luz viaja por un hilo de vidrio tan fino como un pelo.",
+      "clave": "pelo"
+    },
+    {
+      "texto": "Ese hilo va dentro de un cable del grosor de una manguera, tirado en el fondo del océano.",
+      "clave": "manguera"
+    },
+    {
+      "texto": "Hay casi 600 cables así, y juntos le darían más de 30 vueltas a la Tierra.",
+      "dicho": "Hay casi seiscientos cables así, y juntos le darían más de treinta vueltas a la Tierra.",
+      "clave": "vueltas"
+    },
+    {
+      "texto": "Por ahí pasa casi todo lo que viaja entre continentes: más del 99 %.",
+      "dicho": "Por ahí pasa casi todo lo que viaja entre continentes: más del noventa y nueve por ciento.",
+      "clave": "99 %"
+    },
+    {
+      "texto": "Y la luz va tan rápido que cruza el océano en menos de una décima de segundo.",
+      "clave": "décima"
+    },
+    {
+      "texto": "¿Y qué los rompe? No los tiburones: la mayoría de las veces, las anclas y las redes de los barcos.",
+      "clave": "anclas"
+    },
+    {
+      "texto": "Así que tu mensaje no vuela: bucea.",
+      "clave": "bucea"
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
   ]
 }
