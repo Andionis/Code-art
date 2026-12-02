@@ -143,5 +143,5 @@ export function dibuja(g, t) {
   red(g, xr2, t);
   polvo(g, Math.min(1080, xr2), YA, ((t - Tred) % 0.5) * 2, 0.6 * (t > Tred && xr2 < 1150 ? 1 : 0));
   velo(g, 0.4);
-  marcaDeAgua(g);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

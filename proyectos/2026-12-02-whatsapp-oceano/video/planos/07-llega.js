@@ -48,5 +48,5 @@ export function dibuja(g, t) {
   }
   k.brillo(g, cx + (BX + BISEL - PW / 2) * esc, cy + (BY + BISEL - PH / 2) * esc, 600, VERDE, 0.35 * pulso(t, Tami + 0.05, 0.3));
   velo(g, 0.35);
-  marcaDeAgua(g);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

@@ -155,5 +155,5 @@ export function dibuja(g, t) {
   const ad = su(tr(t, Tdec - 0.2, Tdec + 0.1));
   k.pastilla(g, 540, 1640, "0,05", "s", "120,255,170", ad, 120);
   velo(g, 0.4);
-  marcaDeAgua(g);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

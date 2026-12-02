@@ -62,5 +62,5 @@ export function dibuja(g, t) {
   const f = su(tr(t, Tfin - 0.35, Tfin - 0.05));
   if (f > 0) { g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(150,255,190,${0.85 * f})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   velo(g, 0.3);
-  marcaDeAgua(g);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }
