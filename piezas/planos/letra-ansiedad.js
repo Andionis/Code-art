@@ -1,10 +1,11 @@
 // PLANTILLA: lyric video «estilo Ansiedad» (plantillas.md). La copia y prepara piezas/lyric/estilo-ansiedad.mjs.
 // - El fondo, a color y en su formato, sin recortar: ocupa en el lienzo el rectángulo de fondo/formato.json
 //   ({ x, y, w, h }), y el render se recorta luego a ese rectángulo (el video final queda en el formato del fondo).
-// - En bucle de ida y vuelta (hacia delante y en reverso) al 75 % ("velocidad" en guion.json → "lyric").
+// - En bucle de ida y vuelta (hacia delante y en reverso) al 75 % ("velocidad" en guion.json → "lyric"); en cada
+//   vuelta frena suave y se funde con una leve transparencia (sin golpe).
 // - Sin destellos, sin latidos, sin marca de agua; solo una sombra suave abajo para que se lea la letra.
-// - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, gris claro, sin brillo ni color, 60 px; una sola
-//   línea de 3 palabras o más, y cada palabra sale cuando se canta.
+// - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, blanca, sin brillo ni color, 60 px; una sola
+//   línea de 3 palabras como mucho, y cada palabra sale cuando se canta, siempre centrada en lo que ya salió.
 // - Al final, la letra se va y la música sigue mientras todo se funde a negro ("funde" en guion.json → "lyric").
 import * as k from "#kit";
 import { v } from "#voz";
@@ -31,30 +32,45 @@ const FPS_FONDO = 30;
 function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
-  // ida y vuelta, más lento; entre dos fotogramas, mezclados para que no dé tirones
-  const N = cuadros.length, per = Math.max(1, 2 * (N - 1)), pos = t * FPS_FONDO * VEL;
-  const idx = (q) => { q = ((q % per) + per) % per; return q < N ? q : per - q; };
-  const q0 = Math.floor(pos), fr = pos - q0;
-  g.drawImage(cuadros[idx(q0)], FX, FY, FW, FH);
-  if (fr > 0.01) { g.globalAlpha = fr; g.drawImage(cuadros[idx(q0 + 1)], FX, FY, FW, FH); g.globalAlpha = 1; }
+  // ida y vuelta, más lento; entre dos fotogramas, mezclados para que no dé tirones.
+  // En cada vuelta, el video frena con suavidad (esquina redondeada) y se funde con una leve transparencia.
+  const N = cuadros.length, M = Math.max(1, N - 1), per = 2 * M, pos = t * FPS_FONDO * VEL;
+  const E = Math.min(M * 0.45, 0.7 * FPS_FONDO * VEL); // ~0,7 s de vuelta suave
+  let p = ((pos % per) + per) % per, f, w = 0;
+  const u = p <= M ? p : per - p; // 0..M..0
+  if (M - u < E) { const d = M - u; f = M - E / 2 - (d * d) / (2 * E); w = 1 - d / E; }
+  else if (u < E) { f = E / 2 + (u * u) / (2 * E); w = 1 - u / E; }
+  else f = u;
+  const dibujaEn = (x, a) => {
+    x = Math.max(0, Math.min(M, x));
+    const q0 = Math.floor(x), fr = x - q0;
+    g.globalAlpha = a; g.drawImage(cuadros[q0], FX, FY, FW, FH);
+    if (fr > 0.01 && q0 + 1 < N) { g.globalAlpha = a * fr; g.drawImage(cuadros[q0 + 1], FX, FY, FW, FH); }
+    g.globalAlpha = 1;
+  };
+  dibujaEn(f, 1);
+  if (w > 0) { // la leve transparencia: un fundido con lo de unos fotogramas antes
+    const s = k.suave(w), lejos = u < E ? f + E * 0.6 : f - E * 0.6;
+    dibujaEn(lejos, 0.35 * s);
+  }
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
-  s.addColorStop(0, "rgba(0,0,0,0)"); s.addColorStop(1, "rgba(0,0,0,0.55)");
+  s.addColorStop(0, "rgba(0,0,0,0)"); s.addColorStop(1, "rgba(0,0,0,0.6)");
   g.fillStyle = s; g.fillRect(FX, FY, FW, FH);
 }
 
-// --- la letra: gruesa y estrecha, esquinas algo redondeadas (un trazo fino), gris claro, sin brillo;
-// una sola línea de 3 palabras o más, y cada palabra sale cuando se canta.
+// --- la letra: gruesa y estrecha, esquinas algo redondeadas (un trazo fino), blanca, sin brillo;
+// una sola línea de 3 palabras como mucho, y cada palabra sale cuando se canta, centrada.
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
-const GRIS = "#d0d0d2", TAM = 60, ESP = 2, Y = FY + FH * 0.62;
+const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH * 0.62;
 const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
-// los trozos: cada frase, en grupos de 3 palabras (si sobran 1 o 2, van con el último grupo)
+// los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
 const trozos = [];
 for (const f of v.frases) {
   const ws = v.palabras.filter((w) => w.frase === f.n);
-  const n = Math.max(1, Math.floor(ws.length / 3));
+  const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
   for (let j = 0, i0 = 0; j < n; j++) {
     const c = Math.ceil((ws.length - i0) / (n - j));
     trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
@@ -72,8 +88,9 @@ function coloca(g) {
     for (const p of tr.ps) p.ancho = anchoDe(g, p.texto);
     const total = tr.ps.reduce((s, p) => s + p.ancho, 0) + hueco * (tr.ps.length - 1);
     tr.esc = Math.min(1, (FW * 0.9) / total); // si la línea no cabe en el ancho del video, un poco más chica
-    let x = CX - total / 2;
-    for (const p of tr.ps) { p.x = x; x += p.ancho + hueco; }
+    let x = 0;
+    for (const p of tr.ps) { p.rel = x; x += p.ancho + hueco; }
+    tr.hueco = hueco;
     tr.inicio = tr.ps[0].w.inicio; tr.fin = tr.ps[tr.ps.length - 1].w.fin;
   }
   colocado = true;
@@ -89,13 +106,16 @@ function letra(g, t) {
     if (t < tr.inicio - 0.08 || t > z + 0.15) return;
     const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
     g.save(); g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
-    for (const p of tr.ps) {
-      const a = p.w.inicio - 0.06;
-      if (t < a) continue;
-      const ent = k.suave(k.tramo(t, a, a + 0.1));
-      g.globalAlpha = ent * sal;
-      escribe(g, p.texto, p.x, Y + 6 * (1 - ent));
-    }
+    // centrada siempre en lo que ya ha salido: una palabra sola va en el medio, y la línea se recoloca suave
+    const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
+    let W = 0;
+    tr.ps.forEach((p, j) => { W += ents[j] * (p.ancho + (j ? tr.hueco : 0)); });
+    const x0 = CX - W / 2;
+    tr.ps.forEach((p, j) => {
+      if (t < p.w.inicio - 0.06) return;
+      g.globalAlpha = ents[j] * sal;
+      escribe(g, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
+    });
     g.restore();
     g.globalAlpha = 1;
   });

@@ -45,7 +45,8 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
 (final en `salida/2026-11-28-lyric-ansiedad-fuerza-regida/`). No lleva guion, voz ni cierre: la canción es la voz.
 
 **Lo que se le pide** (en un solo mensaje, solo lo que falte; si ya lo mandó, no se pide):
-1. el video de fondo;
+1. el video de fondo (si manda varios, se unen en el orden en que los subió, con un fundido corto de 0,3 s, al
+   formato del primero);
 2. la canción: un mp3, o un video del que se saca el audio (puede ser el mismo video de fondo); y desde qué segundo
    empieza (si no lo dice, desde donde empieza a cantar, con 1-2 s de música antes);
 3. la letra (si no la manda, se saca de lo que se oye, o del texto en pantalla si el video la trae, y se le enseña).
@@ -66,11 +67,14 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
 **El look aprobado** (en `piezas/planos/letra-ansiedad.js`; no se cambia salvo que lo pida):
 - Fondo: a color, en su formato original, sin recortar (el video final queda en ese formato: horizontal si el fondo
   lo es), sin oscurecer (solo una sombra suave abajo para leer la letra). En bucle de ida y vuelta (hacia delante y
-  en reverso) al 75 %, con los fotogramas mezclados para que no dé tirones.
+  en reverso) al 75 %, con los fotogramas mezclados para que no dé tirones; en cada vuelta frena suave y se funde con
+  una leve transparencia, sin golpe (lo pidió en La Monda).
 - Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo, sin marca de agua.
 - Letra: Sofia Sans Extra Condensed Black (`letra/`, la más parecida a la foto que mandó: gruesa, estrecha, esquinas
-  algo redondeadas), mayúsculas, gris claro `#d0d0d2`, sin brillo ni color, 60 px. Una sola línea, abajo al centro,
-  de 3 palabras o más (cada frase en grupos de 3); las palabras aparecen una a una cuando se cantan. Sin ad-libs.
+  algo redondeadas), mayúsculas, blanca `#ffffff` (más clara, lo pidió), sin brillo ni color, 60 px. Una sola línea,
+  abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre
+  centrada en lo que ya salió (una palabra sola, en el medio; no se queda a un lado). Sin ad-libs. Modelo de la letra
+  y la vuelta: `proyectos/2026-12-02-lyric-la-monda`.
 - Final: tras la última palabra la letra se va, la música sigue un momento y imagen y música se desvanecen a negro.
 
 ## Promo en celular: «comenta la palabra» (~25 s)
