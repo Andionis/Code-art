@@ -35,3 +35,7 @@
   solamente yo le diga y lo haga»: cuando diga «estilo Ansiedad» (o «como el de Ansiedad»), se hace con
   `plantillas.md`, «Lyric video estilo Ansiedad», sin preguntar nada más que lo que falte (fondo, canción y desde qué
   segundo, letra).
+- «Quiero que las letras solo tengan mínimo 3 palabras por línea. Y que en cada pausa sea una sola palabra en el
+  medio, que no se quede en un lado» y «Me gusta ahora como aparecen las letras»: en el estilo Ansiedad, como mucho 3
+  palabras por línea, centradas en lo que ya salió; letra blanca; la vuelta del fondo, suave y con una leve
+  transparencia (`plantillas.md`).
