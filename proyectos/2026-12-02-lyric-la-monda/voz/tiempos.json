@@ -1,0 +1,379 @@
+{
+  "firma": "cancion",
+  "duracion": 33.5,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Ay, qué chimba cómo tú me mira'",
+      "clave": "chimba",
+      "inicio": 3.5,
+      "fin": 7.692
+    },
+    {
+      "n": 2,
+      "texto": "Acho, baby, tú, tú ere' la mondá",
+      "clave": "monda",
+      "inicio": 8.34,
+      "fin": 10.38
+    },
+    {
+      "n": 3,
+      "texto": "Sin brujería me tiene' amarrá'",
+      "clave": "brujeria",
+      "inicio": 10.76,
+      "fin": 13.02
+    },
+    {
+      "n": 4,
+      "texto": "Ven ven, pégate ven, lúcete",
+      "clave": "pegate",
+      "inicio": 15.059,
+      "fin": 20.36
+    },
+    {
+      "n": 5,
+      "texto": "Qué rico que sin buscarte te encontré",
+      "clave": "buscarte",
+      "inicio": 21.2,
+      "fin": 25.24
+    },
+    {
+      "n": 6,
+      "texto": "Ven, pégate",
+      "clave": "pegate",
+      "inicio": 26.1,
+      "fin": 27.62
+    },
+    {
+      "n": 7,
+      "texto": "Tú quieres contacto y lo sabe'",
+      "clave": "contacto",
+      "inicio": 27.9,
+      "fin": 29.592
+    },
+    {
+      "n": 8,
+      "texto": "Que quieres culear, ya se sabe",
+      "clave": "quieres",
+      "inicio": 30.3,
+      "fin": 32.44
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Ay,",
+      "inicio": 3.5,
+      "fin": 3.64,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 3.7,
+      "fin": 3.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "chimba",
+      "inicio": 4.02,
+      "fin": 5.5,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "cómo",
+      "inicio": 5.9,
+      "fin": 6.1,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 6.16,
+      "fin": 6.26,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 6.3,
+      "fin": 6.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mira'",
+      "inicio": 6.54,
+      "fin": 7.692,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Acho,",
+      "inicio": 8.34,
+      "fin": 8.54,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "baby,",
+      "inicio": 8.62,
+      "fin": 8.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tú,",
+      "inicio": 8.94,
+      "fin": 9.06,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 9.2,
+      "fin": 9.3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ere'",
+      "inicio": 9.3,
+      "fin": 9.42,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 9.54,
+      "fin": 9.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mondá",
+      "inicio": 9.8,
+      "fin": 10.38,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Sin",
+      "inicio": 10.76,
+      "fin": 11,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "brujería",
+      "inicio": 11.06,
+      "fin": 11.6,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "me",
+      "inicio": 11.66,
+      "fin": 11.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tiene'",
+      "inicio": 11.82,
+      "fin": 12.07,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "amarrá'",
+      "inicio": 12.18,
+      "fin": 13.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Ven",
+      "inicio": 15.059,
+      "fin": 15.58,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ven,",
+      "inicio": 16.3,
+      "fin": 16.78,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pégate",
+      "inicio": 16.92,
+      "fin": 17.7,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "ven,",
+      "inicio": 18.74,
+      "fin": 19.14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "lúcete",
+      "inicio": 19.38,
+      "fin": 20.36,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Qué",
+      "inicio": 21.2,
+      "fin": 21.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "rico",
+      "inicio": 21.82,
+      "fin": 22.34,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 22.44,
+      "fin": 22.9,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sin",
+      "inicio": 23,
+      "fin": 23.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "buscarte",
+      "inicio": 23.32,
+      "fin": 24.14,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "te",
+      "inicio": 24.24,
+      "fin": 24.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "encontré",
+      "inicio": 24.52,
+      "fin": 25.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Ven,",
+      "inicio": 26.1,
+      "fin": 26.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "pégate",
+      "inicio": 26.7,
+      "fin": 27.62,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Tú",
+      "inicio": 27.9,
+      "fin": 28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "quieres",
+      "inicio": 28.04,
+      "fin": 28.3,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "contacto",
+      "inicio": 28.34,
+      "fin": 28.84,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 28.86,
+      "fin": 28.94,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.94,
+      "fin": 29.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sabe'",
+      "inicio": 29.16,
+      "fin": 29.592,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 30.3,
+      "fin": 30.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "quieres",
+      "inicio": 30.5,
+      "fin": 30.885,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "culear,",
+      "inicio": 30.885,
+      "fin": 31.2,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 31.259,
+      "fin": 31.34,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 31.42,
+      "fin": 31.54,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "sabe",
+      "inicio": 31.64,
+      "fin": 32.44,
+      "frase": 8,
+      "clave": false
+    }
+  ]
+}

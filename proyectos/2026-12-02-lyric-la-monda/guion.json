@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-la-monda",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Ay, qué chimba cómo tú me mira'",
+      "clave": "chimba"
+    },
+    {
+      "texto": "Acho, baby, tú, tú ere' la mondá",
+      "clave": "monda"
+    },
+    {
+      "texto": "Sin brujería me tiene' amarrá'",
+      "clave": "brujeria"
+    },
+    {
+      "texto": "Ven ven, pégate ven, lúcete",
+      "clave": "pegate"
+    },
+    {
+      "texto": "Qué rico que sin buscarte te encontré",
+      "clave": "buscarte"
+    },
+    {
+      "texto": "Ven, pégate",
+      "clave": "pegate"
+    },
+    {
+      "texto": "Tú quieres contacto y lo sabe'",
+      "clave": "contacto"
+    },
+    {
+      "texto": "Que quieres culear, ya se sabe",
+      "clave": "quieres"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 32.4,
+    "marca": false,
+    "velocidad": 0.75
+  }
+}
