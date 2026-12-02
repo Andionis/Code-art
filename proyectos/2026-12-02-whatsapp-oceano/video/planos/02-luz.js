@@ -4,7 +4,6 @@
 // en «luz» brillan y la cámara se lanza dentro de la luz (fogonazo verde) hasta el plano 03.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { burbuja, bajoAgua, burbujitas, velo, VERDE } from "../mundo.js";
 import { camHook, burbujaEn } from "./01-hook.js";
 
@@ -62,5 +61,4 @@ export function dibuja(g, t) {
   const f = su(tr(t, Tfin - 0.35, Tfin - 0.05));
   if (f > 0) { g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(150,255,190,${0.85 * f})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   velo(g, 0.3);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

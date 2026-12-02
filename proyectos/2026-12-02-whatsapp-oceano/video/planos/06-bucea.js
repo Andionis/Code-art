@@ -4,7 +4,6 @@
 // hacia la superficie (sale por arriba) y la arena frena antes del corte.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { bajoAgua, burbuja, burbujitas, velo, VERDE } from "../mundo.js";
 
 const f10 = v.frase(10);
@@ -45,5 +44,4 @@ export function dibuja(g, t) {
   burbujitas(g, t + 1.7, bx + 60, by - 200, 360, 600, 1.2 * pulso(t, Tbu + 0.25, 0.35), 70);
   burbuja(g, bx, by + 200 * (1 - entra), 560, { giro, brillo: 1.1 + 0.6 * pulso(t, Tbu, 0.2), al: entra });
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

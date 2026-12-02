@@ -7,7 +7,6 @@
 // - «redes»: una red de pesca barre el fondo. Todo acaba y reposa antes del corte.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { bajoAgua, velo, VERDE } from "../mundo.js";
 import { pez } from "./03-cable.js";
 
@@ -143,5 +142,4 @@ export function dibuja(g, t) {
   red(g, xr2, t);
   polvo(g, Math.min(1080, xr2), YA, ((t - Tred) % 0.5) * 2, 0.6 * (t > Tred && xr2 < 1150 ? 1 : 0));
   velo(g, 0.4);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

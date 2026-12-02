@@ -7,7 +7,6 @@
 //   ella. Sigue bajo el agua en el plano 02.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { burbuja, noche, mar, bajoAgua, burbujitas, satelite, velo, ola, VERDE } from "../mundo.js";
 
 export const desde = 0;
@@ -138,5 +137,4 @@ export function dibuja(g, t) {
   const cruza = k.pulso(t, Tcam0 + 0.03, 0.06);
   if (cruza > 0.01) { g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(200,235,255,${0.55 * cruza})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

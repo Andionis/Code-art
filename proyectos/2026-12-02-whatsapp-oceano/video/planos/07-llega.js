@@ -3,7 +3,6 @@
 // arriba y se coloca en el chat; en «amigo», el doble check se pone azul: llegó y lo leyó. La cámara se acerca un poco.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { telefono, PW, PH, BISEL, SW, SH } from "#piezas/celular.js";
 import { burbuja, noche, mar, velo, VERDE } from "../mundo.js";
 
@@ -48,5 +47,4 @@ export function dibuja(g, t) {
   }
   k.brillo(g, cx + (BX + BISEL - PW / 2) * esc, cy + (BY + BISEL - PH / 2) * esc, 600, VERDE, 0.35 * pulso(t, Tami + 0.05, 0.3));
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

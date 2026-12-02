@@ -9,7 +9,6 @@
 // - «tirado en el fondo del océano»: la cámara se aleja más: el cable en la arena del fondo, con peces y rayos de luz.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { velo, VERDE } from "../mundo.js";
 
 const f4 = v.frase(4), f5 = v.frase(5);
@@ -199,5 +198,4 @@ export function dibuja(g, t) {
   const fl = 1 - su(tr(t, T4, T4 + 0.4));
   if (fl > 0) { g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(150,255,190,${0.85 * fl})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }

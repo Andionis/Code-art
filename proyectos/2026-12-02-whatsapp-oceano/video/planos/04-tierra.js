@@ -9,7 +9,6 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { readFileSync } from "node:fs";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { velo, satelite, VERDE } from "../mundo.js";
 
 const f6 = v.frase(6), f7 = v.frase(7), f8 = v.frase(8);
@@ -155,5 +154,4 @@ export function dibuja(g, t) {
   const ad = su(tr(t, Tdec - 0.2, Tdec + 0.1));
   k.pastilla(g, 540, 1640, "0,05", "s", "120,255,170", ad, 120);
   velo(g, 0.4);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g); // SIN_MARCA=1: para la portada
 }
