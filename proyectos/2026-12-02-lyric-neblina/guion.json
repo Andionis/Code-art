@@ -4,12 +4,16 @@
   "subtitulos": "no",
   "frases": [
     {
-      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
-      "clave": "mejor"
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor, entiende la situación",
+      "clave": "situacion"
     },
     {
       "texto": "Tranquilo, pana mío, que yo solo le hago el favor",
       "clave": "tranquilo"
+    },
+    {
+      "texto": "woh-oh, oh-oh",
+      "clave": "wohoh"
     },
     {
       "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
@@ -18,11 +22,15 @@
     {
       "texto": "Y yo le dije: \"Mami, que se joda ese cabrón\"",
       "clave": "cabron"
+    },
+    {
+      "texto": "oh-oh, oh-oh",
+      "clave": "ohoh"
     }
   ],
   "lyric": {
     "bn": false,
-    "funde": 18.45,
+    "funde": 20.3,
     "marca": false,
     "velocidad": 0.75
   }

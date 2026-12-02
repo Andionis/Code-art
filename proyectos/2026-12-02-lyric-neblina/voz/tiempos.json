@@ -1,13 +1,13 @@
 {
   "firma": "cancion",
-  "duracion": 20.65,
+  "duracion": 20.8,
   "frases": [
     {
       "n": 1,
-      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
-      "clave": "mejor",
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor, entiende la situación",
+      "clave": "situacion",
       "inicio": 0.2,
-      "fin": 3.58
+      "fin": 5.16
     },
     {
       "n": 2,
@@ -18,17 +18,31 @@
     },
     {
       "n": 3,
-      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
-      "clave": "mejor",
-      "inicio": 10.14,
-      "fin": 13.5
+      "texto": "woh-oh, oh-oh",
+      "clave": "wohoh",
+      "inicio": 8.99,
+      "fin": 10.1
     },
     {
       "n": 4,
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
+      "clave": "mejor",
+      "inicio": 10.12,
+      "fin": 13.36
+    },
+    {
+      "n": 5,
       "texto": "Y yo le dije: \"Mami, que se joda ese cabrón\"",
       "clave": "cabron",
       "inicio": 14.88,
-      "fin": 18.5
+      "fin": 18.46
+    },
+    {
+      "n": 6,
+      "texto": "oh-oh, oh-oh",
+      "clave": "ohoh",
+      "inicio": 18.73,
+      "fin": 20.3
     }
   ],
   "palabras": [
@@ -110,9 +124,30 @@
       "clave": false
     },
     {
-      "texto": "mejor",
+      "texto": "mejor,",
       "inicio": 2.78,
       "fin": 3.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "entiende",
+      "inicio": 3.6,
+      "fin": 4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 4.06,
+      "fin": 4.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "situación",
+      "inicio": 4.28,
+      "fin": 5.16,
       "frase": 1,
       "clave": true
     },
@@ -187,157 +222,185 @@
       "clave": false
     },
     {
-      "texto": "Ella",
-      "inicio": 10.14,
-      "fin": 10.34,
+      "texto": "woh-oh,",
+      "inicio": 8.99,
+      "fin": 9.6,
       "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "oh-oh",
+      "inicio": 9.85,
+      "fin": 10.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Ella",
+      "inicio": 10.12,
+      "fin": 10.34,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "dice",
       "inicio": 10.36,
       "fin": 10.6,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "que",
       "inicio": 10.64,
       "fin": 10.76,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "te",
       "inicio": 10.84,
       "fin": 10.92,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "ama,",
       "inicio": 11.04,
       "fin": 11.22,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "pero",
       "inicio": 11.3,
       "fin": 11.56,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "dice",
       "inicio": 11.62,
       "fin": 11.84,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "que",
       "inicio": 11.88,
       "fin": 12,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "se",
       "inicio": 12.08,
       "fin": 12.2,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "lo",
       "inicio": 12.24,
       "fin": 12.32,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "hago",
       "inicio": 12.36,
       "fin": 12.6,
-      "frase": 3,
+      "frase": 4,
       "clave": false
     },
     {
       "texto": "mejor",
       "inicio": 12.68,
-      "fin": 13.5,
-      "frase": 3,
+      "fin": 13.36,
+      "frase": 4,
       "clave": true
     },
     {
       "texto": "Y",
       "inicio": 14.88,
       "fin": 14.96,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "yo",
       "inicio": 15,
       "fin": 15.08,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "le",
       "inicio": 15.14,
       "fin": 15.26,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "dije:",
       "inicio": 15.3,
-      "fin": 15.56,
-      "frase": 4,
+      "fin": 15.54,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "\"Mami,",
-      "inicio": 15.62,
-      "fin": 16.18,
-      "frase": 4,
+      "inicio": 15.6,
+      "fin": 16.16,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "que",
       "inicio": 16.24,
       "fin": 16.36,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "se",
       "inicio": 16.44,
       "fin": 16.62,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "joda",
       "inicio": 16.7,
       "fin": 17.02,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "ese",
       "inicio": 17.14,
       "fin": 17.56,
-      "frase": 4,
+      "frase": 5,
       "clave": false
     },
     {
       "texto": "cabrón\"",
-      "inicio": 17.64,
-      "fin": 18.5,
-      "frase": 4,
+      "inicio": 17.62,
+      "fin": 18.46,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "oh-oh,",
+      "inicio": 18.73,
+      "fin": 19.3,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "oh-oh",
+      "inicio": 20,
+      "fin": 20.3,
+      "frase": 6,
       "clave": true
     }
   ]
