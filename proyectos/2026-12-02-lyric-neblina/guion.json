@@ -1,0 +1,29 @@
+{
+  "titulo": "Lyric video lyric-neblina",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
+      "clave": "mejor"
+    },
+    {
+      "texto": "Tranquilo, pana mío, que yo solo le hago el favor",
+      "clave": "tranquilo"
+    },
+    {
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
+      "clave": "mejor"
+    },
+    {
+      "texto": "Y yo le dije: \"Mami, que se joda ese cabrón\"",
+      "clave": "cabron"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 18.45,
+    "marca": false,
+    "velocidad": 0.75
+  }
+}

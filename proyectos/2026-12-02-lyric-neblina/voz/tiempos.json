@@ -1,0 +1,344 @@
+{
+  "firma": "cancion",
+  "duracion": 20.65,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
+      "clave": "mejor",
+      "inicio": 0.2,
+      "fin": 3.58
+    },
+    {
+      "n": 2,
+      "texto": "Tranquilo, pana mío, que yo solo le hago el favor",
+      "clave": "tranquilo",
+      "inicio": 5.22,
+      "fin": 8.66
+    },
+    {
+      "n": 3,
+      "texto": "Ella dice que te ama, pero dice que se lo hago mejor",
+      "clave": "mejor",
+      "inicio": 10.14,
+      "fin": 13.5
+    },
+    {
+      "n": 4,
+      "texto": "Y yo le dije: \"Mami, que se joda ese cabrón\"",
+      "clave": "cabron",
+      "inicio": 14.88,
+      "fin": 18.5
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Ella",
+      "inicio": 0.2,
+      "fin": 0.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "dice",
+      "inicio": 0.48,
+      "fin": 0.7,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 0.74,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 0.94,
+      "fin": 1.06,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ama,",
+      "inicio": 1.14,
+      "fin": 1.34,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pero",
+      "inicio": 1.42,
+      "fin": 1.68,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "dice",
+      "inicio": 1.72,
+      "fin": 1.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 2,
+      "fin": 2.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 2.2,
+      "fin": 2.3,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.34,
+      "fin": 2.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "hago",
+      "inicio": 2.46,
+      "fin": 2.7,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mejor",
+      "inicio": 2.78,
+      "fin": 3.58,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Tranquilo,",
+      "inicio": 5.22,
+      "fin": 5.62,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "pana",
+      "inicio": 5.72,
+      "fin": 5.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mío,",
+      "inicio": 6.02,
+      "fin": 6.24,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 6.32,
+      "fin": 6.42,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 6.48,
+      "fin": 6.62,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "solo",
+      "inicio": 6.7,
+      "fin": 7.06,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 7.14,
+      "fin": 7.26,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "hago",
+      "inicio": 7.32,
+      "fin": 7.54,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 7.58,
+      "fin": 7.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "favor",
+      "inicio": 7.74,
+      "fin": 8.66,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Ella",
+      "inicio": 10.14,
+      "fin": 10.34,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dice",
+      "inicio": 10.36,
+      "fin": 10.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 10.64,
+      "fin": 10.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 10.84,
+      "fin": 10.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ama,",
+      "inicio": 11.04,
+      "fin": 11.22,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pero",
+      "inicio": 11.3,
+      "fin": 11.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dice",
+      "inicio": 11.62,
+      "fin": 11.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 11.88,
+      "fin": 12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 12.08,
+      "fin": 12.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.24,
+      "fin": 12.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hago",
+      "inicio": 12.36,
+      "fin": 12.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mejor",
+      "inicio": 12.68,
+      "fin": 13.5,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.88,
+      "fin": 14.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 15,
+      "fin": 15.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 15.14,
+      "fin": 15.26,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "dije:",
+      "inicio": 15.3,
+      "fin": 15.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "\"Mami,",
+      "inicio": 15.62,
+      "fin": 16.18,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 16.24,
+      "fin": 16.36,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 16.44,
+      "fin": 16.62,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "joda",
+      "inicio": 16.7,
+      "fin": 17.02,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 17.14,
+      "fin": 17.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cabrón\"",
+      "inicio": 17.64,
+      "fin": 18.5,
+      "frase": 4,
+      "clave": true
+    }
+  ]
+}
