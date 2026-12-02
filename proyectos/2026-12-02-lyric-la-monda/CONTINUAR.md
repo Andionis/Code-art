@@ -36,3 +36,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v1: revisar/La Monda v1 (borrador).mp4
 - [x] Borrador v2: con su letra.
 - [x] Borrador v3 (pidió): como mucho 3 palabras por línea; la línea siempre centrada en lo que ya salió (una palabra sola, en el medio).
+- [x] Aprobado v3. Final a 60 fps, 1080×826: salida/2026-12-02-lyric-la-monda/De La Rose, Ryan Castro - La Monda (letra).mp4
