@@ -81,7 +81,7 @@ function arena(g, c, t) {
 }
 
 // un pez de lado (mira a la derecha si dir > 0), de largo L px, en pantalla
-function pez(g, x, y, L, dir, t, fase) {
+export function pez(g, x, y, L, dir, t, fase) {
   g.save(); g.translate(x, y); g.scale(dir, 1);
   const cola = Math.sin(t * 9 + fase) * 0.25;
   const gr = g.createLinearGradient(0, -L * 0.2, 0, L * 0.2); gr.addColorStop(0, "#5f88a8"); gr.addColorStop(0.5, "#cfe3f0"); gr.addColorStop(1, "#8fa9bd");
