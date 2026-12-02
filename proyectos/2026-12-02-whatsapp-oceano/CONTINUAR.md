@@ -5,16 +5,16 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Lo decidido (con las palabras del creador)
 
--
+- Guion aprobado tal cual («Apruebo»).
 
 ## Pendiente del creador
 
--
+- La voz: su cuenta de ElevenLabs es gratuita, sin caracteres este mes (9.894/10.000; se renuevan el 19-dic) y el plan gratis no deja usar la voz Antonio. Hace falta un plan de pago (Starter) o esperar. Guion aprobado tal cual («Apruebo»).
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
 - [x] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
+- [x] 2. El guion → guion.json, **aprobado por el creador**
 - [ ] 3. La voz (una sola vez, con el guion cerrado)
 - [ ] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
