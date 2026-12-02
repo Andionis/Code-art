@@ -31,12 +31,25 @@ const FPS_FONDO = 30;
 function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
-  // ida y vuelta, más lento; entre dos fotogramas, mezclados para que no dé tirones
-  const N = cuadros.length, per = Math.max(1, 2 * (N - 1)), pos = t * FPS_FONDO * VEL;
-  const idx = (q) => { q = ((q % per) + per) % per; return q < N ? q : per - q; };
-  const q0 = Math.floor(pos), fr = pos - q0;
-  g.drawImage(cuadros[idx(q0)], FX, FY, FW, FH);
-  if (fr > 0.01) { g.globalAlpha = fr; g.drawImage(cuadros[idx(q0 + 1)], FX, FY, FW, FH); g.globalAlpha = 1; }
+  // ida y vuelta, más lento; al dar la vuelta frena suave y se funde con transparencia (no de golpe)
+  const N = cuadros.length, H = Math.max(1, N - 1), per = 2 * H, pos = t * FPS_FONDO * VEL;
+  const sp = ((pos % per) + per) % per, mitad = sp < H ? sp / H : (sp - H) / H;
+  const curva = (u) => 0.5 * u + 0.5 * (1 - Math.cos(Math.PI * u)) / 2; // más lento en los extremos
+  const f = sp < H ? curva(mitad) * H : H - curva(mitad) * H;
+  const refl = (q) => { q = Math.abs(q); q = q % per; return q <= H ? q : per - q; };
+  const pinta = (q, a) => {
+    const q0 = Math.floor(q), fr = q - q0;
+    g.globalAlpha = a; g.drawImage(cuadros[refl(q0)], FX, FY, FW, FH);
+    if (fr > 0.01) { g.globalAlpha = a * fr; g.drawImage(cuadros[refl(q0 + 1)], FX, FY, FW, FH); }
+  };
+  pinta(f, 1);
+  // cerca de la vuelta, una leve transparencia: se mezclan los fotogramas de alrededor
+  const borde = Math.min(mitad, 1 - mitad), w = 1 - k.suave(k.tramo(borde, 0, 0.18));
+  if (w > 0.01) {
+    const d = Math.max(2, H * 0.08);
+    pinta(f - d, 0.35 * w); pinta(f + d, 0.25 * w); pinta(f - 2 * d, 0.15 * w);
+  }
+  g.globalAlpha = 1;
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
   s.addColorStop(0, "rgba(0,0,0,0)"); s.addColorStop(1, "rgba(0,0,0,0.55)");
@@ -46,7 +59,7 @@ function fondo(g, t) {
 // --- la letra: gruesa y estrecha, esquinas algo redondeadas (un trazo fino), gris claro, sin brillo;
 // una sola línea de 3 palabras o más, y cada palabra sale cuando se canta.
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
-const GRIS = "#d0d0d2", TAM = 60, ESP = 2, Y = FY + FH * 0.62;
+const GRIS = "#ffffff", TAM = 60, ESP = 2, Y = FY + FH * 0.62;
 const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
