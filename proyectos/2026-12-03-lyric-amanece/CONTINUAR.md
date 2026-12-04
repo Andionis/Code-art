@@ -43,3 +43,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v6 (pidió): que giren las letras: «2000 LYRICS • 2000 LYRICS •» en círculo (radio 34, 21 px), una vuelta cada 8 s, con un puntito en el centro.
 - [x] Aprobada la marca (v6), para todos sus videos: ahora es #piezas/marca-agua.js (preferencias.md, plantillas.md, piezas/LEEME.md). Final re-renderizado con ella.
 - [x] Borrador v7 (pidió): el fondo en blanco y negro (solo este video; el estilo Ansiedad sigue a color).
+- [x] Aprobado v7 (blanco y negro). Final re-renderizado: salida/2026-12-03-lyric-amanece/Anuel AA, Haze - Amanece (letra).mp4
