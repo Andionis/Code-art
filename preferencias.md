@@ -22,7 +22,10 @@
 - Pocos emojis, sin hashtag fijo.
 
 ## Marca de agua
-- «Le puedes crear una marca de agua para todos los video que vayas a hacer con este nombre Michi Lyrics»: en todos los videos, `marcaDeAgua(g)` de `#piezas/marca-agua.js` al final del `dibuja` de cada plano (no en las portadas).
+- «Quiero hacer una marca de agua para los video que diga 2000 Lyrics que sea chiquita y un círculo giratorio en la
+  esquinita derecha arriba», «que sean las letras que giren», «Apruebo, ponla en todos mis videos»: en todos los
+  videos, `marcaDeAgua(g, { t })` de `#piezas/marca-agua.js` al final del `dibuja` de cada plano (no en las portadas).
+  Sustituye a la de Michi Lyrics.
 
 ## Mis videos
 - «Cómo puedo hacer para abrir otra sección y que todos mis video sean así»: todos sus videos son lyric videos como

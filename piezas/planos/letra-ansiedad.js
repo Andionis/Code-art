@@ -3,13 +3,15 @@
 //   ({ x, y, w, h }), y el render se recorta luego a ese rectángulo (el video final queda en el formato del fondo).
 // - En bucle de ida y vuelta (hacia delante y en reverso) al 75 % ("velocidad" en guion.json → "lyric"); en cada
 //   vuelta frena suave y se funde con una leve transparencia (sin golpe).
-// - Sin destellos, sin latidos, sin marca de agua; solo una sombra suave abajo para que se lea la letra.
+// - La marca de agua del creador (#piezas/marca-agua.js: «2000 LYRICS» en círculo, girando, arriba a la derecha),
+//   salvo "marcaDeAgua": false en guion.json → "lyric". Sin destellos, sin latidos; solo una sombra suave abajo para que se lea la letra.
 // - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, blanca, sin brillo ni color, 60 px; una sola
 //   línea de 3 palabras como mucho, y cada palabra sale cuando se canta, siempre centrada en lo que ya salió.
 // - Al final, la letra se va y la música sigue mientras todo se funde a negro ("funde" en guion.json → "lyric").
 import * as k from "#kit";
 import { v } from "#voz";
 import { loadImage, GlobalFonts } from "@napi-rs/canvas";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 export const desde = 0;
@@ -124,6 +126,7 @@ function letra(g, t) {
 export function dibuja(g, t) {
   fondo(g, t);
   if (process.env.SIN_LETRA !== "1") letra(g, t);
+  if (L.marcaDeAgua !== false && process.env.SIN_LETRA !== "1") marcaDeAgua(g, { t, zona: R });
   const negro = k.suave(k.tramo(t, FUNDE, v.duracion - 0.05));
   if (negro > 0) { g.fillStyle = `rgba(0,0,0,${negro})`; g.fillRect(0, 0, 1080, 1920); }
 }

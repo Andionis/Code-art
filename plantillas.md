@@ -36,7 +36,7 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
   por pantalla (las líneas largas, en pantallas seguidas); la clave enorme, en el color de su línea, con brillo.
 - Final: tras la última palabra, la letra se va en 1 s y la canción sigue sonando sin letra mientras imagen y música
   se desvanecen a negro hasta el final (`--funde` = el segundo de la canción en que acaba la última palabra).
-- Marca de agua Michi Lyrics, salvo que diga que no para ese video (`--sin-marca`).
+- Marca de agua 2000 LYRICS (`#piezas/marca-agua.js`), salvo que diga que no para ese video (`--sin-marca`).
 
 ## Lyric video estilo «Ansiedad» (Fuerza Regida)
 
@@ -69,7 +69,9 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
   lo es), sin oscurecer (solo una sombra suave abajo para leer la letra). En bucle de ida y vuelta (hacia delante y
   en reverso) al 75 %, con los fotogramas mezclados para que no dé tirones; en cada vuelta frena suave y se funde con
   una leve transparencia, sin golpe (lo pidió en La Monda).
-- Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo, sin marca de agua.
+- Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo.
+- Marca de agua: «2000 LYRICS» en un círculo chiquito que gira, arriba a la derecha (`#piezas/marca-agua.js`; la
+  pidió en Amanece, para todos sus videos).
 - Letra: Sofia Sans Extra Condensed Black (`letra/`, la más parecida a la foto que mandó: gruesa, estrecha, esquinas
   algo redondeadas), mayúsculas, blanca `#ffffff` (más clara, lo pidió), sin brillo ni color, 60 px. Una sola línea,
   abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre

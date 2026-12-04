@@ -1,0 +1,540 @@
+{
+  "firma": "cancion",
+  "duracion": 31.4,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Quieres volver",
+      "clave": "quieres",
+      "inicio": 0.12,
+      "fin": 1.42
+    },
+    {
+      "n": 2,
+      "texto": "Con él no te sientes bien",
+      "clave": "sientes",
+      "inicio": 1.74,
+      "fin": 4.22
+    },
+    {
+      "n": 3,
+      "texto": "Si tú no estás las ganas sólo crecen",
+      "clave": "crecen",
+      "inicio": 4.92,
+      "fin": 8.24
+    },
+    {
+      "n": 4,
+      "texto": "Quédate en lo que amanece pa' ir rompiéndote to’a",
+      "clave": "rompiendote",
+      "inicio": 8.72,
+      "fin": 12.2
+    },
+    {
+      "n": 5,
+      "texto": "Y nos olvidamo' 'e la hora",
+      "clave": "olvidamo",
+      "inicio": 12.7,
+      "fin": 14.8
+    },
+    {
+      "n": 6,
+      "texto": "Yo sé que me prefieres, y quieres",
+      "clave": "prefieres",
+      "inicio": 15.46,
+      "fin": 18.92
+    },
+    {
+      "n": 7,
+      "texto": "Quédate en lo que amanece pa' ir comiéndote to'a",
+      "clave": "comiendote",
+      "inicio": 18.94,
+      "fin": 22.4
+    },
+    {
+      "n": 8,
+      "texto": "Y encima 'e mí tú te moja’",
+      "clave": "encima",
+      "inicio": 22.78,
+      "fin": 25.232
+    },
+    {
+      "n": 9,
+      "texto": "Yo sé que me prefieres, y quieres",
+      "clave": "prefieres",
+      "inicio": 25.7,
+      "fin": 29.1
+    },
+    {
+      "n": 10,
+      "texto": "Quédate en lo que amanece",
+      "clave": "quedate",
+      "inicio": 29.14,
+      "fin": 30.7
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Quieres",
+      "inicio": 0.12,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "volver",
+      "inicio": 0.78,
+      "fin": 1.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Con",
+      "inicio": 1.74,
+      "fin": 2.02,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "él",
+      "inicio": 2.18,
+      "fin": 2.34,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 2.38,
+      "fin": 2.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 2.68,
+      "fin": 2.92,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "sientes",
+      "inicio": 3.019,
+      "fin": 3.6,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "bien",
+      "inicio": 3.66,
+      "fin": 4.22,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Si",
+      "inicio": 4.92,
+      "fin": 5.06,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 5.12,
+      "fin": 5.4,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 5.48,
+      "fin": 5.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "estás",
+      "inicio": 5.64,
+      "fin": 6.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 6.08,
+      "fin": 6.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ganas",
+      "inicio": 6.38,
+      "fin": 6.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "sólo",
+      "inicio": 7,
+      "fin": 7.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "crecen",
+      "inicio": 7.44,
+      "fin": 8.24,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Quédate",
+      "inicio": 8.72,
+      "fin": 9.18,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 9.22,
+      "fin": 9.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 9.38,
+      "fin": 9.5,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 9.56,
+      "fin": 9.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "amanece",
+      "inicio": 9.72,
+      "fin": 10.3,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pa'",
+      "inicio": 10.36,
+      "fin": 10.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ir",
+      "inicio": 10.5,
+      "fin": 10.58,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "rompiéndote",
+      "inicio": 10.62,
+      "fin": 11.48,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "to’a",
+      "inicio": 11.62,
+      "fin": 12.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.7,
+      "fin": 12.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "nos",
+      "inicio": 12.74,
+      "fin": 12.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "olvidamo'",
+      "inicio": 13.04,
+      "fin": 13.72,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "'e",
+      "inicio": 13.82,
+      "fin": 13.9,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 13.92,
+      "fin": 14.1,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "hora",
+      "inicio": 14.24,
+      "fin": 14.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Yo",
+      "inicio": 15.46,
+      "fin": 15.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 15.72,
+      "fin": 15.86,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 15.92,
+      "fin": 16.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 16.22,
+      "fin": 16.34,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "prefieres,",
+      "inicio": 16.4,
+      "fin": 17.72,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 17.78,
+      "fin": 17.9,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "quieres",
+      "inicio": 18,
+      "fin": 18.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Quédate",
+      "inicio": 18.94,
+      "fin": 19.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 19.44,
+      "fin": 19.54,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.58,
+      "fin": 19.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 19.78,
+      "fin": 19.86,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "amanece",
+      "inicio": 19.94,
+      "fin": 20.5,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pa'",
+      "inicio": 20.56,
+      "fin": 20.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ir",
+      "inicio": 20.7,
+      "fin": 20.78,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "comiéndote",
+      "inicio": 20.84,
+      "fin": 21.7,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "to'a",
+      "inicio": 21.84,
+      "fin": 22.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.78,
+      "fin": 22.86,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "encima",
+      "inicio": 22.88,
+      "fin": 23.44,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "'e",
+      "inicio": 23.54,
+      "fin": 23.62,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mí",
+      "inicio": 23.6,
+      "fin": 23.78,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 23.88,
+      "fin": 24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 24.08,
+      "fin": 24.3,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "moja’",
+      "inicio": 24.4,
+      "fin": 25.232,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Yo",
+      "inicio": 25.7,
+      "fin": 25.86,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 25.96,
+      "fin": 26.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 26.14,
+      "fin": 26.36,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 26.44,
+      "fin": 26.56,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "prefieres,",
+      "inicio": 26.62,
+      "fin": 27.92,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 27.96,
+      "fin": 28.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "quieres",
+      "inicio": 28.2,
+      "fin": 29.1,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Quédate",
+      "inicio": 29.14,
+      "fin": 29.6,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 29.64,
+      "fin": 29.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.78,
+      "fin": 29.9,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 29.96,
+      "fin": 30.04,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amanece",
+      "inicio": 30.12,
+      "fin": 30.7,
+      "frase": 10,
+      "clave": false
+    }
+  ]
+}

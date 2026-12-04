@@ -1,0 +1,53 @@
+{
+  "titulo": "Lyric video lyric-amanece",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Quieres volver",
+      "clave": "quieres"
+    },
+    {
+      "texto": "Con él no te sientes bien",
+      "clave": "sientes"
+    },
+    {
+      "texto": "Si tú no estás las ganas sólo crecen",
+      "clave": "crecen"
+    },
+    {
+      "texto": "Quédate en lo que amanece pa' ir rompiéndote to’a",
+      "clave": "rompiendote"
+    },
+    {
+      "texto": "Y nos olvidamo' 'e la hora",
+      "clave": "olvidamo"
+    },
+    {
+      "texto": "Yo sé que me prefieres, y quieres",
+      "clave": "prefieres"
+    },
+    {
+      "texto": "Quédate en lo que amanece pa' ir comiéndote to'a",
+      "clave": "comiendote"
+    },
+    {
+      "texto": "Y encima 'e mí tú te moja’",
+      "clave": "encima"
+    },
+    {
+      "texto": "Yo sé que me prefieres, y quieres",
+      "clave": "prefieres"
+    },
+    {
+      "texto": "Quédate en lo que amanece",
+      "clave": "quedate"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 30.7,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
