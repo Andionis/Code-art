@@ -193,7 +193,7 @@ export function dibuja(g, t) {
   fondo(g, t, col, b);
   fogonazo(g, t);
   if (process.env.SIN_LETRA !== "1") letra(g, t, col, b); // SIN_LETRA=1: para la portada
-  if (MARCA && process.env.SIN_LETRA !== "1") marcaDeAgua(g);
+  if (MARCA && process.env.SIN_LETRA !== "1") marcaDeAgua(g, { t });
   // al final, todo se desvanece a negro con la música (desde que acaba «hombre»)
   const negro = k.suave(k.tramo(t, FUNDE, v.duracion - 0.05));
   if (negro > 0) { g.fillStyle = `rgba(0,0,0,${negro})`; g.fillRect(0, 0, 1080, 1920); }

@@ -22,7 +22,10 @@
 - Pocos emojis, sin hashtag fijo.
 
 ## Marca de agua
-- «Le puedes crear una marca de agua para todos los video que vayas a hacer con este nombre Michi Lyrics»: en todos los videos, `marcaDeAgua(g)` de `#piezas/marca-agua.js` al final del `dibuja` de cada plano (no en las portadas).
+- «Quiero hacer una marca de agua para los video que diga 2000 Lyrics que sea chiquita y un círculo giratorio en la
+  esquinita derecha arriba», «que sean las letras que giren», «Apruebo, ponla en todos mis videos»: en todos los
+  videos, `marcaDeAgua(g, { t })` de `#piezas/marca-agua.js` al final del `dibuja` de cada plano (no en las portadas).
+  Sustituye a la de Michi Lyrics.
 
 ## Mis videos
 - «Cómo puedo hacer para abrir otra sección y que todos mis video sean así»: todos sus videos son lyric videos como
@@ -37,5 +40,8 @@
   segundo, letra).
 - «Quiero que las letras solo tengan mínimo 3 palabras por línea. Y que en cada pausa sea una sola palabra en el
   medio, que no se quede en un lado» y «Me gusta ahora como aparecen las letras»: en el estilo Ansiedad, como mucho 3
-  palabras por línea, centradas en lo que ya salió; letra blanca; la vuelta del fondo, suave y con una leve
-  transparencia (`plantillas.md`).
+  palabras por línea, centradas en lo que ya salió; letra blanca; la vuelta del fondo, suave (hoy, la de Amanece:
+  sin transparencias; `plantillas.md`).
+- «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
+  video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
+  doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.

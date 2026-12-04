@@ -1,15 +1,17 @@
 // PLANTILLA: lyric video «estilo Ansiedad» (plantillas.md). La copia y prepara piezas/lyric/estilo-ansiedad.mjs.
 // - El fondo, a color y en su formato, sin recortar: ocupa en el lienzo el rectángulo de fondo/formato.json
 //   ({ x, y, w, h }), y el render se recorta luego a ese rectángulo (el video final queda en el formato del fondo).
-// - En bucle de ida y vuelta (hacia delante y en reverso) al 75 % ("velocidad" en guion.json → "lyric"); en cada
-//   vuelta frena suave y se funde con una leve transparencia (sin golpe).
-// - Sin destellos, sin latidos, sin marca de agua; solo una sombra suave abajo para que se lea la letra.
+// - En bucle de ida y vuelta, lento (al 28 %, "velocidad" en guion.json → "lyric"), en onda: frena y arranca suave en
+//   cada extremo, sin tope y sin transparencias; más oscuro y opaco (brillo 0,72, color 0,8). Como en Amanece.
+// - La marca de agua del creador (#piezas/marca-agua.js: «2000 LYRICS» en círculo, girando, arriba a la derecha),
+//   salvo "marcaDeAgua": false en guion.json → "lyric". Sin destellos, sin latidos; solo una sombra suave abajo para que se lea la letra.
 // - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, blanca, sin brillo ni color, 60 px; una sola
 //   línea de 3 palabras como mucho, y cada palabra sale cuando se canta, siempre centrada en lo que ya salió.
 // - Al final, la letra se va y la música sigue mientras todo se funde a negro ("funde" en guion.json → "lyric").
 import * as k from "#kit";
 import { v } from "#voz";
 import { loadImage, GlobalFonts } from "@napi-rs/canvas";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 export const desde = 0;
@@ -17,7 +19,7 @@ export const desde = 0;
 const raiz = new URL("../../", import.meta.url);
 const L = JSON.parse(readFileSync(new URL("guion.json", raiz), "utf8")).lyric || {};
 const FUNDE = L.funde ?? v.duracion - 1.2;
-const VEL = L.velocidad ?? 0.75;
+const VEL = L.velocidad ?? 0.28;
 
 // dónde va el video en el lienzo (lo calcula estilo-ansiedad.mjs según su formato)
 const R = existsSync(new URL("fondo/formato.json", raiz)) ? JSON.parse(readFileSync(new URL("fondo/formato.json", raiz), "utf8")) : { x: 0, y: 556, w: 1080, h: 806 };
@@ -27,32 +29,20 @@ const carpeta = new URL("fondo/f/", raiz);
 const cuadros = existsSync(carpeta)
   ? await Promise.all(readdirSync(carpeta).filter((f) => f.endsWith(".jpg")).sort().map((f) => loadImage(new URL(f, carpeta).pathname)))
   : [];
-const FPS_FONDO = 30;
+const FPS_FONDO = R.fps ?? 96; // fondo/f: sin los repetidos y con intermedios (minterpolate), para que no haya imagen doble
 
 function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
-  // ida y vuelta, más lento; entre dos fotogramas, mezclados para que no dé tirones.
-  // En cada vuelta, el video frena con suavidad (esquina redondeada) y se funde con una leve transparencia.
-  const N = cuadros.length, M = Math.max(1, N - 1), per = 2 * M, pos = t * FPS_FONDO * VEL;
-  const E = Math.min(M * 0.45, 0.7 * FPS_FONDO * VEL); // ~0,7 s de vuelta suave
-  let p = ((pos % per) + per) % per, f, w = 0;
-  const u = p <= M ? p : per - p; // 0..M..0
-  if (M - u < E) { const d = M - u; f = M - E / 2 - (d * d) / (2 * E); w = 1 - d / E; }
-  else if (u < E) { f = E / 2 + (u * u) / (2 * E); w = 1 - u / E; }
-  else f = u;
-  const dibujaEn = (x, a) => {
-    x = Math.max(0, Math.min(M, x));
-    const q0 = Math.floor(x), fr = x - q0;
-    g.globalAlpha = a; g.drawImage(cuadros[q0], FX, FY, FW, FH);
-    if (fr > 0.01 && q0 + 1 < N) { g.globalAlpha = a * fr; g.drawImage(cuadros[q0 + 1], FX, FY, FW, FH); }
-    g.globalAlpha = 1;
-  };
-  dibujaEn(f, 1);
-  if (w > 0) { // la leve transparencia: un fundido con lo de unos fotogramas antes
-    const s = k.suave(w), lejos = u < E ? f + E * 0.6 : f - E * 0.6;
-    dibujaEn(lejos, 0.35 * s);
-  }
+  // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
+  // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
+  const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
+  const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
+  const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
+  // más oscuro y más opaco (Amanece): menos brillo y menos color
+  g.filter = "brightness(0.72) saturate(0.8)";
+  g.drawImage(cuadros[q0], FX, FY, FW, FH);
+  g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
   s.addColorStop(0, "rgba(0,0,0,0)"); s.addColorStop(1, "rgba(0,0,0,0.6)");
@@ -124,6 +114,7 @@ function letra(g, t) {
 export function dibuja(g, t) {
   fondo(g, t);
   if (process.env.SIN_LETRA !== "1") letra(g, t);
+  if (L.marcaDeAgua !== false && process.env.SIN_LETRA !== "1") marcaDeAgua(g, { t, zona: R });
   const negro = k.suave(k.tramo(t, FUNDE, v.duracion - 0.05));
   if (negro > 0) { g.fillStyle = `rgba(0,0,0,${negro})`; g.fillRect(0, 0, 1080, 1920); }
 }
