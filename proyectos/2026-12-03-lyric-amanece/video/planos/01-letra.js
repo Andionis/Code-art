@@ -39,7 +39,7 @@ function fondo(g, t) {
   const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
   const q0 = Math.min(M, Math.round(f)); // el más cercano: sin mezclar, sin imagen doble
   // más oscuro y más opaco (lo pidió): menos brillo y menos color
-  g.filter = "brightness(0.72) saturate(0.8)";
+  g.filter = "brightness(0.72) grayscale(1)"; // en blanco y negro (lo pidió para Amanece)
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
   g.globalAlpha = 1; g.filter = "none";
   // una sombra suave abajo, para que la letra se lea

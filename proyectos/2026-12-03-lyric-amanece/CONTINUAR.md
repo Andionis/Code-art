@@ -42,3 +42,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v5 (pidió): marca de agua «2000 LYRICS», chiquita, con un círculo que gira, arriba a la derecha (función marca() en video/planos/01-letra.js). Pendiente: si la quiere en todos sus videos → preferencias.md y la plantilla.
 - [x] Borrador v6 (pidió): que giren las letras: «2000 LYRICS • 2000 LYRICS •» en círculo (radio 34, 21 px), una vuelta cada 8 s, con un puntito en el centro.
 - [x] Aprobada la marca (v6), para todos sus videos: ahora es #piezas/marca-agua.js (preferencias.md, plantillas.md, piezas/LEEME.md). Final re-renderizado con ella.
+- [x] Borrador v7 (pidió): el fondo en blanco y negro (solo este video; el estilo Ansiedad sigue a color).
