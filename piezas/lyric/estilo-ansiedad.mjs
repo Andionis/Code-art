@@ -9,7 +9,7 @@ import { RAIZ, argumentos, ayuda, escribirJson, fallo, ffmpeg, leerJson } from "
 ayuda(`
 1) Preparar:
 node piezas/lyric/estilo-ansiedad.mjs lyric-<nombre> --cancion cancion.mp3 --desde 8 --hasta 56.3 --letra letra.txt
-                                     --fondo video.mp4 [--funde 55] [--velocidad 0.75]
+                                     --fondo video.mp4 [--funde 55] [--velocidad 0.28]
 2) Borrador (revisar/<Título> vN (borrador).mp4):
 node piezas/lyric/estilo-ansiedad.mjs <proyecto> --borrador [--titulo "Ansiedad"]
 3) Final (salida/<carpeta del proyecto>/<salida>):
@@ -20,7 +20,7 @@ node piezas/lyric/estilo-ansiedad.mjs <proyecto> --final --salida "Fuerza Regida
 --letra     un .txt, una línea por frase tal cual la escribió; lo que va entre paréntesis (ad-libs) no sale.
 --fondo     el video de fondo: a color, en su formato, sin recortar, en bucle de ida y vuelta.
 --funde     el segundo de la canción en que acaba la última palabra (ahí la letra se va y todo se funde a negro).
---velocidad del fondo (0.75 por defecto).
+--velocidad del fondo (0.28 por defecto).
 `);
 
 const { sueltos, op } = argumentos();
@@ -75,10 +75,11 @@ if (existsSync(join(dir, "audio", "golpes.json"))) renameSync(join(dir, "audio",
 for (const f of readdirSync(join(dir, "video", "planos"))) rmSync(join(dir, "video", "planos", f));
 copyFileSync(join(RAIZ, "piezas", "planos", "letra-ansiedad.js"), join(dir, "video", "planos", "01-letra.js"));
 const guion = leerJson(join(dir, "guion.json"));
-guion.lyric = { ...guion.lyric, bn: false, marca: false, velocidad: Number(op.velocidad || 0.75) };
+guion.lyric = { ...guion.lyric, bn: false, marca: false, velocidad: Number(op.velocidad || 0.28) };
 escribirJson(join(dir, "guion.json"), guion);
 
-// el fondo: a color, en su formato, sin recortar (cabe entero en 1080 × 1920), a 30 fps
+// el fondo: a color, en su formato, sin recortar (cabe entero en 1080 × 1920); sin fotogramas repetidos y con
+// intermedios (minterpolate a 96 fps), para que el bucle lento vaya fluido y sin imagen doble (Amanece)
 const ext = (op.fondo.match(/\.[a-z0-9]+$/i) || [".mp4"])[0];
 copyFileSync(op.fondo, join(dir, "fondo", "original" + ext));
 const prueba = join(dir, "fondo", "prueba.png");
@@ -89,10 +90,13 @@ const par = (x) => 2 * Math.round(x / 2);
 const a = dims[0] / dims[1];
 const w = a >= 1080 / 1920 ? 1080 : par(1920 * a), h = a >= 1080 / 1920 ? par(1080 / a) : 1920;
 const R = { x: par((1080 - w) / 2), y: par((1920 - h) / 2), w, h };
-writeFileSync(join(dir, "fondo", "formato.json"), JSON.stringify(R) + "\n");
 const cf = join(dir, "fondo", "f");
 rmSync(cf, { recursive: true, force: true }); mkdirSync(cf, { recursive: true });
-ffmpeg(["-i", op.fondo, "-vf", `scale=${w}:${h},fps=30`, "-q:v", "2", join(cf, "f%04d.jpg")]);
+// cuántos intermedios: 4 por fotograma (96 fps) en un clip corto; menos en uno largo, para no pasar de ~400 fotogramas
+const durF = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", op.fondo], { encoding: "utf8" }).trim()) || 4;
+const FPSF = 24 * Math.max(1, Math.min(4, Math.floor(400 / (24 * durF))));
+ffmpeg(["-i", op.fondo, "-vf", `scale=${w}:${h},fps=24,mpdecimate,setpts=N/24/TB` + (FPSF > 24 ? `,minterpolate=fps=${FPSF}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1` : ""), "-q:v", "2", join(cf, "f%04d.jpg")]);
+writeFileSync(join(dir, "fondo", "formato.json"), JSON.stringify({ ...R, fps: FPSF }) + "\n");
 
 // sin destellos: los fotogramas casi blancos que trae el video (un corte con flash) se cambian por el de antes
 const est = execFileSync("ffmpeg", ["-hide_banner", "-i", join(cf, "f%04d.jpg"), "-vf", "signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] });

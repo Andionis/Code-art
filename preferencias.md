@@ -40,5 +40,8 @@
   segundo, letra).
 - «Quiero que las letras solo tengan mínimo 3 palabras por línea. Y que en cada pausa sea una sola palabra en el
   medio, que no se quede en un lado» y «Me gusta ahora como aparecen las letras»: en el estilo Ansiedad, como mucho 3
-  palabras por línea, centradas en lo que ya salió; letra blanca; la vuelta del fondo, suave y con una leve
-  transparencia (`plantillas.md`).
+  palabras por línea, centradas en lo que ya salió; letra blanca; la vuelta del fondo, suave (hoy, la de Amanece:
+  sin transparencias; `plantillas.md`).
+- «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
+  video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
+  doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
