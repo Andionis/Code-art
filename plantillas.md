@@ -82,9 +82,6 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
   abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre
   centrada en lo que ya salió (una palabra sola, en el medio; no se queda a un lado). Sin ad-libs. Modelo de la letra:
   `proyectos/2026-12-02-lyric-la-monda`.
-- Destacadas (lo pidió en Instagram, para todos sus videos): las marcas o palabras que nombra la canción (Instagram,
-  WhatsApp…) salen solas, 1,7 veces más grandes y en rojo `#FF3B30` cuando se cantan. Pon la lista en `guion.json` →
-  `"lyric"` → `"destaca"` (`["Instagram", "WhatsApp"]`) sin preguntar. Modelo: `proyectos/2026-12-05-lyric-instagram`.
 - Final: tras la última palabra la letra se va, la música sigue un momento y imagen y música se desvanecen a negro.
 
 ## Promo en celular: «comenta la palabra» (~25 s)

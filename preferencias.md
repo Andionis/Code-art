@@ -45,6 +45,3 @@
 - «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
   video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
   doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
-- «Necesito que el Instagram, WhatsApp salgan un poco más grande, solo, y en rojo cuando lo mencione en la canción» y
-  «Apruebo» (para todos sus videos): las marcas o palabras así que nombra la canción salen solas, más grandes y en
-  rojo cuando se cantan (`guion.json` → `"lyric"` → `"destaca"`).
