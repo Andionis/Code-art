@@ -32,7 +32,7 @@ const nubesTex = () => laNube ??= (() => {
 const hash = (i, j) => { const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return s - Math.floor(s); };
 
 // Dibuja el mapa en un rectángulo w × h (su centro, el punto azul), a zoom L. t: el segundo (para el agua).
-export function mapa(g, w, h, L, t = 0) {
+export function mapa(g, w, h, L, t = 0, ox = 0, oy = 0) {
   const cx = w / 2, cy = h / 2, s = Math.exp(-L);
   // el fondo: tierra de noche
   g.fillStyle = "#161d2b"; g.fillRect(0, 0, w, h);
@@ -61,8 +61,8 @@ export function mapa(g, w, h, L, t = 0) {
   const cerca = 1 - k.suave(k.tramo(L, 3.0, 4.2));
   if (cerca <= 0) return;
   g.save(); g.globalAlpha *= cerca;
-  g.translate(cx, cy); g.scale(s, s);
-  const VIS = Math.max(w, h) / s; // lo que se ve, en unidades del mapa
+  g.translate(cx, cy); g.scale(s, s); g.translate(-ox, -oy);
+  const VIS = Math.max(w, h) / s + Math.hypot(ox, oy); // lo que se ve, en unidades del mapa
   g.lineCap = "round"; g.lineJoin = "round";
   g.beginPath();
   for (let y = -VIS; y <= VIS; y += VIS / 60) { const x = -900 + onda(y, 0.0016, 380, 0.5); y === -VIS ? g.moveTo(x, y) : g.lineTo(x, y); }
@@ -307,5 +307,59 @@ export function tierraNoche(g, x, y, R) {
   // el borde iluminado
   g.globalCompositeOperation = "source-over";
   g.strokeStyle = "rgba(150,210,255,0.6)"; g.lineWidth = 5; g.beginPath(); g.arc(x, y, R - 2, 0, Math.PI * 2); g.stroke();
+  g.restore();
+}
+
+// Un reloj de agujas que brilla, en (x, y), de radio r. ang: el ángulo de su aguja (0 = las 12). color: "r,g,b" del
+// borde. cuña: [desde, hasta] ángulos de una cuña roja (lo que se adelanta), o null. al: transparencia.
+export function reloj(g, x, y, r, ang, color = "120,230,255", cuna = null, al = 1) {
+  if (al <= 0.003) return;
+  g.save(); g.globalAlpha *= al;
+  k.brillo(g, x, y, r * 3.2, color, 0.35);
+  // el aro de metal
+  g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 30; g.shadowOffsetY = 12;
+  g.beginPath(); g.arc(x, y, r * 1.1, 0, Math.PI * 2);
+  const aro = g.createLinearGradient(x - r, y - r, x + r, y + r);
+  aro.addColorStop(0, "#e9edf3"); aro.addColorStop(0.5, "#7d8592"); aro.addColorStop(1, "#cfd5de");
+  g.fillStyle = aro; g.fill(); g.shadowColor = "transparent";
+  // la esfera
+  const es = g.createRadialGradient(x - r * 0.3, y - r * 0.35, r * 0.1, x, y, r);
+  es.addColorStop(0, "#1d2a45"); es.addColorStop(1, "#070b16");
+  g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = es; g.fill();
+  g.strokeStyle = `rgba(${color},0.9)`; g.lineWidth = r * 0.035; g.beginPath(); g.arc(x, y, r * 0.97, 0, Math.PI * 2); g.stroke();
+  // la cuña
+  if (cuna && Math.abs(cuna[1] - cuna[0]) > 0.005) {
+    const [a0, a1] = cuna[0] < cuna[1] ? cuna : [cuna[1], cuna[0]];
+    g.beginPath(); g.moveTo(x, y); g.arc(x, y, r * 0.9, a0 - Math.PI / 2, a1 - Math.PI / 2); g.closePath();
+    g.fillStyle = "rgba(255,59,48,0.55)"; g.fill();
+  }
+  // las marcas
+  for (let i = 0; i < 60; i++) {
+    const a = (i / 60) * Math.PI * 2, lar = i % 5 === 0 ? 0.16 : 0.07;
+    g.strokeStyle = i % 5 === 0 ? "rgba(255,255,255,0.95)" : "rgba(255,255,255,0.45)"; g.lineWidth = r * (i % 5 === 0 ? 0.035 : 0.015);
+    g.beginPath(); g.moveTo(x + Math.sin(a) * r * 0.9, y - Math.cos(a) * r * 0.9); g.lineTo(x + Math.sin(a) * r * (0.9 - lar), y - Math.cos(a) * r * (0.9 - lar)); g.stroke();
+  }
+  // la aguja
+  g.save(); g.shadowColor = `rgba(${color},0.9)`; g.shadowBlur = 18;
+  g.strokeStyle = `rgb(${color})`; g.lineWidth = r * 0.05; g.lineCap = "round";
+  g.beginPath(); g.moveTo(x - Math.sin(ang) * r * 0.15, y + Math.cos(ang) * r * 0.15); g.lineTo(x + Math.sin(ang) * r * 0.82, y - Math.cos(ang) * r * 0.82); g.stroke();
+  g.restore();
+  g.beginPath(); g.arc(x, y, r * 0.07, 0, Math.PI * 2); g.fillStyle = "#fff"; g.fill();
+  // el cristal
+  const cr = g.createLinearGradient(x - r, y - r, x + r * 0.2, y + r * 0.2);
+  cr.addColorStop(0, "rgba(255,255,255,0.16)"); cr.addColorStop(1, "rgba(255,255,255,0)");
+  g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = cr; g.fill();
+  g.restore();
+}
+
+// Un pin rojo de mapa (dónde estás de verdad), con la punta en (x, y).
+export function pin(g, x, y, esc = 1, al = 1) {
+  if (al <= 0.003) return;
+  g.save(); g.globalAlpha *= al; g.translate(x, y); g.scale(esc, esc);
+  g.fillStyle = "rgba(0,0,0,0.35)"; g.beginPath(); g.ellipse(0, 4, 22, 8, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-18, -30, -46, -52, -46, -84); g.arc(0, -84, 46, Math.PI, 0); g.bezierCurveTo(46, -52, 18, -30, 0, 0); g.closePath();
+  const gr = g.createLinearGradient(-46, -130, 46, 0); gr.addColorStop(0, "#ff7a6e"); gr.addColorStop(0.5, "#ff3b30"); gr.addColorStop(1, "#a3170f");
+  g.fillStyle = gr; g.shadowColor = "rgba(0,0,0,0.5)"; g.shadowBlur = 16; g.fill(); g.shadowColor = "transparent";
+  g.beginPath(); g.arc(0, -84, 17, 0, Math.PI * 2); g.fillStyle = "#7a0f09"; g.fill();
   g.restore();
 }
