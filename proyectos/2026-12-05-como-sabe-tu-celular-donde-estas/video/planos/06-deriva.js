@@ -5,6 +5,7 @@
 // - «más de diez kilómetros»: entre el pin y el punto, una línea y la distancia que corre hasta «11 km».
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { espacio, mapa, puntoAzul, pin, SW, SH } from "../mundo.js";
 import { telefono } from "#piezas/celular.js";
 import { CXC, CYC } from "./01-hook.js";
@@ -40,4 +41,5 @@ export function dibuja(g, t) {
   k.pastilla(g, 540, 1300, "0,000038", "s", "255,255,255", k.entra(k.tramo(t, Tparece - 0.1, Tparece + 0.15)) * (1 - k.suave(k.tramo(pn, 0.7, 1))), 104 * k.mez(1, 0.35, k.suave(pn)));
   const km = 11 * u(t);
   k.pastilla(g, 540, 1300, km < 1 ? km.toFixed(1).replace(".", ",") : String(Math.round(km)), "km", "255,90,80", k.entra(k.tramo(t, Tubic, Tubic + 0.25)), 104);
+  marcaDeAgua(g, { t });
 }

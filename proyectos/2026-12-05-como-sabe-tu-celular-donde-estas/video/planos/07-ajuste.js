@@ -4,6 +4,7 @@
 // verdes. En «propósito», «−0,000038 s» en verde.
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { escenaRelojes, ventaja, ARRIBA, ABAJO } from "./05-relojes.js";
 
 const f12 = v.frase(12);
@@ -23,4 +24,5 @@ export function dibuja(g, t) {
   if (verde > 0) for (const [x, y] of [ARRIBA, ABAJO]) k.brillo(g, x, y, 650, "120,255,150", 0.45 * k.pulso(t, Tlento + 0.1, 0.25));
   // la de abajo también se pone verde: encima, un aro verde
   if (verde > 0) { g.save(); g.globalAlpha *= verde; g.strokeStyle = "rgb(120,255,150)"; g.lineWidth = 6; g.beginPath(); g.arc(ABAJO[0], ABAJO[1], 194, 0, Math.PI * 1.98); g.stroke(); g.restore(); }
+  marcaDeAgua(g, { t });
 }

@@ -9,6 +9,7 @@
 //   se cierra sobre el punto; en «estás», late.
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { espacio, satelite, puntoAzul, tierraNoche } from "../mundo.js";
 
 const f6 = v.frase(6), f7 = v.frase(7), f8 = v.frase(8);
@@ -80,4 +81,5 @@ export function dibuja(g, t) {
   k.pastilla(g, 300, 760, seg.toFixed(3).replace(".", ","), "s", t >= Tllega ? "255,231,140" : "255,255,255", cr, 104);
   const dl = k.entra(k.tramo(t, Tlejos - 0.1, Tlejos + 0.15)) * (1 - k.suave(k.tramo(t, Tcada - 0.1, Tcada + 0.3)));
   k.pastilla(g, 330, 760, "20.200", "km", "255,255,255", dl, 104);
+  marcaDeAgua(g, { t });
 }
