@@ -216,3 +216,70 @@ export function senal(g, x0, y0, x1, y1, u, al = 1, color = "120,230,255") {
   g.restore();
   k.brillo(g, xe, ye, 90, color, al);
 }
+
+// ---------------------------------------------------------------- los satélites
+// La Tierra (radio 1) en el centro del mundo 3D. Treinta satélites en seis órbitas inclinadas (55°), a 4,17 radios de
+// la Tierra (20.200 km de altura), cinco en cada una, dando vueltas sin parar.
+export const RORB = 4.17, NSAT = 30, VEL = 0.3; // VEL: radianes por segundo (de mentira: para que se vea girar)
+const INC = (55 * Math.PI) / 180;
+export function satPos(i, t) {
+  const p = Math.floor(i / 5), j = i % 5, raan = (p * Math.PI) / 3, a = (j / 5) * Math.PI * 2 + p * 0.45 + t * VEL;
+  // en su plano: (cos a, sin a); inclinado INC sobre el eje x, luego girado raan sobre el eje y
+  const x0 = Math.cos(a), y0 = Math.sin(a) * Math.sin(INC), z0 = Math.sin(a) * Math.cos(INC);
+  const x = x0 * Math.cos(raan) + z0 * Math.sin(raan), z = -x0 * Math.sin(raan) + z0 * Math.cos(raan);
+  return [x * RORB, y0 * RORB, z * RORB];
+}
+// la órbita entera de un plano, como lista de puntos (para dibujar su línea)
+export function orbita(p) {
+  const pts = [];
+  for (let s = 0; s <= 96; s++) { const a = (s / 96) * Math.PI * 2, x0 = Math.cos(a), y0 = Math.sin(a) * Math.sin(INC), z0 = Math.sin(a) * Math.cos(INC), raan = (p * Math.PI) / 3;
+    pts.push([(x0 * Math.cos(raan) + z0 * Math.sin(raan)) * RORB, y0 * RORB, (-x0 * Math.sin(raan) + z0 * Math.cos(raan)) * RORB]); }
+  return pts;
+}
+
+// Un satélite GPS, de frente, centrado en (x, y), con su cuerpo de L px de ancho (los paneles salen a los lados).
+// ang: su giro. luz: el brillo de su antena (0 a 1).
+export function satelite(g, x, y, L, ang = 0, luz = 0) {
+  if (L < 1.5) return;
+  g.save(); g.translate(x, y); g.rotate(ang);
+  const b = L / 2, pw = L * 1.55, ph = L * 0.62;
+  // el brazo de los paneles
+  g.fillStyle = "#9aa3b0"; g.fillRect(-b - L * 0.35, -L * 0.04, L * 2 + L * 0.7, L * 0.08);
+  // los paneles solares: azul profundo con su rejilla y un reflejo
+  for (const s of [-1, 1]) {
+    const x0 = s < 0 ? -b - L * 0.3 - pw : b + L * 0.3;
+    const pg = g.createLinearGradient(x0, -ph / 2, x0 + pw, ph / 2);
+    pg.addColorStop(0, "#2a5bd0"); pg.addColorStop(0.45, "#173a96"); pg.addColorStop(0.55, "#4f86ff"); pg.addColorStop(1, "#122c70");
+    g.fillStyle = pg; g.fillRect(x0, -ph / 2, pw, ph);
+    if (L > 14) {
+      g.strokeStyle = "rgba(170,205,255,0.45)"; g.lineWidth = Math.max(1, L * 0.012);
+      for (let c = 1; c < 6; c++) { g.beginPath(); g.moveTo(x0 + (pw * c) / 6, -ph / 2); g.lineTo(x0 + (pw * c) / 6, ph / 2); g.stroke(); }
+      for (let r = 1; r < 3; r++) { g.beginPath(); g.moveTo(x0, -ph / 2 + (ph * r) / 3); g.lineTo(x0 + pw, -ph / 2 + (ph * r) / 3); g.stroke(); }
+    }
+    g.strokeStyle = "#c9d2de"; g.lineWidth = Math.max(1, L * 0.025); g.strokeRect(x0, -ph / 2, pw, ph);
+  }
+  // el cuerpo: lámina dorada
+  const cg = g.createLinearGradient(-b, -b, b, b);
+  cg.addColorStop(0, "#fff0a8"); cg.addColorStop(0.3, "#e9b53c"); cg.addColorStop(0.65, "#a8721c"); cg.addColorStop(1, "#5c3a0c");
+  k.redondo(g, -b, -b * 1.1, L, L * 1.1, L * 0.08); g.fillStyle = cg; g.fill();
+  if (L > 14) {
+    g.save(); k.redondo(g, -b, -b * 1.1, L, L * 1.1, L * 0.08); g.clip();
+    g.globalCompositeOperation = "multiply"; g.globalAlpha *= 0.22; g.drawImage(k.manchas, -b, -b * 1.1, L, L * 1.1);
+    g.globalCompositeOperation = "source-over"; g.globalAlpha = 0.35; g.strokeStyle = "#7a4f12"; g.lineWidth = Math.max(1, L * 0.012);
+    for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(-b, -b * 1.1 + (L * 1.1 * i) / 4); g.lineTo(b, -b * 1.1 + (L * 1.1 * i) / 4 + L * 0.03); g.stroke(); }
+    g.restore();
+  }
+  // las antenas, abajo (miran a la Tierra)
+  g.fillStyle = "#d9dee6"; k.redondo(g, -b * 0.55, b * 1.1, b * 1.1, L * 0.18, L * 0.05); g.fill();
+  g.fillStyle = "#8f97a3"; for (let i = -2; i <= 2; i++) { g.beginPath(); g.arc(i * b * 0.22, b * 1.1 + L * 0.2, L * 0.05, 0, Math.PI * 2); g.fill(); }
+  g.restore();
+  // la luz de la antena
+  k.brillo(g, x - Math.sin(ang) * b * 1.3, y + Math.cos(ang) * b * 1.3, L * 1.3, "120,230,255", 0.35 + 0.65 * luz);
+}
+
+// El reloj atómico: la hora con las millonésimas corriendo, en (x, y). t: el segundo del video.
+export function relojAtomico(g, x, y, t, al = 1, tam = 92, color = "120,230,255") {
+  const s = 7 + Math.floor(t), us = Math.floor((t * 1e6 * 7.31 + t * t * 913) % 1e6);
+  const hh = "10:42:" + String(s % 60).padStart(2, "0"), frac = "," + String(us).padStart(6, "0");
+  k.pastilla(g, x, y, hh, frac, color, al, tam);
+}
