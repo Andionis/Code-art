@@ -1,0 +1,18 @@
+{
+  "titulo": "Respuesta: ¿da la vuelta aunque viva al lado?",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": { "id": "TX3LPaxmHKxFdv7VOQHJ" },
+  "frases": [
+    { "texto": "Si le escribes a tu amigo que vive al lado, ¿tu mensaje también da la vuelta?", "clave": "vuelta", "hook": true },
+    { "texto": "Sí: aunque esté a tres metros, no va directo a su celular.", "clave": "directo", "hook": true },
+    { "texto": "Primero viaja por el aire hasta tu wifi o la antena más cercana.", "clave": "antena" },
+    { "texto": "De ahí entra a los cables y viaja hasta los servidores de WhatsApp.", "clave": "servidores" },
+    { "texto": "Ahí lo guardan hasta que el celular de tu amigo lo pueda recibir.", "clave": "guardan" },
+    { "texto": "Y Meta, la dueña de WhatsApp, tiene sus centros de datos en Estados Unidos, Europa y Asia: ninguno en Latinoamérica.", "clave": "ninguno" },
+    { "texto": "Así que tu mensaje puede irse miles de kilómetros, y volver a la casa de al lado.", "clave": "volver" },
+    { "texto": "Todo eso, en menos de un segundo.", "clave": "segundo" },
+    { "texto": "Para cruzar la calle, tu mensaje se va de viaje.", "clave": "viaje" },
+    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+  ]
+}
