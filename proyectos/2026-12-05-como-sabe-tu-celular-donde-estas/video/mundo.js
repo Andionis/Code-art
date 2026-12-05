@@ -1,4 +1,218 @@
-// Lo que comparten los planos de este vídeo: el mismo objeto, el mismo cielo, la misma cámara. Si algo sale en más
-// de un plano, se hace aquí una vez, para que sea siempre la misma cosa, del mismo tamaño.
+// Lo que comparten los planos de este video: el mapa del celular (con su zoom de la Tierra a la calle), el punto azul,
+// el celular con el mapa dentro y el cielo.
+//
+// El zoom del mapa va por un solo número, L (logarítmico): L = 0, la calle (las cuadras se ven como en el celular);
+// L ≈ 3, la ciudad entera; L ≈ 9, la Tierra entera dentro de la pantalla del celular.
 import * as k from "#kit";
-import { v } from "#voz";
+import { telefono, SW, SH, LLENA } from "#piezas/celular.js";
+
+export { SW, SH, LLENA };
+export const cielo = k.cielo(7, 900, [0, 0, 0], 900, 60);
+const camFija = k.mira([0, 0, 0], [0, 0, -1]);
+
+// ---------------------------------------------------------------- el mapa
+const LG = 9, RG = 380; // a L = LG, la Tierra mide RG px de radio en la pantalla del celular
+const radioTierra = (L) => RG * Math.exp(LG - L);
+
+// una cuadrícula girada con curvas suaves: las calles (cada 140) y las avenidas (cada 700)
+const ANG = 0.32, ca = Math.cos(ANG), sa = Math.sin(ANG);
+const onda = (x, f, a, fase) => a * Math.sin(x * f + fase) + a * 0.5 * Math.sin(x * f * 2.3 + fase * 1.7);
+// las nubes: blancas y suaves, que se apagan hacia el borde (sin costuras al soltarlas sobre el mapa)
+let laNube = null;
+const nubesTex = () => laNube ??= (() => {
+  const N = 1024, l = k.lienzo(N), c = l.getContext("2d");
+  c.globalAlpha = 0.9; c.drawImage(k.manchas, 0, 0, N, N);
+  c.globalCompositeOperation = "multiply"; c.globalAlpha = 1; c.fillStyle = "#cfe0ff"; c.fillRect(0, 0, N, N);
+  c.globalCompositeOperation = "destination-in";
+  const gr = c.createRadialGradient(N / 2, N / 2, N * 0.2, N / 2, N / 2, N / 2);
+  gr.addColorStop(0, "rgba(0,0,0,1)"); gr.addColorStop(1, "rgba(0,0,0,0)");
+  c.fillStyle = gr; c.fillRect(0, 0, N, N);
+  return k.fijar(l);
+})();
+const hash = (i, j) => { const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return s - Math.floor(s); };
+
+// Dibuja el mapa en un rectángulo w × h (su centro, el punto azul), a zoom L. t: el segundo (para el agua).
+export function mapa(g, w, h, L, t = 0) {
+  const cx = w / 2, cy = h / 2, s = Math.exp(-L);
+  // el fondo: tierra de noche
+  g.fillStyle = "#161d2b"; g.fillRect(0, 0, w, h);
+  // de lejos (L 2,4 a 7): las nubes y la luz de la ciudad. Zoom sin costuras: dos capas de nubes, cada una el doble de
+  // grande que la otra, que se van relevando.
+  const lejos = k.suave(k.tramo(L, 2.4, 3.6));
+  if (lejos > 0) {
+    const rc = 2600 * s + 40; // la ciudad: luz cálida
+    g.save(); g.globalAlpha *= lejos;
+    k.brillo(g, cx, cy, rc * 3.2, "255,170,90", 0.55);
+    k.brillo(g, cx, cy, rc * 1.4, "255,200,140", 0.4);
+    const nubes = k.suave(k.tramo(L, 3.4, 4.6)) * (1 - k.suave(k.tramo(L, 7.0, 7.8)));
+    if (nubes > 0) {
+      const oct = (L - 3) / Math.LN2, f = oct - Math.floor(oct);
+      for (let i = 0; i < 2; i++) {
+        const tam = 1500 * Math.pow(2, 1 - f - i + 1), al = i === 0 ? 1 - f : f; // la grande se va, la pequeña llega
+        g.save(); g.globalCompositeOperation = "screen"; g.globalAlpha *= nubes * 0.55 * Math.sin(Math.PI * Math.min(1, Math.max(0, i === 0 ? (1 - f) : f)) / 2 + 0.0001) ;
+        g.translate(cx, cy); g.rotate(i * 1.3 + Math.floor(oct) * 0.7);
+        g.drawImage(nubesTex(), -tam / 2, -tam / 2, tam, tam);
+        g.restore();
+      }
+    }
+    g.restore();
+  }
+  // el río
+  const cerca = 1 - k.suave(k.tramo(L, 3.0, 4.2));
+  if (cerca <= 0) return;
+  g.save(); g.globalAlpha *= cerca;
+  g.translate(cx, cy); g.scale(s, s);
+  const VIS = Math.max(w, h) / s; // lo que se ve, en unidades del mapa
+  g.lineCap = "round"; g.lineJoin = "round";
+  g.beginPath();
+  for (let y = -VIS; y <= VIS; y += VIS / 60) { const x = -900 + onda(y, 0.0016, 380, 0.5); y === -VIS ? g.moveTo(x, y) : g.lineTo(x, y); }
+  g.strokeStyle = "#1c3d63"; g.lineWidth = Math.max(110, 6 / s); g.stroke();
+  g.strokeStyle = "rgba(90,150,220,0.25)"; g.lineWidth = Math.max(30, 2 / s); g.stroke();
+  // las cuadras: parques (verde) donde toca
+  g.rotate(ANG);
+  const P = 700, i0 = Math.floor(-VIS / P) - 1, i1 = Math.ceil(VIS / P) + 1;
+  const calleAl = 1 - k.suave(k.tramo(L, 1.0, 2.2));
+  g.save(); g.globalAlpha *= calleAl; g.fillStyle = "#1c2436";
+  for (let i = i0; i <= i1; i++) for (let j = i0; j <= i1; j++) if (hash(j + 9, i) < 0.5) g.fillRect(i * P, j * P, P, P);
+  g.restore();
+  for (let i = i0; i <= i1; i++) for (let j = i0; j <= i1; j++) {
+    if (hash(i, j) > 0.14 || (i === 0 && j === 0)) continue;
+    g.fillStyle = `rgba(31,70,54,${1 - k.suave(k.tramo(L, 1.8, 2.8))})`; k.redondo(g, i * P + 60, j * P + 60, P - 120, P - 120, 40); g.fill();
+  }
+  // las calles (solo de cerca), luego las avenidas, luego la autopista
+  const calle = 1 - k.suave(k.tramo(L, 1.0, 2.2));
+  const linea = (paso, ancho, color, al) => {
+    if (al <= 0.01) return;
+    g.save(); g.globalAlpha *= al; g.strokeStyle = color; g.lineWidth = ancho;
+    const a0 = Math.floor(-VIS / paso) - 1, a1 = Math.ceil(VIS / paso) + 1;
+    for (let a = a0; a <= a1; a++) {
+      g.beginPath();
+      for (let b = -VIS; b <= VIS; b += paso / 2) { const x = a * paso + onda(b, 0.0009, 40, a); b === -VIS ? g.moveTo(x, b) : g.lineTo(x, b); }
+      g.stroke();
+      g.beginPath();
+      for (let b = -VIS; b <= VIS; b += paso / 2) { const y = a * paso + onda(b, 0.0011, 40, a + 3); b === -VIS ? g.moveTo(b, y) : g.lineTo(b, y); }
+      g.stroke();
+    }
+    g.restore();
+  };
+  linea(140, Math.max(14, 1.2 / s), "#2c3750", calle);
+  linea(700, Math.max(34, 2.4 / s), "#46557a", 1);
+  // la autopista: naranja, en diagonal
+  g.beginPath();
+  for (let b = -VIS; b <= VIS; b += VIS / 40) { const x = 1150 + onda(b, 0.0007, 220, 1.2); b === -VIS ? g.moveTo(x, b) : g.lineTo(x, b); }
+  g.strokeStyle = "#a8742e"; g.lineWidth = Math.max(52, 3.4 / s); g.stroke();
+  g.strokeStyle = "#e0a54b"; g.lineWidth = Math.max(26, 1.8 / s); g.stroke();
+  g.restore();
+}
+
+// La Tierra en la pantalla del celular (L de 5 en adelante), con el punto de la ciudad en el centro.
+export function tierraEnMapa(g, w, h, L, t = 0, gira = 0.18) {
+  const R = radioTierra(L), al = k.suave(k.tramo(L, 5.6, 6.6));
+  if (al <= 0 || R > 40000) return;
+  g.save(); g.globalAlpha *= al;
+  g.fillStyle = "#03050a"; g.fillRect(0, 0, w, h);
+  g.translate(w / 2, h / 2); g.scale(w / 1080, w / 1080); g.translate(-540, -960);
+  k.estrellas(g, camFija, null, cielo, 1);
+  g.restore();
+  g.save(); g.globalAlpha *= al;
+  g.filter = `blur(${Math.min(10, Math.max(1.5, R / 400))}px)`;
+  k.tierra(g, w / 2, h / 2, R, gira, -0.7, -0.5);
+  g.restore();
+  // tú, en la Tierra: un puntito azul que late
+  const p = k.suave(k.tramo(L, 6.6, 7.4)) * al;
+  if (p > 0) { g.save(); g.globalAlpha *= p; puntoAzul(g, w / 2, h / 2, 0.45, t); g.restore(); k.brillo(g, w / 2, h / 2, 160, "120,190,255", 0.6 * p); }
+}
+
+// El punto azul: su halo de precisión, el anillo blanco y el latido. esc: su tamaño (1 = normal). t: el segundo.
+export function puntoAzul(g, x, y, esc = 1, t = 0, fuerte = 0) {
+  const r = 26 * esc;
+  g.save();
+  // el latido: un anillo que sale cada 1,2 s
+  const fase = (t % 1.2) / 1.2;
+  g.globalAlpha *= 1;
+  g.beginPath(); g.arc(x, y, r * (1.2 + 4.5 * fase), 0, Math.PI * 2);
+  g.fillStyle = `rgba(60,150,255,${0.32 * (1 - fase)})`; g.fill();
+  // el halo fijo
+  g.beginPath(); g.arc(x, y, r * 3.2, 0, Math.PI * 2);
+  g.fillStyle = "rgba(60,150,255,0.16)"; g.fill();
+  g.strokeStyle = "rgba(90,170,255,0.45)"; g.lineWidth = 2.5 * esc; g.stroke();
+  // la sombra, el borde blanco y el punto
+  g.shadowColor = "rgba(0,0,0,0.5)"; g.shadowBlur = 14 * esc; g.shadowOffsetY = 4 * esc;
+  g.beginPath(); g.arc(x, y, r * 1.28, 0, Math.PI * 2); g.fillStyle = "#ffffff"; g.fill();
+  g.shadowColor = "transparent";
+  const gr = g.createRadialGradient(x - r * 0.3, y - r * 0.35, r * 0.1, x, y, r);
+  gr.addColorStop(0, "#7cc0ff"); gr.addColorStop(0.6, "#2a86ff"); gr.addColorStop(1, "#1560d8");
+  g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = gr; g.fill();
+  g.restore();
+  if (fuerte > 0) k.brillo(g, x, y, r * 14, "120,190,255", fuerte);
+}
+
+// La pantalla del celular con el mapa: zoom L; extra(g) dibuja encima (en coordenadas de la pantalla).
+export function pantallaMapa(g, L, t, extra) {
+  mapa(g, SW, SH, L, t);
+  tierraEnMapa(g, SW, SH, L, t);
+  const al = 1 - k.suave(k.tramo(L, 6.4, 7.4));
+  if (al > 0) { g.save(); g.globalAlpha *= al; puntoAzul(g, SW / 2, SH / 2, Math.min(1, 1.15 - 0.03 * L), t); g.restore(); }
+  if (extra) extra(g);
+}
+
+// El celular con el mapa, su pantalla centrada en (cx, cy), a escala esc.
+export function celularMapa(g, cx, cy, esc, L, t, extra, giro = 0) {
+  telefono(g, cx, cy, esc, giro, (gp) => pantallaMapa(gp, L, t, extra), esc > 1.5 ? 0 : 1);
+}
+
+// El fondo del espacio, visto desde una cámara fija (para detrás del celular).
+export function espacio(g, brillo = 1) {
+  k.fondo(g, camFija, brillo);
+  k.estrellas(g, camFija, null, cielo, brillo);
+}
+
+// La etiqueta de la señal: las barras (encendidas: barras, de 0 a 4) y, con rojo de 0 a 1, se vuelve roja, tachada y
+// dice «SIN DATOS». En (x, y), con transparencia al y escala esc.
+export function sinDatos(g, x, y, al = 1, esc = 1, barras = 0, rojo = 1) {
+  if (al <= 0.003) return;
+  g.save(); g.globalAlpha *= al; g.translate(x, y); g.scale(esc, esc);
+  g.font = "800 50px Figtree";
+  const tw = g.measureText("SIN DATOS").width, W = tw + 150, H = 92;
+  g.shadowColor = "rgba(0,0,0,0.55)"; g.shadowBlur = 24; g.shadowOffsetY = 8;
+  k.redondo(g, -W / 2, -H / 2, W, H, H / 2); g.fillStyle = k.mezColor("#2b3346", "#e5322b", rojo); g.fill();
+  g.shadowColor = "transparent";
+  const bg = g.createLinearGradient(0, -H / 2, 0, H / 2); bg.addColorStop(0, "rgba(255,255,255,0.22)"); bg.addColorStop(1, "rgba(255,255,255,0)");
+  k.redondo(g, -W / 2, -H / 2, W, H, H / 2); g.fillStyle = bg; g.fill();
+  // las barras
+  const bx = -W / 2 + 36;
+  for (let i = 0; i < 4; i++) {
+    const on = Math.max(0, Math.min(1, barras - i));
+    g.fillStyle = `rgba(255,255,255,${0.3 + 0.65 * Math.max(on, rojo)})`; k.redondo(g, bx + i * 15, 18 - (i + 1) * 10, 10, (i + 1) * 10, 3); g.fill();
+  }
+  if (rojo > 0) {
+    g.save(); g.globalAlpha *= rojo;
+    g.strokeStyle = "#fff"; g.lineWidth = 6; g.lineCap = "round";
+    g.beginPath(); g.moveTo(bx - 6, -26); g.lineTo(bx + 62, 24); g.stroke();
+    g.strokeStyle = "#e5322b"; g.lineWidth = 2.5; g.beginPath(); g.moveTo(bx - 2, -28); g.lineTo(bx + 66, 22); g.stroke();
+    g.fillStyle = "#fff"; g.textAlign = "left"; g.textBaseline = "middle";
+    g.fillText("SIN DATOS", -W / 2 + 112, 3);
+    g.restore();
+  }
+  if (rojo < 1) {
+    g.save(); g.globalAlpha *= 1 - rojo;
+    g.fillStyle = "#fff"; g.textAlign = "left"; g.textBaseline = "middle";
+    g.fillText("DATOS", -W / 2 + 112, 3);
+    g.restore();
+  }
+  g.restore();
+}
+
+// Un haz de señal que baja del cielo hasta (x1, y1) desde (x0, y0); u de 0 a 1: hasta dónde ha llegado. al: brillo.
+export function senal(g, x0, y0, x1, y1, u, al = 1, color = "120,230,255") {
+  if (u <= 0 || al <= 0.003) return;
+  const xe = k.mez(x0, x1, u), ye = k.mez(y0, y1, u);
+  g.save(); g.globalCompositeOperation = "lighter";
+  const gr = g.createLinearGradient(x0, y0, xe, ye);
+  gr.addColorStop(0, `rgba(${color},0)`); gr.addColorStop(0.6, `rgba(${color},${0.35 * al})`); gr.addColorStop(1, `rgba(${color},${0.95 * al})`);
+  g.strokeStyle = gr; g.lineCap = "round";
+  g.lineWidth = 16; g.globalAlpha *= 0.35; g.beginPath(); g.moveTo(x0, y0); g.lineTo(xe, ye); g.stroke();
+  g.globalAlpha /= 0.35; g.lineWidth = 5; g.beginPath(); g.moveTo(x0, y0); g.lineTo(xe, ye); g.stroke();
+  g.restore();
+  k.brillo(g, xe, ye, 90, color, al);
+}
