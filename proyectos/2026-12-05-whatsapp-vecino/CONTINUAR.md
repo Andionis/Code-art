@@ -22,7 +22,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
   - [x] escena 1: el hook (hasta 8,2 s)
   - [x] escena 2 (borrador enviado): antena, cable y servidores (hasta 19,5 s)
-  - [ ] escena 3: el mapa y la vuelta (hasta 31,4 s)
+  - [x] escena 3 (borrador enviado): el mapa y la vuelta (hasta 31,4 s)
   - [ ] escena 4: el final (hasta el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)

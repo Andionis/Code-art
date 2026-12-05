@@ -21,7 +21,7 @@ export const momentos = { llega: Tserv + 0.3, abre: Tabre, cierra: Tcierra, sale
 const CAJ = [1.1, 1.15, -3.4]; // el cajón: en la fila de la derecha
 const camP = k.claves; // (alias)
 const PX = camP([[Tserv, 0], [Tabre - 0.2, -0.3], [Tfin, -0.3]]), PZ = camP([[Tserv, 3], [Tabre - 0.2, 0.2], [Tfin, -0.1]]);
-const MX = camP([[Tserv, 0], [Tabre - 0.2, 0.95], [Trec + 0.1, 0.95], [Tfin, 0.4]]), MZ = camP([[Tserv, -40], [Tabre - 0.2, -3.4], [Trec + 0.1, -3.4], [Tfin, -12]]);
+const MX = camP([[Tserv, 0], [Tabre - 0.2, 0.95], [Trec + 0.1, 0.95], [Tfin - 0.3, 0.4], [Tfin, 0.4]]), MZ = camP([[Tserv, -40], [Tabre - 0.2, -3.4], [Trec + 0.1, -3.4], [Tfin - 0.3, -12], [Tfin, -12]]);
 const cam = (t) => k.mira([PX(t), 1.25, PZ(t)], [MX(t), 1.2, MZ(t)]);
 
 // los servidores: dos filas, cada una de racks de 1,2 de ancho y 2,4 de alto; cada rack con 10 unidades y sus luces
