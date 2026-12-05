@@ -27,7 +27,7 @@
       "n": 4,
       "texto": "¿Será que ya no le conviene?",
       "clave": "conviene",
-      "inicio": 7.66,
+      "inicio": 8.88,
       "fin": 10.7
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "texto": "¿Será",
-      "inicio": 7.66,
+      "inicio": 8.88,
       "fin": 9.18,
       "frase": 4,
       "clave": false
