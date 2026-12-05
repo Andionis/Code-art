@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-instagram",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Ya no sé de ella ni por Instagram",
+      "clave": "instagram"
+    },
+    {
+      "texto": "No manda ni un mensaje 'e WhatsApp",
+      "clave": "whatsapp"
+    },
+    {
+      "texto": "Ya no responde ni el DM",
+      "clave": "responde"
+    },
+    {
+      "texto": "¿Será que ya no le conviene?",
+      "clave": "conviene"
+    },
+    {
+      "texto": "Ya no sé de ella ni por Instagram",
+      "clave": "instagram"
+    },
+    {
+      "texto": "No deja ni un mensaje 'e WhatsApp",
+      "clave": "whatsapp"
+    },
+    {
+      "texto": "Ya no responde ni el teléfono",
+      "clave": "responde"
+    },
+    {
+      "texto": "¿Será que se buscó a otro?",
+      "clave": "busco"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 22.02,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}

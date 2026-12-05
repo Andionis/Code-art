@@ -1,0 +1,442 @@
+{
+  "firma": "cancion",
+  "duracion": 23.05,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Ya no sé de ella ni por Instagram",
+      "clave": "instagram",
+      "inicio": 0.38,
+      "fin": 2.26
+    },
+    {
+      "n": 2,
+      "texto": "No manda ni un mensaje 'e WhatsApp",
+      "clave": "whatsapp",
+      "inicio": 3.22,
+      "fin": 5.22
+    },
+    {
+      "n": 3,
+      "texto": "Ya no responde ni el DM",
+      "clave": "responde",
+      "inicio": 6.06,
+      "fin": 7.66
+    },
+    {
+      "n": 4,
+      "texto": "¿Será que ya no le conviene?",
+      "clave": "conviene",
+      "inicio": 7.66,
+      "fin": 10.7
+    },
+    {
+      "n": 5,
+      "texto": "Ya no sé de ella ni por Instagram",
+      "clave": "instagram",
+      "inicio": 11.78,
+      "fin": 13.62
+    },
+    {
+      "n": 6,
+      "texto": "No deja ni un mensaje 'e WhatsApp",
+      "clave": "whatsapp",
+      "inicio": 14.58,
+      "fin": 16.58
+    },
+    {
+      "n": 7,
+      "texto": "Ya no responde ni el teléfono",
+      "clave": "responde",
+      "inicio": 17.44,
+      "fin": 19.856
+    },
+    {
+      "n": 8,
+      "texto": "¿Será que se buscó a otro?",
+      "clave": "busco",
+      "inicio": 20.26,
+      "fin": 22.02
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Ya",
+      "inicio": 0.38,
+      "fin": 0.46,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 0.5,
+      "fin": 0.62,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 0.72,
+      "fin": 0.86,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 0.9,
+      "fin": 1.02,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ella",
+      "inicio": 1.04,
+      "fin": 1.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 1.26,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 1.44,
+      "fin": 1.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Instagram",
+      "inicio": 1.64,
+      "fin": 2.26,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "No",
+      "inicio": 3.22,
+      "fin": 3.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "manda",
+      "inicio": 3.38,
+      "fin": 3.66,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 3.7,
+      "fin": 3.78,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 3.8,
+      "fin": 3.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 3.92,
+      "fin": 4.364,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "'e",
+      "inicio": 4.314,
+      "fin": 4.394,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "WhatsApp",
+      "inicio": 4.48,
+      "fin": 5.22,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Ya",
+      "inicio": 6.06,
+      "fin": 6.16,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 6.22,
+      "fin": 6.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "responde",
+      "inicio": 6.42,
+      "fin": 6.88,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "ni",
+      "inicio": 6.92,
+      "fin": 7,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 7.039,
+      "fin": 7.119,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "DM",
+      "inicio": 7.18,
+      "fin": 7.66,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "¿Será",
+      "inicio": 7.66,
+      "fin": 9.18,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 9.24,
+      "fin": 9.34,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 9.4,
+      "fin": 9.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 9.62,
+      "fin": 9.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 9.76,
+      "fin": 9.9,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "conviene?",
+      "inicio": 9.96,
+      "fin": 10.7,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Ya",
+      "inicio": 11.78,
+      "fin": 11.86,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 11.9,
+      "fin": 12.02,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 12.1,
+      "fin": 12.22,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 12.26,
+      "fin": 12.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ella",
+      "inicio": 12.4,
+      "fin": 12.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 12.62,
+      "fin": 12.74,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 12.82,
+      "fin": 12.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Instagram",
+      "inicio": 13.02,
+      "fin": 13.62,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "No",
+      "inicio": 14.58,
+      "fin": 14.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "deja",
+      "inicio": 14.74,
+      "fin": 15.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 15.1,
+      "fin": 15.18,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 15.18,
+      "fin": 15.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 15.3,
+      "fin": 15.744,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "'e",
+      "inicio": 15.694,
+      "fin": 15.774,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "WhatsApp",
+      "inicio": 15.84,
+      "fin": 16.58,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Ya",
+      "inicio": 17.44,
+      "fin": 17.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 17.58,
+      "fin": 17.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "responde",
+      "inicio": 17.76,
+      "fin": 18.22,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "ni",
+      "inicio": 18.26,
+      "fin": 18.34,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 18.36,
+      "fin": 18.46,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "teléfono",
+      "inicio": 18.52,
+      "fin": 19.856,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "¿Será",
+      "inicio": 20.26,
+      "fin": 20.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 20.6,
+      "fin": 20.7,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 20.78,
+      "fin": 20.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "buscó",
+      "inicio": 20.98,
+      "fin": 21.3,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 21.36,
+      "fin": 21.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "otro?",
+      "inicio": 21.7,
+      "fin": 22.02,
+      "frase": 8,
+      "clave": false
+    }
+  ]
+}
