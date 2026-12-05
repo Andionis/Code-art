@@ -5,7 +5,9 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Lo decidido (con las palabras del creador)
 
--
+- Respuesta al comentario: «pero yo le mando mensaje a mi amigo que vive al lado osea que da la vuelta completa responde este comentario con un video».
+- Guion aprobado tal cual («Apruebo»). Voz de Liam, como el video anterior.
+- «Apruebo, sin logo y guarda las piezas»: sin marca de agua; la burbuja y el chat van a piezas/.
 
 ## Pendiente del creador
 
@@ -13,12 +15,15 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
-- [ ] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
-- [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas
+- [x] 1. La idea y los datos → idea.md
+- [x] 2. El guion → guion.json, **aprobado por el creador**
+- [x] 3. La voz (una sola vez, con el guion cerrado)
+- [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook)
+  - [ ] escena 1: el hook (hasta 8,2 s)
+  - [ ] escena 2: antena, cable y servidores (hasta 19,5 s)
+  - [ ] escena 3: el mapa y la vuelta (hasta 31,4 s)
+  - [ ] escena 4: el final (hasta el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,

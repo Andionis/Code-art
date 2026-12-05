@@ -1,0 +1,981 @@
+{
+  "firma": "564cfa918560",
+  "duracion": 39.76,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Si le escribes a tu amigo que vive al lado, ¿tu mensaje también da la vuelta?",
+      "clave": "vuelta",
+      "inicio": 0,
+      "fin": 4.24
+    },
+    {
+      "n": 2,
+      "texto": "Sí: aunque esté a tres metros, no va directo a su celular.",
+      "clave": "directo",
+      "inicio": 4.48,
+      "fin": 8.2
+    },
+    {
+      "n": 3,
+      "texto": "Primero viaja por el aire hasta tu wifi o la antena más cercana.",
+      "clave": "antena",
+      "inicio": 8.4,
+      "fin": 12.24
+    },
+    {
+      "n": 4,
+      "texto": "De ahí entra a los cables y viaja hasta los servidores de WhatsApp.",
+      "clave": "servidores",
+      "inicio": 12.32,
+      "fin": 16
+    },
+    {
+      "n": 5,
+      "texto": "Ahí lo guardan hasta que el celular de tu amigo lo pueda recibir.",
+      "clave": "guardan",
+      "inicio": 16.08,
+      "fin": 19.52
+    },
+    {
+      "n": 6,
+      "texto": "Y Meta, la dueña de WhatsApp, tiene sus centros de datos en Estados Unidos, Europa y Asia: ninguno en Latinoamérica.",
+      "clave": "ninguno",
+      "inicio": 19.56,
+      "fin": 26.88
+    },
+    {
+      "n": 7,
+      "texto": "Así que tu mensaje puede irse miles de kilómetros, y volver a la casa de al lado.",
+      "clave": "volver",
+      "inicio": 26.96,
+      "fin": 31.44
+    },
+    {
+      "n": 8,
+      "texto": "Todo eso, en menos de un segundo.",
+      "clave": "segundo",
+      "inicio": 31.56,
+      "fin": 33.92
+    },
+    {
+      "n": 9,
+      "texto": "Para cruzar la calle, tu mensaje se va de viaje.",
+      "clave": "viaje",
+      "inicio": 34,
+      "fin": 36.72
+    },
+    {
+      "n": 10,
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo",
+      "inicio": 36.84,
+      "fin": 38.96
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 0.2,
+      "fin": 0.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "escribes",
+      "inicio": 0.32,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 0.747,
+      "fin": 0.773,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.8,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 0.96,
+      "fin": 1.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.28,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vive",
+      "inicio": 1.44,
+      "fin": 1.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 1.64,
+      "fin": 1.68,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lado,",
+      "inicio": 1.72,
+      "fin": 2.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "¿tu",
+      "inicio": 2.4,
+      "fin": 2.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 2.72,
+      "fin": 2.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "también",
+      "inicio": 3,
+      "fin": 3.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "da",
+      "inicio": 3.4,
+      "fin": 3.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 3.52,
+      "fin": 3.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vuelta?",
+      "inicio": 3.64,
+      "fin": 4.24,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Sí:",
+      "inicio": 4.48,
+      "fin": 5.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "aunque",
+      "inicio": 5.16,
+      "fin": 5.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "esté",
+      "inicio": 5.44,
+      "fin": 5.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 5.64,
+      "fin": 5.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.76,
+      "fin": 5.92,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "metros,",
+      "inicio": 6.08,
+      "fin": 6.64,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 6.72,
+      "fin": 6.8,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 6.88,
+      "fin": 6.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "directo",
+      "inicio": 7.12,
+      "fin": 7.307,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 7.333,
+      "fin": 7.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 7.4,
+      "fin": 7.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "celular.",
+      "inicio": 7.52,
+      "fin": 8.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Primero",
+      "inicio": 8.4,
+      "fin": 8.72,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "viaja",
+      "inicio": 8.8,
+      "fin": 9.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 9.12,
+      "fin": 9.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 9.24,
+      "fin": 9.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "aire",
+      "inicio": 9.36,
+      "fin": 9.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 9.653,
+      "fin": 9.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 9.84,
+      "fin": 10,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "wifi",
+      "inicio": 10.24,
+      "fin": 10.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "o",
+      "inicio": 10.56,
+      "fin": 10.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 10.68,
+      "fin": 10.72,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "antena",
+      "inicio": 10.8,
+      "fin": 11.04,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "más",
+      "inicio": 11.2,
+      "fin": 11.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cercana.",
+      "inicio": 11.4,
+      "fin": 12.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "De",
+      "inicio": 12.32,
+      "fin": 12.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ahí",
+      "inicio": 12.44,
+      "fin": 12.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "entra",
+      "inicio": 12.8,
+      "fin": 13.04,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 13.067,
+      "fin": 13.093,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 13.12,
+      "fin": 13.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cables",
+      "inicio": 13.44,
+      "fin": 13.76,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 13.8,
+      "fin": 13.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "viaja",
+      "inicio": 13.96,
+      "fin": 14.16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 14.2,
+      "fin": 14.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 14.44,
+      "fin": 14.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "servidores",
+      "inicio": 14.56,
+      "fin": 15.04,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 15.08,
+      "fin": 15.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "WhatsApp.",
+      "inicio": 15.2,
+      "fin": 16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 16.08,
+      "fin": 16.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 16.24,
+      "fin": 16.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "guardan",
+      "inicio": 16.4,
+      "fin": 16.8,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.84,
+      "fin": 16.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 17.04,
+      "fin": 17.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 17.16,
+      "fin": 17.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "celular",
+      "inicio": 17.28,
+      "fin": 17.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.64,
+      "fin": 17.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.76,
+      "fin": 17.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 17.92,
+      "fin": 18.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.24,
+      "fin": 18.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pueda",
+      "inicio": 18.373,
+      "fin": 18.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "recibir.",
+      "inicio": 18.68,
+      "fin": 19.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.56,
+      "fin": 19.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Meta,",
+      "inicio": 19.68,
+      "fin": 20.16,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 20.2,
+      "fin": 20.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "dueña",
+      "inicio": 20.32,
+      "fin": 20.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 20.6,
+      "fin": 20.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "WhatsApp,",
+      "inicio": 20.72,
+      "fin": 21.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 21.32,
+      "fin": 21.52,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.6,
+      "fin": 21.68,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "centros",
+      "inicio": 21.76,
+      "fin": 22,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 22.04,
+      "fin": 22.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "datos",
+      "inicio": 22.28,
+      "fin": 22.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 22.52,
+      "fin": 22.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Estados",
+      "inicio": 22.64,
+      "fin": 22.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Unidos,",
+      "inicio": 23.04,
+      "fin": 23.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Europa",
+      "inicio": 23.72,
+      "fin": 24.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 24.28,
+      "fin": 24.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Asia:",
+      "inicio": 24.4,
+      "fin": 25.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ninguno",
+      "inicio": 25.28,
+      "fin": 25.68,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 25.72,
+      "fin": 25.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Latinoamérica.",
+      "inicio": 25.84,
+      "fin": 26.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 26.96,
+      "fin": 27.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 27.12,
+      "fin": 27.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.24,
+      "fin": 27.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 27.36,
+      "fin": 27.76,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "puede",
+      "inicio": 27.8,
+      "fin": 28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "irse",
+      "inicio": 28.2,
+      "fin": 28.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "miles",
+      "inicio": 28.48,
+      "fin": 28.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 28.8,
+      "fin": 28.88,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "kilómetros,",
+      "inicio": 28.96,
+      "fin": 29.6,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 29.64,
+      "fin": 29.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "volver",
+      "inicio": 29.76,
+      "fin": 30.08,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 30.12,
+      "fin": 30.16,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 30.2,
+      "fin": 30.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "casa",
+      "inicio": 30.32,
+      "fin": 30.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.56,
+      "fin": 30.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 30.68,
+      "fin": 30.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lado.",
+      "inicio": 30.76,
+      "fin": 31.44,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Todo",
+      "inicio": 31.56,
+      "fin": 31.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "eso,",
+      "inicio": 31.84,
+      "fin": 32.16,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 32.28,
+      "fin": 32.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "menos",
+      "inicio": 32.48,
+      "fin": 32.64,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 32.72,
+      "fin": 32.88,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 32.96,
+      "fin": 33.04,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 33.12,
+      "fin": 33.92,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Para",
+      "inicio": 34,
+      "fin": 34.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "cruzar",
+      "inicio": 34.16,
+      "fin": 34.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 34.48,
+      "fin": 34.56,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "calle,",
+      "inicio": 34.6,
+      "fin": 35.04,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 35.08,
+      "fin": 35.12,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 35.2,
+      "fin": 35.6,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 35.68,
+      "fin": 35.76,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 35.84,
+      "fin": 35.92,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 35.96,
+      "fin": 36,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "viaje.",
+      "inicio": 36.08,
+      "fin": 36.72,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 36.84,
+      "fin": 37.28,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 37.307,
+      "fin": 37.333,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 37.36,
+      "fin": 37.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 37.52,
+      "fin": 37.76,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 37.8,
+      "fin": 37.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 37.92,
+      "fin": 38,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "pueda",
+      "inicio": 38.027,
+      "fin": 38.16,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 38.28,
+      "fin": 38.96,
+      "frase": 10,
+      "clave": false
+    }
+  ]
+}
