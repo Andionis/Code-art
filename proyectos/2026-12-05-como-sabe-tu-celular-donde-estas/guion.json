@@ -1,0 +1,21 @@
+{
+  "titulo": "¿Cómo sabe tu celular dónde estás?",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Cómo sabe tu celular dónde estás, aunque no tengas datos?", "clave": "celular", "hook": true },
+    { "texto": "Gracias a Einstein.", "clave": "Einstein", "hook": true },
+    { "texto": "A veinte mil kilómetros sobre tu cabeza, unos treinta satélites dan vueltas a la Tierra sin parar.", "clave": "satélites" },
+    { "texto": "Cada uno lleva un reloj atómico y grita la hora todo el tiempo.", "clave": "reloj" },
+    { "texto": "Tu celular no les contesta: solo escucha.", "clave": "escucha" },
+    { "texto": "La señal viaja a la velocidad de la luz, pero aun así tarda un poquito en llegar.", "clave": "tarda" },
+    { "texto": "Con ese retraso, tu celular calcula lo lejos que está cada satélite.", "clave": "lejos" },
+    { "texto": "Con cuatro, sabe exactamente dónde estás.", "clave": "cuatro" },
+    { "texto": "Pero hay un problema: allá arriba, el tiempo pasa más rápido.", "clave": "rápido" },
+    { "texto": "Sus relojes se adelantan treinta y ocho millonésimas de segundo cada día.", "clave": "adelantan" },
+    { "texto": "Parece nada, pero sin corregirlo, tu ubicación se movería más de diez kilómetros cada día.", "clave": "kilómetros" },
+    { "texto": "Por eso los relojes de los satélites vienen ajustados para ir más lento, a propósito.", "clave": "lento" },
+    { "texto": "Así que cada vez que abres el mapa, estás usando la teoría de la relatividad.", "clave": "relatividad" },
+    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+  ]
+}
