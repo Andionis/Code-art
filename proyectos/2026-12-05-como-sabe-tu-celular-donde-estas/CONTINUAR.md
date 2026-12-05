@@ -11,7 +11,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pendiente del creador
 
-- Aprobar la escena 2.
+- Aprobar la escena 3.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
@@ -21,7 +21,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
   - [x] escena 1 (el hook), 0–5,36 s: frases 1-2
-  - [ ] escena 2, hasta 17,8 s: frases 3-5 (subir a los satélites, el reloj, solo escucha)
+  - [x] escena 2, hasta 17,8 s: frases 3-5 (subir a los satélites, el reloj, solo escucha)
   - [ ] escena 3, hasta 29,9 s: frases 6-8 (la señal tarda, la distancia, los cuatro)
   - [ ] escena 4, hasta 49,3 s: frases 9-12 (el tiempo más rápido, 38 millonésimas, 10 km, relojes ajustados)
   - [ ] escena 5, hasta el final: frases 13-14 (el mapa y la relatividad, el cierre)

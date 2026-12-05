@@ -283,3 +283,29 @@ export function relojAtomico(g, x, y, t, al = 1, tam = 92, color = "120,230,255"
   const hh = "10:42:" + String(s % 60).padStart(2, "0"), frac = "," + String(us).padStart(6, "0");
   k.pastilla(g, x, y, hh, frac, color, al, tam);
 }
+
+// La Tierra de noche vista de lado: un arco enorme con el centro en (x, y) y radio R, azul oscuro con su atmósfera y las
+// luces de las ciudades.
+const luces = (() => { const az = k.azar(77), l = []; for (let i = 0; i < 260; i++) { const a = -Math.PI / 2 + (az() - 0.5) * 1.3, d = 1 - Math.pow(az(), 2) * 0.25; l.push([a, d, 0.4 + az() * 1.2, az()]); } return l; })();
+export function tierraNoche(g, x, y, R) {
+  g.save();
+  // la atmósfera
+  const at = g.createRadialGradient(x, y, R * 0.985, x, y, R * 1.06);
+  at.addColorStop(0, "rgba(90,180,255,0.75)"); at.addColorStop(0.35, "rgba(60,140,255,0.25)"); at.addColorStop(1, "rgba(40,100,255,0)");
+  g.fillStyle = at; g.beginPath(); g.arc(x, y, R * 1.06, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.arc(x, y, R, 0, Math.PI * 2); g.clip();
+  const gr = g.createRadialGradient(x, y - R * 0.6, R * 0.1, x, y, R);
+  gr.addColorStop(0, "#1a4c8c"); gr.addColorStop(0.55, "#0c2a57"); gr.addColorStop(1, "#04112a");
+  g.fillStyle = gr; g.fillRect(x - R, y - R, R * 2, R * 2);
+  g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.55; g.drawImage(k.manchas, x - R, y - R, R * 2, R * 2);
+  g.globalAlpha = 1; g.globalCompositeOperation = "lighter";
+  for (const [a, d, tam, c] of luces) {
+    const px = x + Math.cos(a) * R * d, py = y + Math.sin(a) * R * d;
+    if (py > y - R * 0.55 + 600) continue;
+    k.brillo(g, px, py, 18 * tam + 6, c > 0.3 ? "255,190,110" : "255,230,170", 0.55);
+  }
+  // el borde iluminado
+  g.globalCompositeOperation = "source-over";
+  g.strokeStyle = "rgba(150,210,255,0.6)"; g.lineWidth = 5; g.beginPath(); g.arc(x, y, R - 2, 0, Math.PI * 2); g.stroke();
+  g.restore();
+}

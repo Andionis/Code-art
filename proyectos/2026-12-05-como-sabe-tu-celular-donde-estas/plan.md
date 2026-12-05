@@ -26,7 +26,7 @@
 | Escena | Frases | Planos | Acaba en (s) | Aprobada |
 |---|---|---|---|---|
 | 1 (el hook) | 1-2 | 01-hook | 5,36 | sí |
-| 2 | 3-5 | 02-satelites, 03-escucha | 17,8 | |
-| 3 | 6-8 | | 29,9 | |
+| 2 | 3-5 | 02-satelites, 03-escucha | 17,8 | sí |
+| 3 | 6-8 | 04-cuatro | 29,9 | |
 | 4 | 9-12 | | 49,3 | |
 | 5 | 13-14 | | 56,8 | |
