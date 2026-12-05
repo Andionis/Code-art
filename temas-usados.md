@@ -11,3 +11,4 @@ Los temas que ya tienen video, uno por línea (fecha · tema · carpeta en salid
 - 2026-11-25 · Lyric video «Ser rico» (letra)
 - 2026-11-28 · Lyric video «Ansiedad» (Fuerza Regida)
 - 2026-12-02 · Tema 67: Cómo cruza el océano un mensaje de WhatsApp · salida/2026-12-02-whatsapp-oceano/
+- 2026-12-05 · Respuesta: le escribes al vecino y tu WhatsApp da la vuelta (servidores lejos, sin centros de datos en Latinoamérica) · proyectos/2026-12-05-whatsapp-vecino
