@@ -37,7 +37,7 @@ function fondo(g, t) {
   // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
   // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
   const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  // a velocidad real, sin frenar en los extremos (lo pidió: «a la velocidad normal»); al acabar el clip, vuelve
+  // "lineal": true → a velocidad real, sin frenar en los extremos (Instagram: un clip de concierto); al acabar, vuelve
   const k = pos % (2 * M), f = L.lineal ? (k <= M ? k : 2 * M - k) : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
   const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
   // más oscuro y más opaco (Amanece): menos brillo y menos color
@@ -58,11 +58,12 @@ const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
 // los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
-const DESTACA = /instagram|whatsapp/i, ROJO = "#FF3B30", GRANDE = 1.7;
+// las marcas o palabras que se nombran (guion.json → "lyric" → "destaca": ["Instagram", "WhatsApp"]): solas, más
+// grandes y en rojo cuando se cantan (lo pidió en Instagram, para todos sus videos)
+const DESTACA = (L.destaca || []).length ? new RegExp(L.destaca.map((d) => d.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i") : /$^/, ROJO = "#FF3B30", GRANDE = 1.7;
 const trozos = [];
 for (const f of v.frases) {
   const todas = v.palabras.filter((w) => w.frase === f.n);
-  // Instagram y WhatsApp (lo pidió): solas, más grandes y en rojo cuando se cantan
   const reparte = (ws) => {
     const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
     for (let j = 0, i0 = 0; j < n; j++) {

@@ -37,7 +37,8 @@ function fondo(g, t) {
   // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
   // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
   const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
+  // "lineal": true → a velocidad real, sin frenar en los extremos (Instagram: un clip de concierto); al acabar, vuelve
+  const k = pos % (2 * M), f = L.lineal ? (k <= M ? k : 2 * M - k) : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
   const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";
@@ -57,14 +58,27 @@ const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
 // los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
+// las marcas o palabras que se nombran (guion.json → "lyric" → "destaca": ["Instagram", "WhatsApp"]): solas, más
+// grandes y en rojo cuando se cantan (lo pidió en Instagram, para todos sus videos)
+const DESTACA = (L.destaca || []).length ? new RegExp(L.destaca.map((d) => d.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i") : /$^/, ROJO = "#FF3B30", GRANDE = 1.7;
 const trozos = [];
 for (const f of v.frases) {
-  const ws = v.palabras.filter((w) => w.frase === f.n);
-  const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
-  for (let j = 0, i0 = 0; j < n; j++) {
-    const c = Math.ceil((ws.length - i0) / (n - j));
-    trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
+  const todas = v.palabras.filter((w) => w.frase === f.n);
+  const reparte = (ws) => {
+    const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
+    for (let j = 0, i0 = 0; j < n; j++) {
+      const c = Math.ceil((ws.length - i0) / (n - j));
+      trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
+    }
+  };
+  let run = [];
+  for (const w of todas) {
+    if (DESTACA.test(w.texto)) {
+      if (run.length) reparte(run); run = [];
+      trozos.push({ grande: true, ps: [{ w, texto: limpia(w.texto) }] });
+    } else run.push(w);
   }
+  if (run.length) reparte(run);
 }
 const anchoDe = (g, s) => { let w = 0; for (const ch of s) w += g.measureText(ch).width + ESP; return w - ESP; };
 function escribe(g, s, x, y) {
@@ -77,7 +91,7 @@ function coloca(g) {
   for (const tr of trozos) {
     for (const p of tr.ps) p.ancho = anchoDe(g, p.texto);
     const total = tr.ps.reduce((s, p) => s + p.ancho, 0) + hueco * (tr.ps.length - 1);
-    tr.esc = Math.min(1, (FW * 0.9) / total); // si la línea no cabe en el ancho del video, un poco más chica
+    tr.esc = Math.min(tr.grande ? GRANDE : 1, (FW * 0.9) / total); // si la línea no cabe en el ancho del video, un poco más chica
     let x = 0;
     for (const p of tr.ps) { p.rel = x; x += p.ancho + hueco; }
     tr.hueco = hueco;
@@ -95,7 +109,8 @@ function letra(g, t) {
     const z = sig ? Math.min(sig.inicio - 0.1, Math.max(tr.fin + 0.8, tr.inicio + 0.8)) : FUNDE + 0.4;
     if (t < tr.inicio - 0.08 || t > z + 0.15) return;
     const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
-    g.save(); g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
+    g.save(); const color = tr.grande ? ROJO : GRIS; g.fillStyle = color; g.strokeStyle = color;
+    g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
     // centrada siempre en lo que ya ha salido: una palabra sola va en el medio, y la línea se recoloca suave
     const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
     let W = 0;

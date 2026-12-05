@@ -41,6 +41,10 @@
     "funde": 22.02,
     "marca": false,
     "velocidad": 1,
-    "lineal": true
+    "lineal": true,
+    "destaca": [
+      "Instagram",
+      "WhatsApp"
+    ]
   }
 }
