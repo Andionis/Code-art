@@ -5,7 +5,6 @@
 // - «solo escucha»: la flecha se ha ido; las ondas siguen llegando y, en cada una, el punto se enciende.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { celularMapa, espacio } from "../mundo.js";
 import { zoom as zoomHook, CXC, CYC } from "./01-hook.js";
 
@@ -53,5 +52,4 @@ export function dibuja(g, t) {
     }
     g.restore();
   }
-  marcaDeAgua(g, { t });
 }

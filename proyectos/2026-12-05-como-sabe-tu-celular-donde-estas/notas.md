@@ -6,4 +6,4 @@ Seguimiento del viral «¿Cómo llega tu WhatsApp?». Voz de Liam: su ElevenLabs
 - Las cinco escenas se aprobaron a la primera.
 - Arreglado: el hueco de la pantalla de inicio no se veía (clip evenodd no va en el lienzo: se dibuja el mapa recortado
   encima); las nubes del zoom saltaban al cambiar de octava (cada capa conserva su giro y su tamaño).
-- Se añadió la marca de agua 2000 LYRICS (preferencias) tras el borrador completo.
+- Sin marca de agua: «Sin marca de agua» (lo pidió al entregar).

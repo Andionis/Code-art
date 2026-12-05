@@ -7,7 +7,6 @@
 // - «Sus relojes se adelantan...»: la cuña sigue creciendo; en «treinta y ocho», «+0,000038 s» en rojo entre los dos.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { espacio, satelite, tierraNoche, reloj } from "../mundo.js";
 
 const f9 = v.frase(9), f10 = v.frase(10);
@@ -41,5 +40,4 @@ export function dibuja(g, t) {
     pastilla: () => k.pastilla(g, 730, 1085, "+0,000038", "s", "255,90,80", k.entra(k.tramo(t, T38 - 0.1, T38 + 0.15)), 84),
   });
   k.brillo(g, ARRIBA[0], ARRIBA[1], 600, "255,80,60", 0.5 * k.pulso(t, Trap + 0.1, 0.2));
-  marcaDeAgua(g, { t });
 }

@@ -7,7 +7,6 @@
 // - «y grita la hora»: de su antena salen ondas de luz hacia la Tierra, una tras otra; paran antes del corte.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { celularMapa, espacio, cielo, senal, satPos, orbita, satelite, relojAtomico, NSAT, LLENA } from "../mundo.js";
 import { zoom as zoomHook, HILOS, CXC, CYC } from "./01-hook.js";
 
@@ -110,5 +109,4 @@ export function dibuja(g, t) {
   const alt = 20000 * k.sale(k.tramo(t, T0 + 0.05, TS));
   const al = k.entra(k.tramo(t, T0, T0 + 0.25)) * (1 - k.suave(k.tramo(t, Tsat - 0.3, Tsat + 0.2)));
   k.pastilla(g, 540, 1360, Math.round(alt / 100) * 100 >= 1000 ? (Math.round(alt / 100) * 100).toLocaleString("es-ES").replace(/,/g, ".") : String(Math.round(alt)), "km", "255,255,255", al, 104);
-  marcaDeAgua(g, { t });
 }

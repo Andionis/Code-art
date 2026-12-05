@@ -7,7 +7,6 @@
 //   azul; en «Einstein», el punto destella. Sigue (sin corte) en el plano 02, que sube por esos hilos.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { celularMapa, espacio, sinDatos, senal, LLENA } from "../mundo.js";
 
 export const desde = 0;
@@ -43,5 +42,4 @@ export function dibuja(g, t) {
   });
   k.brillo(g, CXC, CYC, 420, "120,200,255", 0.9 * k.pulso(t, Teins + 0.05, 0.18));
   k.brillo(g, CXC, CYC, 900, "120,200,255", 0.35 * k.pulso(t, Teins + 0.05, 0.25));
-  marcaDeAgua(g, { t });
 }

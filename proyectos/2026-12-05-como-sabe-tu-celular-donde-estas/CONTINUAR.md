@@ -7,6 +7,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - «Este video se me fue viral necesito que me hagas uno para irme viral de nuevo» (el viral: «¿Cómo llega tu WhatsApp?», cables submarinos). Tema elegido: ¿cómo sabe tu celular dónde estás? (GPS + Einstein).
 - «Apruebo el guion, hazlo».
+- «Sin marca de agua» (en este video).
 - Voz: «Usa la voz de Liam» (su ElevenLabs es gratis y no deja usar Antonio desde la nube).
 
 ## Pendiente del creador

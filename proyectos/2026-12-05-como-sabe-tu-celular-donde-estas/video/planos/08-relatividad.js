@@ -8,7 +8,6 @@
 //   punto: el mismo fotograma con el que empieza el video (se ve en bucle sin notarlo).
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { celularMapa, espacio, senal, reloj, mapa, puntoAzul, LLENA } from "../mundo.js";
 import { zoom as zoomHook, HILOS, CXC, CYC } from "./01-hook.js";
 
@@ -64,5 +63,4 @@ export function dibuja(g, t) {
   });
   k.brillo(g, CXC, CYC, 520, "255,205,110", 0.95 * k.pulso(t, Trel + 0.15, 0.22));
   k.brillo(g, CXC, CYC, 1100, "255,205,110", 0.4 * k.pulso(t, Trel + 0.15, 0.3));
-  marcaDeAgua(g, { t });
 }
