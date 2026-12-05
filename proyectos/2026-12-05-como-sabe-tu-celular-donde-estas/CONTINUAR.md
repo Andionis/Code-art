@@ -11,7 +11,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pendiente del creador
 
-- Aprobar el video completo (completo v1). Miniatura y descripciones ya listas en salida/. Marca de agua 2000 LYRICS añadida (preferencias).
+- Nada: entregado. Pendiente que diga qué guardar de lo aprendido.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
@@ -25,9 +25,9 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 3, hasta 29,9 s: frases 6-8 (la señal tarda, la distancia, los cuatro)
   - [x] escena 4, hasta 49,3 s: frases 9-12 (el tiempo más rápido, 38 millonésimas, 10 km, relojes ajustados)
   - [x] escena 5, hasta el final: frases 13-14 (el mapa y la relatividad, el cierre)
-- [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
+- [x] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
-- [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
+- [x] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
       propuesto
 
 ## Para seguir en un chat nuevo

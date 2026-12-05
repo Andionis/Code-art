@@ -29,4 +29,4 @@
 | 2 | 3-5 | 02-satelites, 03-escucha | 17,8 | sí |
 | 3 | 6-8 | 04-cuatro | 29,9 | sí |
 | 4 | 9-12 | 05-relojes, 06-deriva, 07-ajuste | 49,3 | sí |
-| 5 | 13-14 | 08-relatividad | 56,8 | |
+| 5 | 13-14 | 08-relatividad | 56,8 | sí |

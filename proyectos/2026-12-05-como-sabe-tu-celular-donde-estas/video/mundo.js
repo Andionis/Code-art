@@ -47,10 +47,11 @@ export function mapa(g, w, h, L, t = 0, ox = 0, oy = 0) {
     const nubes = k.suave(k.tramo(L, 3.4, 4.6)) * (1 - k.suave(k.tramo(L, 7.0, 7.8)));
     if (nubes > 0) {
       const oct = (L - 3) / Math.LN2, f = oct - Math.floor(oct);
-      for (let i = 0; i < 2; i++) {
-        const tam = 1500 * Math.pow(2, 1 - f - i + 1), al = i === 0 ? 1 - f : f; // la grande se va, la pequeña llega
-        g.save(); g.globalCompositeOperation = "screen"; g.globalAlpha *= nubes * 0.55 * Math.sin(Math.PI * Math.min(1, Math.max(0, i === 0 ? (1 - f) : f)) / 2 + 0.0001) ;
-        g.translate(cx, cy); g.rotate(i * 1.3 + Math.floor(oct) * 0.7);
+      for (let j = 0; j < 2; j++) {
+        // cada capa es siempre la misma (n): al pasar de octava, la grande pasa a ser la pequeña sin salto
+        const n = Math.floor(oct) + j, tam = 3000 * Math.pow(2, j - f), w = j === 0 ? Math.sin((Math.PI / 2) * (1 - f)) : Math.sin((Math.PI / 2) * f);
+        g.save(); g.globalCompositeOperation = "screen"; g.globalAlpha *= nubes * 0.55 * w;
+        g.translate(cx, cy); g.rotate(n * 0.7);
         g.drawImage(nubesTex(), -tam / 2, -tam / 2, tam, tam);
         g.restore();
       }
