@@ -1,0 +1,61 @@
+{
+  "titulo": "Lyric video lyric-dedicandome",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Siempre que me acuesto le pido a papá Dios",
+      "clave": "siempre"
+    },
+    {
+      "texto": "Que le ponga un final feliz al cuento",
+      "clave": "cuento"
+    },
+    {
+      "texto": "Y le digo cuando me la encuentro",
+      "clave": "encuentro"
+    },
+    {
+      "texto": "Que me tatuó en su corazón y no en su cuerpo",
+      "clave": "corazon"
+    },
+    {
+      "texto": "Nunca va' a poder olvidarme",
+      "clave": "olvidarme"
+    },
+    {
+      "texto": "Yo dejo que al meno' lo intentes",
+      "clave": "intentes"
+    },
+    {
+      "texto": "¿Cómo diablos se me complica alejarme?",
+      "clave": "complica"
+    },
+    {
+      "texto": "Si yo no te esperé, llegaste de repente",
+      "clave": "llegaste"
+    },
+    {
+      "texto": "Ahora cuando estoy solo, yo te pienso",
+      "clave": "cuando"
+    },
+    {
+      "texto": "Me disculpo si te me pongo intenso",
+      "clave": "disculpo"
+    },
+    {
+      "texto": "Y tú sabe' el protocolo",
+      "clave": "protocolo"
+    },
+    {
+      "texto": "Tengo que prender y no es un incienso, es del humo denso",
+      "clave": "incienso"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 31.8,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
