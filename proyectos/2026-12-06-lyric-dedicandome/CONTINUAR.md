@@ -34,3 +34,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/Dedicandome v1 (borrador).mp4
 - [x] Borrador v2 (pidió «déjame el video como te lo mandé, no le cambies la velocidad»): fondo a su velocidad, hacia adelante, sin quitar ni añadir fotogramas (fondo/f a 30 fps), y al acabar vuelve a empezar (guion.json → lyric.fondoTalCual; 01-letra.js).
+- [x] Borrador v3 (pidió «que el video no se pare, que se repita fluido sin negro»): el original acaba con ~1,6 s de fundido a negro y un fotograma blanco. fondo/f = del 0 al 18,87 s (sin el negro), y la vuelta al principio con un fundido cruzado de 0,4 s (bucle sin costura, 554 fotogramas a 30 fps).
