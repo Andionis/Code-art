@@ -37,7 +37,8 @@ function fondo(g, t) {
   // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
   // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
   const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
+  // tal cual lo mandó (Dedicándome): a su velocidad, hacia adelante, y al acabar vuelve a empezar
+  const f = L.fondoTalCual ? Math.floor(t * FPS_FONDO) % N : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
   const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";

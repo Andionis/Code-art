@@ -33,3 +33,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Fondo: su video de TikTok (20,5 s, 1440 × 1080), en bucle de ida y vuelta.
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/Dedicandome v1 (borrador).mp4
+- [x] Borrador v2 (pidió «déjame el video como te lo mandé, no le cambies la velocidad»): fondo a su velocidad, hacia adelante, sin quitar ni añadir fotogramas (fondo/f a 30 fps), y al acabar vuelve a empezar (guion.json → lyric.fondoTalCual; 01-letra.js).
