@@ -34,11 +34,10 @@ const FPS_FONDO = R.fps ?? 96; // fondo/f: sin los repetidos y con intermedios (
 function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
-  // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
-  // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
-  const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
-  const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
+  // (pidió) en bucle hacia delante, desde el inicio cada vez, a ritmo constante desde el primer momento (sin ida y
+  // vuelta ni arranque lento); sin mezclar fotogramas (fondo/f ya trae los intermedios).
+  const N = cuadros.length, pos = t * FPS_FONDO * VEL;
+  const q0 = Math.floor(pos) % N;
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";
   g.drawImage(cuadros[q0], FX, FY, FW, FH);

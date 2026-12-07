@@ -34,3 +34,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Fondo: el .mov que mandó (6,3 s, 1080 × 848), en bucle de ida y vuelta.
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/RHLM 2 v1 (borrador).mp4
+- [x] Borrador v2 (pidió): que no se devuelva al reverso, que se repita desde el inicio, y que arranque fluido (sin el inicio lento). En video/planos/01-letra.js: bucle hacia delante a ritmo constante (0,28), sin onda.
