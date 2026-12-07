@@ -1,0 +1,61 @@
+{
+  "titulo": "Lyric video lyric-roto",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Ahora paso por el bloque, y no e' lo mismo, hay dema",
+      "clave": "bloque"
+    },
+    {
+      "texto": "Y yo comprando cadena y cadena",
+      "clave": "comprando"
+    },
+    {
+      "texto": "Como si eso me llenara, pero angelito vuela",
+      "clave": "angelito"
+    },
+    {
+      "texto": "Yo quisiera que tuviera, nada más pa' que tuviera",
+      "clave": "quisiera"
+    },
+    {
+      "texto": "Yo na' má' la amo, si ella e' real",
+      "clave": "ella"
+    },
+    {
+      "texto": "Yo quiero millone', yo no vo'a para'",
+      "clave": "millone"
+    },
+    {
+      "texto": "De la calle, un tiempo me dejé lleva'",
+      "clave": "tiempo"
+    },
+    {
+      "texto": "Yo conocí la dema, eso e' real",
+      "clave": "conoci"
+    },
+    {
+      "texto": "A 200 en el Mercedes, yo no vo'a para'",
+      "clave": "mercedes"
+    },
+    {
+      "texto": "Esto' diamante' del AP no dejan de brillar",
+      "clave": "diamante"
+    },
+    {
+      "texto": "Lo mismo que subie'n conmigo, me quieren matar",
+      "clave": "conmigo"
+    },
+    {
+      "texto": "Yo soy una para ahora, en tiempo real",
+      "clave": "tiempo"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 30.5,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}

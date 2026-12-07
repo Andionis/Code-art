@@ -1,1 +1,2 @@
 - Node fetch no usa el proxy de la sesión en la nube: lanzar el motor con NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt.
+- En la nube, el render con varios hilos se queda sin memoria (lyric estilo Ansiedad, fondo 1080×1920): `render.mjs --hilos 1`, y luego el recorte y `--poner-audio` a mano, como hace estilo-ansiedad.mjs.
