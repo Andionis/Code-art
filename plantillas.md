@@ -82,7 +82,9 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
   abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre
   centrada en lo que ya salió (una palabra sola, en el medio; no se queda a un lado). Sin ad-libs. Modelo de la letra:
   `proyectos/2026-12-02-lyric-la-monda`.
-- Final: tras la última palabra la letra se va, la música sigue un momento y imagen y música se desvanecen a negro.
+- Final: tras la última palabra la letra se va, la música sigue **3 s más** (lo pidió, siempre) y imagen y música se
+  desvanecen a negro. Si justo después entra otra frase, esos 3 s salen de un trozo instrumental de la misma canción,
+  empalmado a tempo (alinea por la misma palabra en otra vuelta del coro; modelo: `proyectos/2026-12-07-lyric-rhlm2`).
 
 ## Promo en celular: «comenta la palabra» (~25 s)
 

@@ -45,3 +45,6 @@
 - «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
   video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
   doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
+- «No deje que la música termine de golpe. Siempre déjala 3 segundos más»: en todos sus lyric videos, tras la última
+  palabra la música sigue unos 3 s y luego se apaga suave. Si justo después entra otra frase, esos 3 s se sacan de un
+  trozo instrumental de la misma canción (sin voz), empalmado a tempo (en R.H.L.M 2, lo que va tras el último «feliz»).
