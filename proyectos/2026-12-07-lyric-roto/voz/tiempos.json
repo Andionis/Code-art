@@ -93,693 +93,792 @@
       "inicio": 1.82,
       "fin": 2,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "paso",
       "inicio": 2.08,
       "fin": 2.34,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "por",
       "inicio": 2.38,
       "fin": 2.5,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "el",
       "inicio": 2.54,
       "fin": 2.62,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "bloque,",
       "inicio": 2.66,
       "fin": 2.92,
       "frase": 1,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "y",
       "inicio": 2.94,
       "fin": 3.02,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "no",
       "inicio": 3.019,
       "fin": 3.099,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "e'",
       "inicio": 3.1,
       "fin": 3.18,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "lo",
       "inicio": 3.16,
       "fin": 3.24,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "mismo,",
       "inicio": 3.36,
       "fin": 3.58,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "hay",
       "inicio": 3.64,
       "fin": 3.84,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "dema",
       "inicio": 3.9,
       "fin": 4.26,
       "frase": 1,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Y",
       "inicio": 4.7,
       "fin": 4.78,
       "frase": 2,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "yo",
       "inicio": 4.8,
       "fin": 4.9,
       "frase": 2,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "comprando",
       "inicio": 4.94,
       "fin": 5.5,
       "frase": 2,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "cadena",
       "inicio": 5.56,
       "fin": 5.937,
       "frase": 2,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "y",
       "inicio": 6.04,
       "fin": 6.12,
       "frase": 2,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "cadena",
       "inicio": 6.18,
       "fin": 6.506,
       "frase": 2,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Como",
       "inicio": 6.64,
       "fin": 6.84,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "si",
       "inicio": 6.88,
       "fin": 6.96,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "eso",
       "inicio": 6.98,
       "fin": 7.16,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "me",
       "inicio": 7.22,
       "fin": 7.3,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "llenara,",
       "inicio": 7.36,
       "fin": 7.76,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "pero",
       "inicio": 7.88,
       "fin": 8.08,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "angelito",
       "inicio": 8.18,
       "fin": 8.68,
       "frase": 3,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "vuela",
       "inicio": 8.76,
       "fin": 9.04,
       "frase": 3,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "Yo",
       "inicio": 9.1,
       "fin": 9.18,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "quisiera",
       "inicio": 9.2,
       "fin": 9.6,
       "frase": 4,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "que",
       "inicio": 9.64,
       "fin": 9.76,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "tuviera,",
       "inicio": 9.82,
       "fin": 10.2,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "nada",
       "inicio": 10.26,
       "fin": 10.48,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "más",
       "inicio": 10.52,
       "fin": 10.64,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "pa'",
       "inicio": 10.68,
       "fin": 10.76,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "que",
       "inicio": 10.8,
       "fin": 10.92,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "tuviera",
       "inicio": 10.96,
       "fin": 11.46,
       "frase": 4,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "Yo",
       "inicio": 11.8,
       "fin": 11.88,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "na'",
       "inicio": 11.9,
       "fin": 12.02,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "má'",
       "inicio": 12.08,
       "fin": 12.16,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "la",
       "inicio": 12.22,
       "fin": 12.3,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "amo,",
       "inicio": 12.4,
       "fin": 12.62,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "si",
       "inicio": 12.68,
       "fin": 12.76,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "ella",
       "inicio": 12.76,
       "fin": 12.94,
       "frase": 5,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "e'",
       "inicio": 13.02,
       "fin": 13.1,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "real",
       "inicio": 13.16,
       "fin": 13.54,
       "frase": 5,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Yo",
       "inicio": 14.2,
       "fin": 14.28,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "quiero",
       "inicio": 14.32,
       "fin": 14.58,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "millone',",
       "inicio": 14.64,
       "fin": 15.007,
       "frase": 6,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "yo",
       "inicio": 15.1,
       "fin": 15.18,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "no",
       "inicio": 15.219,
       "fin": 15.32,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "vo'a",
       "inicio": 15.36,
       "fin": 15.52,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "para'",
       "inicio": 15.56,
       "fin": 15.88,
       "frase": 6,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "De",
       "inicio": 16.32,
       "fin": 16.4,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "la",
       "inicio": 16.44,
       "fin": 16.54,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "calle,",
       "inicio": 16.6,
       "fin": 16.94,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "un",
       "inicio": 17.02,
       "fin": 17.14,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "tiempo",
       "inicio": 17.2,
       "fin": 17.5,
       "frase": 7,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "me",
       "inicio": 17.56,
       "fin": 17.64,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "dejé",
       "inicio": 17.68,
       "fin": 17.92,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "lleva'",
       "inicio": 17.96,
       "fin": 18.327,
       "frase": 7,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Yo",
       "inicio": 18.62,
       "fin": 18.72,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "conocí",
       "inicio": 18.78,
       "fin": 19.34,
       "frase": 8,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "la",
       "inicio": 19.4,
       "fin": 19.58,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "dema,",
       "inicio": 19.66,
       "fin": 19.92,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "eso",
       "inicio": 20.02,
       "fin": 20.26,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "e'",
       "inicio": 20.34,
       "fin": 20.42,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "real",
       "inicio": 20.5,
       "fin": 20.88,
       "frase": 8,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "A",
       "inicio": 21.18,
       "fin": 21.26,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "200",
       "inicio": 21.38,
       "fin": 21.64,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "en",
       "inicio": 21.7,
       "fin": 21.78,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "el",
       "inicio": 21.8,
       "fin": 21.88,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "Mercedes,",
       "inicio": 21.92,
       "fin": 22.32,
       "frase": 9,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "yo",
       "inicio": 22.4,
       "fin": 22.5,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "no",
       "inicio": 22.54,
       "fin": 22.64,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "vo'a",
       "inicio": 22.68,
       "fin": 22.84,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "para'",
       "inicio": 22.88,
       "fin": 23.168,
       "frase": 9,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Esto'",
       "inicio": 23.5,
       "fin": 23.644,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "diamante'",
       "inicio": 23.72,
       "fin": 24.129,
       "frase": 10,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "del",
       "inicio": 24.22,
       "fin": 24.32,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "AP",
       "inicio": 24.44,
       "fin": 24.56,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "no",
       "inicio": 24.62,
       "fin": 24.74,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "dejan",
       "inicio": 24.8,
       "fin": 25.02,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "de",
       "inicio": 25.1,
       "fin": 25.18,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "brillar",
       "inicio": 25.22,
       "fin": 25.66,
       "frase": 10,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Lo",
       "inicio": 25.9,
       "fin": 25.98,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "mismo",
       "inicio": 26.02,
       "fin": 26.22,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "que",
       "inicio": 26.3,
       "fin": 26.4,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "subie'n",
       "inicio": 26.46,
       "fin": 26.74,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": false
     },
     {
       "texto": "conmigo,",
       "inicio": 26.78,
       "fin": 27.18,
       "frase": 11,
-      "clave": true
+      "clave": true,
+      "rojo": false
     },
     {
       "texto": "me",
       "inicio": 27.24,
       "fin": 27.32,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "quieren",
       "inicio": 27.36,
       "fin": 27.62,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "matar",
       "inicio": 27.68,
       "fin": 28.14,
       "frase": 11,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "Yo",
       "inicio": 28.42,
       "fin": 28.52,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "soy",
       "inicio": 28.58,
       "fin": 28.76,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "una",
       "inicio": 28.8,
       "fin": 28.98,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "para",
       "inicio": 29.04,
       "fin": 29.3,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "ahora,",
       "inicio": 29.36,
       "fin": 29.6,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "en",
       "inicio": 29.66,
       "fin": 29.76,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     },
     {
       "texto": "tiempo",
       "inicio": 29.82,
       "fin": 30.1,
       "frase": 12,
-      "clave": true
+      "clave": true,
+      "rojo": true
     },
     {
       "texto": "real",
       "inicio": 30.16,
       "fin": 30.54,
       "frase": 12,
-      "clave": false
+      "clave": false,
+      "rojo": true
     }
   ]
 }

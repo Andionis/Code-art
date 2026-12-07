@@ -37,8 +37,8 @@ function fondo(g, t) {
   // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
   // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
   const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  const f = (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
-  const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
+  // Roto: siempre hacia adelante, en cámara lenta suave (velocidad 0,7); al acabar vuelve a empezar
+  const q0 = L.avanza ? Math.floor(pos) % N : Math.min(M, Math.round((M / 2) * (1 - Math.cos((Math.PI * pos) / M))));
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
@@ -53,6 +53,7 @@ function fondo(g, t) {
 // una sola línea de 3 palabras como mucho, y cada palabra sale cuando se canta, centrada.
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
 const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH * 0.62;
+const ROJO = "#FF3B30"; // el rojo de su marca (marca.json)
 const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
@@ -60,10 +61,15 @@ const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 const trozos = [];
 for (const f of v.frases) {
   const ws = v.palabras.filter((w) => w.frase === f.n);
-  const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
-  for (let j = 0, i0 = 0; j < n; j++) {
-    const c = Math.ceil((ws.length - i0) / (n - j));
-    trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
+  // Roto: las palabras que el creador puso entre paréntesis ("rojo" en voz/tiempos.json) salen solas y en rojo
+  const tandas = [];
+  for (const w of ws) { const u = tandas[tandas.length - 1]; if (u && u.rojo === !!w.rojo) u.ws.push(w); else tandas.push({ rojo: !!w.rojo, ws: [w] }); }
+  for (const td of tandas) {
+    const n = Math.max(1, Math.ceil(td.ws.length / 3)); // como mucho 3 palabras por línea
+    for (let j = 0, i0 = 0; j < n; j++) {
+      const c = Math.ceil((td.ws.length - i0) / (n - j));
+      trozos.push({ rojo: td.rojo, ps: td.ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
+    }
   }
 }
 const anchoDe = (g, s) => { let w = 0; for (const ch of s) w += g.measureText(ch).width + ESP; return w - ESP; };
@@ -95,6 +101,7 @@ function letra(g, t) {
     const z = sig ? Math.min(sig.inicio - 0.1, Math.max(tr.fin + 0.8, tr.inicio + 0.8)) : FUNDE + 0.4;
     if (t < tr.inicio - 0.08 || t > z + 0.15) return;
     const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
+    g.fillStyle = g.strokeStyle = tr.rojo ? ROJO : GRIS;
     g.save(); g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
     // centrada siempre en lo que ya ha salido: una palabra sola va en el medio, y la línea se recoloca suave
     const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
