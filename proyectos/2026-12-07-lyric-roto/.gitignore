@@ -1,0 +1,6 @@
+# lo pesado (la canción, el video de fondo y sus fotogramas, los borradores): se queda solo en esta carpeta
+audio/
+voz/*.wav
+fondo/f/
+fondo/original.*
+revisar/
