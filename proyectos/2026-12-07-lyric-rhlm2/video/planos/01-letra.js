@@ -35,12 +35,15 @@ function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
   // (pidió) en bucle hacia delante, desde el inicio cada vez, a ritmo constante desde el primer momento (sin ida y
-  // vuelta ni arranque lento); sin mezclar fotogramas (fondo/f ya trae los intermedios).
-  const N = cuadros.length, pos = t * FPS_FONDO * VEL;
-  const q0 = Math.floor(pos) % N;
+  // vuelta ni arranque lento). Al acabar, empalma suave con el inicio (pidió: que no se note el corte): los últimos
+  // K cuadros se funden con los primeros, así el bucle dura N - K cuadros y nunca salta.
+  const N = cuadros.length, K = Math.min(14, Math.floor(N / 4)), B = N - K, pos = t * FPS_FONDO * VEL;
+  const p = Math.floor(pos) % B;
+  const q0 = p, mezcla = p < K && pos >= B ? 1 - (p + 1) / (K + 1) : 0; // al volver a empezar, aún queda algo del final
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
+  if (mezcla > 0) { g.globalAlpha = mezcla; g.drawImage(cuadros[B + p], FX, FY, FW, FH); g.globalAlpha = 1; }
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
@@ -53,7 +56,9 @@ function fondo(g, t) {
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
 const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH * 0.62;
 const fuente = `${TAM}px SofiaXC`;
-const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
+// (pidió) las palabras vulgares, con una X en lugar de una letra
+const TACHA = { "PUTA'": "PXTA'", "PUTAS": "PXTAS", "MÁMAME": "MXMAME", "BICHO": "BXCHO", "CABRÓN": "CABXÓN" };
+const limpia = (s) => { const u = s.replace(/[.,:"¡!¿?]/g, "").toUpperCase(); return TACHA[u] ?? u; };
 
 // los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
 const trozos = [];
