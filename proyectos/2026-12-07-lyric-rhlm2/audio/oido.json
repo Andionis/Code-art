@@ -1,0 +1,1346 @@
+{
+  "language_code": "spa",
+  "language_probability": 1,
+  "text": "Me levanto en mi Porsche, Michael B., con una diabla en mi cuarto. Cabrón, ya yo soy millonario. 100 kg pa mis sicarios. Me enamoré de las putas. Me enamoré de mis Rolex. Le oro a Dios, le pido ayuda. El diablo quiere mi alma pura. Tiffany y Louis Vuitton. Mámame el bicho, cabrón. Cantantes famosas texteándome. Yo las amo a todas, Marc Anthony. Sufrí pa llegar hasta aquí. La envidia está detrás de mí. Mi hijo se parece a mí. Yo lo trato de hacer feliz. Me fui a la puta que me robaron hasta",
+  "words": [
+    {
+      "text": "Me",
+      "start": 2.82,
+      "end": 2.94,
+      "type": "word",
+      "logprob": -0.0024346255231648684
+    },
+    {
+      "text": " ",
+      "start": 2.94,
+      "end": 2.98,
+      "type": "spacing",
+      "logprob": -0.030341893434524536
+    },
+    {
+      "text": "levanto",
+      "start": 2.98,
+      "end": 3.38,
+      "type": "word",
+      "logprob": -0.013500521225588662
+    },
+    {
+      "text": " ",
+      "start": 3.38,
+      "end": 3.4,
+      "type": "spacing",
+      "logprob": -0.0060578309930861
+    },
+    {
+      "text": "en",
+      "start": 3.4,
+      "end": 3.48,
+      "type": "word",
+      "logprob": -0.0060578309930861
+    },
+    {
+      "text": " ",
+      "start": 3.48,
+      "end": 3.52,
+      "type": "spacing",
+      "logprob": -0.017112107947468758
+    },
+    {
+      "text": "mi",
+      "start": 3.52,
+      "end": 3.62,
+      "type": "word",
+      "logprob": -0.017112107947468758
+    },
+    {
+      "text": " ",
+      "start": 3.62,
+      "end": 3.68,
+      "type": "spacing",
+      "logprob": -0.7996510863304138
+    },
+    {
+      "text": "Porsche,",
+      "start": 3.68,
+      "end": 4,
+      "type": "word",
+      "logprob": -0.743076715618372
+    },
+    {
+      "text": " ",
+      "start": 4,
+      "end": 4.059,
+      "type": "spacing",
+      "logprob": -0.814627468585968
+    },
+    {
+      "text": "Michael",
+      "start": 4.059,
+      "end": 4.38,
+      "type": "word",
+      "logprob": -0.814627468585968
+    },
+    {
+      "text": " ",
+      "start": 4.38,
+      "end": 4.46,
+      "type": "spacing",
+      "logprob": -2.488300085067749
+    },
+    {
+      "text": "B.,",
+      "start": 4.46,
+      "end": 4.54,
+      "type": "word",
+      "logprob": -1.4901903470357258
+    },
+    {
+      "text": " ",
+      "start": 4.54,
+      "end": 4.8,
+      "type": "spacing",
+      "logprob": -0.6980984210968018
+    },
+    {
+      "text": "con",
+      "start": 4.8,
+      "end": 4.96,
+      "type": "word",
+      "logprob": -0.6980984210968018
+    },
+    {
+      "text": " ",
+      "start": 4.96,
+      "end": 5.06,
+      "type": "spacing",
+      "logprob": -0.0017406088300049305
+    },
+    {
+      "text": "una",
+      "start": 5.06,
+      "end": 5.28,
+      "type": "word",
+      "logprob": -0.0017406088300049305
+    },
+    {
+      "text": " ",
+      "start": 5.28,
+      "end": 5.32,
+      "type": "spacing",
+      "logprob": -2.1190948486328125
+    },
+    {
+      "text": "diabla",
+      "start": 5.32,
+      "end": 5.62,
+      "type": "word",
+      "logprob": -1.4129428580442134
+    },
+    {
+      "text": " ",
+      "start": 5.62,
+      "end": 5.62,
+      "type": "spacing",
+      "logprob": -0.00007152301259338856
+    },
+    {
+      "text": "en",
+      "start": 5.62,
+      "end": 5.68,
+      "type": "word",
+      "logprob": -0.00007152301259338856
+    },
+    {
+      "text": " ",
+      "start": 5.68,
+      "end": 5.72,
+      "type": "spacing",
+      "logprob": -0.00006401333666872233
+    },
+    {
+      "text": "mi",
+      "start": 5.72,
+      "end": 5.84,
+      "type": "word",
+      "logprob": -0.00006401333666872233
+    },
+    {
+      "text": " ",
+      "start": 5.84,
+      "end": 5.9,
+      "type": "spacing",
+      "logprob": -0.0002627027570270002
+    },
+    {
+      "text": "cuarto.",
+      "start": 5.9,
+      "end": 6.44,
+      "type": "word",
+      "logprob": -0.041430120173442574
+    },
+    {
+      "text": " ",
+      "start": 6.44,
+      "end": 6.44,
+      "type": "spacing",
+      "logprob": -0.023617267608642578
+    },
+    {
+      "text": "Cabrón,",
+      "start": 6.88,
+      "end": 7.16,
+      "type": "word",
+      "logprob": -0.0814745991831712
+    },
+    {
+      "text": " ",
+      "start": 7.16,
+      "end": 7.22,
+      "type": "spacing",
+      "logprob": -0.48620134592056274
+    },
+    {
+      "text": "ya",
+      "start": 7.22,
+      "end": 7.3,
+      "type": "word",
+      "logprob": -0.48620134592056274
+    },
+    {
+      "text": " ",
+      "start": 7.3,
+      "end": 7.36,
+      "type": "spacing",
+      "logprob": -0.0002942844294011593
+    },
+    {
+      "text": "yo",
+      "start": 7.36,
+      "end": 7.48,
+      "type": "word",
+      "logprob": -0.0002942844294011593
+    },
+    {
+      "text": " ",
+      "start": 7.48,
+      "end": 7.56,
+      "type": "spacing",
+      "logprob": -0.00007772143726469949
+    },
+    {
+      "text": "soy",
+      "start": 7.56,
+      "end": 7.7,
+      "type": "word",
+      "logprob": -0.00007772143726469949
+    },
+    {
+      "text": " ",
+      "start": 7.7,
+      "end": 7.78,
+      "type": "spacing",
+      "logprob": -0.0008204193436540663
+    },
+    {
+      "text": "millonario.",
+      "start": 7.78,
+      "end": 8.66,
+      "type": "word",
+      "logprob": -0.0018359815506052903
+    },
+    {
+      "text": " ",
+      "start": 8.66,
+      "end": 9.16,
+      "type": "spacing",
+      "logprob": -0.5954672694206238
+    },
+    {
+      "text": "100",
+      "start": 9.16,
+      "end": 9.36,
+      "type": "word",
+      "logprob": -0.000018834670299838763
+    },
+    {
+      "text": " ",
+      "start": 9.36,
+      "end": 9.4,
+      "type": "spacing",
+      "logprob": -0.08302409946918488
+    },
+    {
+      "text": "kg",
+      "start": 9.42,
+      "end": 9.52,
+      "type": "word",
+      "logprob": -0.08302409946918488
+    },
+    {
+      "text": " ",
+      "start": 9.52,
+      "end": 9.74,
+      "type": "spacing",
+      "logprob": -0.062202323228120804
+    },
+    {
+      "text": "pa",
+      "start": 9.74,
+      "end": 9.88,
+      "type": "word",
+      "logprob": -0.062202323228120804
+    },
+    {
+      "text": " ",
+      "start": 9.88,
+      "end": 9.92,
+      "type": "spacing",
+      "logprob": -0.11332506686449051
+    },
+    {
+      "text": "mis",
+      "start": 9.92,
+      "end": 10.04,
+      "type": "word",
+      "logprob": -0.11332506686449051
+    },
+    {
+      "text": " ",
+      "start": 10.04,
+      "end": 10.14,
+      "type": "spacing",
+      "logprob": -0.0002008474839385599
+    },
+    {
+      "text": "sicarios.",
+      "start": 10.14,
+      "end": 10.96,
+      "type": "word",
+      "logprob": -0.0070984310782983406
+    },
+    {
+      "text": " ",
+      "start": 10.96,
+      "end": 11.42,
+      "type": "spacing",
+      "logprob": -0.00008463501580990851
+    },
+    {
+      "text": "Me",
+      "start": 11.42,
+      "end": 11.48,
+      "type": "word",
+      "logprob": -0.00008463501580990851
+    },
+    {
+      "text": " ",
+      "start": 11.48,
+      "end": 11.5,
+      "type": "spacing",
+      "logprob": -0.0001461399078834802
+    },
+    {
+      "text": "enamoré",
+      "start": 11.52,
+      "end": 12.1,
+      "type": "word",
+      "logprob": -0.00047462598221110445
+    },
+    {
+      "text": " ",
+      "start": 12.1,
+      "end": 12.16,
+      "type": "spacing",
+      "logprob": -0.000010251946150674485
+    },
+    {
+      "text": "de",
+      "start": 12.16,
+      "end": 12.2,
+      "type": "word",
+      "logprob": -0.000010251946150674485
+    },
+    {
+      "text": " ",
+      "start": 12.2,
+      "end": 12.28,
+      "type": "spacing",
+      "logprob": -0.010197443887591362
+    },
+    {
+      "text": "las",
+      "start": 12.28,
+      "end": 12.44,
+      "type": "word",
+      "logprob": -0.010197443887591362
+    },
+    {
+      "text": " ",
+      "start": 12.44,
+      "end": 12.52,
+      "type": "spacing",
+      "logprob": -0.007186752278357744
+    },
+    {
+      "text": "putas.",
+      "start": 12.52,
+      "end": 13.04,
+      "type": "word",
+      "logprob": -0.02273092379391528
+    },
+    {
+      "text": " ",
+      "start": 13.04,
+      "end": 13.62,
+      "type": "spacing",
+      "logprob": -0.0006930810050107539
+    },
+    {
+      "text": "Me",
+      "start": 13.62,
+      "end": 13.68,
+      "type": "word",
+      "logprob": -0.0006930810050107539
+    },
+    {
+      "text": " ",
+      "start": 13.68,
+      "end": 13.7,
+      "type": "spacing",
+      "logprob": -0.00007176141662057489
+    },
+    {
+      "text": "enamoré",
+      "start": 13.7,
+      "end": 14.3,
+      "type": "word",
+      "logprob": -0.00036790695906217607
+    },
+    {
+      "text": " ",
+      "start": 14.3,
+      "end": 14.34,
+      "type": "spacing",
+      "logprob": -0.000016212332411669195
+    },
+    {
+      "text": "de",
+      "start": 14.42,
+      "end": 14.44,
+      "type": "word",
+      "logprob": -0.000016212332411669195
+    },
+    {
+      "text": " ",
+      "start": 14.44,
+      "end": 14.5,
+      "type": "spacing",
+      "logprob": -0.11718405783176422
+    },
+    {
+      "text": "mis",
+      "start": 14.5,
+      "end": 14.66,
+      "type": "word",
+      "logprob": -0.11718405783176422
+    },
+    {
+      "text": " ",
+      "start": 14.66,
+      "end": 14.74,
+      "type": "spacing",
+      "logprob": -0.3228650391101837
+    },
+    {
+      "text": "Rolex.",
+      "start": 14.74,
+      "end": 15.3,
+      "type": "word",
+      "logprob": -0.26905924570867984
+    },
+    {
+      "text": " ",
+      "start": 15.3,
+      "end": 15.68,
+      "type": "spacing",
+      "logprob": -0.013835243880748749
+    },
+    {
+      "text": "Le",
+      "start": 15.68,
+      "end": 15.8,
+      "type": "word",
+      "logprob": -0.013835243880748749
+    },
+    {
+      "text": " ",
+      "start": 15.8,
+      "end": 15.86,
+      "type": "spacing",
+      "logprob": -0.167545348405838
+    },
+    {
+      "text": "oro",
+      "start": 15.86,
+      "end": 16.04,
+      "type": "word",
+      "logprob": -0.167545348405838
+    },
+    {
+      "text": " ",
+      "start": 16.04,
+      "end": 16.059,
+      "type": "spacing",
+      "logprob": -0.0005891970940865576
+    },
+    {
+      "text": "a",
+      "start": 16.059,
+      "end": 16.14,
+      "type": "word",
+      "logprob": -0.0005891970940865576
+    },
+    {
+      "text": " ",
+      "start": 16.14,
+      "end": 16.16,
+      "type": "spacing",
+      "logprob": -0.002079706871882081
+    },
+    {
+      "text": "Dios,",
+      "start": 16.16,
+      "end": 16.32,
+      "type": "word",
+      "logprob": -0.0016751377406762913
+    },
+    {
+      "text": " ",
+      "start": 16.32,
+      "end": 16.379,
+      "type": "spacing",
+      "logprob": -0.0013819915475323796
+    },
+    {
+      "text": "le",
+      "start": 16.379,
+      "end": 16.46,
+      "type": "word",
+      "logprob": -0.0013819915475323796
+    },
+    {
+      "text": " ",
+      "start": 16.46,
+      "end": 16.54,
+      "type": "spacing",
+      "logprob": -0.00009965400386136025
+    },
+    {
+      "text": "pido",
+      "start": 16.54,
+      "end": 16.72,
+      "type": "word",
+      "logprob": -0.00009294911433244124
+    },
+    {
+      "text": " ",
+      "start": 16.72,
+      "end": 16.78,
+      "type": "spacing",
+      "logprob": -0.000048874615458771586
+    },
+    {
+      "text": "ayuda.",
+      "start": 16.8,
+      "end": 17.46,
+      "type": "word",
+      "logprob": -0.000054357883830865226
+    },
+    {
+      "text": " ",
+      "start": 17.46,
+      "end": 17.86,
+      "type": "spacing",
+      "logprob": -0.00005745722592109814
+    },
+    {
+      "text": "El",
+      "start": 17.86,
+      "end": 17.94,
+      "type": "word",
+      "logprob": -0.00005745722592109814
+    },
+    {
+      "text": " ",
+      "start": 17.94,
+      "end": 17.98,
+      "type": "spacing",
+      "logprob": -0.019224394112825394
+    },
+    {
+      "text": "diablo",
+      "start": 17.98,
+      "end": 18.28,
+      "type": "word",
+      "logprob": -0.006525820286090796
+    },
+    {
+      "text": " ",
+      "start": 18.28,
+      "end": 18.36,
+      "type": "spacing",
+      "logprob": -0.00014327930693980306
+    },
+    {
+      "text": "quiere",
+      "start": 18.36,
+      "end": 18.7,
+      "type": "word",
+      "logprob": -0.00014327930693980306
+    },
+    {
+      "text": " ",
+      "start": 18.7,
+      "end": 18.74,
+      "type": "spacing",
+      "logprob": -0.5083233714103699
+    },
+    {
+      "text": "mi",
+      "start": 18.74,
+      "end": 18.76,
+      "type": "word",
+      "logprob": -0.5083233714103699
+    },
+    {
+      "text": " ",
+      "start": 18.76,
+      "end": 18.8,
+      "type": "spacing",
+      "logprob": -0.0016337393317371607
+    },
+    {
+      "text": "alma",
+      "start": 18.8,
+      "end": 19.08,
+      "type": "word",
+      "logprob": -0.0016337393317371607
+    },
+    {
+      "text": " ",
+      "start": 19.08,
+      "end": 19.14,
+      "type": "spacing",
+      "logprob": -0.006266824435442686
+    },
+    {
+      "text": "pura.",
+      "start": 19.14,
+      "end": 19.64,
+      "type": "word",
+      "logprob": -0.005015176154847723
+    },
+    {
+      "text": " ",
+      "start": 19.64,
+      "end": 19.64,
+      "type": "spacing",
+      "logprob": -1.0804345607757568
+    },
+    {
+      "text": "Tiffany",
+      "start": 20.22,
+      "end": 20.74,
+      "type": "word",
+      "logprob": -1.0804345607757568
+    },
+    {
+      "text": " ",
+      "start": 20.74,
+      "end": 20.76,
+      "type": "spacing",
+      "logprob": -0.09391816705465317
+    },
+    {
+      "text": "y",
+      "start": 20.78,
+      "end": 20.78,
+      "type": "word",
+      "logprob": -0.09391816705465317
+    },
+    {
+      "text": " ",
+      "start": 20.78,
+      "end": 20.78,
+      "type": "spacing",
+      "logprob": -0.11849930882453918
+    },
+    {
+      "text": "Louis",
+      "start": 20.92,
+      "end": 21.08,
+      "type": "word",
+      "logprob": -0.11849930882453918
+    },
+    {
+      "text": " ",
+      "start": 21.08,
+      "end": 21.14,
+      "type": "spacing",
+      "logprob": -0.0002811751910485327
+    },
+    {
+      "text": "Vuitton.",
+      "start": 21.14,
+      "end": 21.86,
+      "type": "word",
+      "logprob": -0.00027514177054399624
+    },
+    {
+      "text": " ",
+      "start": 21.86,
+      "end": 21.86,
+      "type": "spacing",
+      "logprob": -0.015263420529663563
+    },
+    {
+      "text": "Mámame",
+      "start": 22.42,
+      "end": 22.78,
+      "type": "word",
+      "logprob": -0.006846577671240084
+    },
+    {
+      "text": " ",
+      "start": 22.78,
+      "end": 22.82,
+      "type": "spacing",
+      "logprob": -0.000029682672902708873
+    },
+    {
+      "text": "el",
+      "start": 22.82,
+      "end": 22.92,
+      "type": "word",
+      "logprob": -0.000029682672902708873
+    },
+    {
+      "text": " ",
+      "start": 22.92,
+      "end": 22.96,
+      "type": "spacing",
+      "logprob": -0.0002057340752799064
+    },
+    {
+      "text": "bicho,",
+      "start": 22.96,
+      "end": 23.22,
+      "type": "word",
+      "logprob": -0.00018137887430687746
+    },
+    {
+      "text": " ",
+      "start": 23.22,
+      "end": 23.32,
+      "type": "spacing",
+      "logprob": -0.00009870042413240299
+    },
+    {
+      "text": "cabrón.",
+      "start": 23.32,
+      "end": 23.78,
+      "type": "word",
+      "logprob": -0.00017606699475436471
+    },
+    {
+      "text": " ",
+      "start": 23.78,
+      "end": 23.78,
+      "type": "spacing",
+      "logprob": -0.0028511134441941977
+    },
+    {
+      "text": "Cantantes",
+      "start": 24.48,
+      "end": 24.94,
+      "type": "word",
+      "logprob": -0.04017990486075481
+    },
+    {
+      "text": " ",
+      "start": 24.94,
+      "end": 25.02,
+      "type": "spacing",
+      "logprob": -0.0014040146488696337
+    },
+    {
+      "text": "famosas",
+      "start": 25.02,
+      "end": 25.48,
+      "type": "word",
+      "logprob": -0.0006571672233154199
+    },
+    {
+      "text": " ",
+      "start": 25.48,
+      "end": 25.54,
+      "type": "spacing",
+      "logprob": -0.10291053354740143
+    },
+    {
+      "text": "texteándome.",
+      "start": 25.54,
+      "end": 26.26,
+      "type": "word",
+      "logprob": -0.04330039737730355
+    },
+    {
+      "text": " ",
+      "start": 26.26,
+      "end": 26.5,
+      "type": "spacing",
+      "logprob": -0.00006603976362384856
+    },
+    {
+      "text": "Yo",
+      "start": 26.5,
+      "end": 26.6,
+      "type": "word",
+      "logprob": -0.00006603976362384856
+    },
+    {
+      "text": " ",
+      "start": 26.6,
+      "end": 26.64,
+      "type": "spacing",
+      "logprob": -0.03834238275885582
+    },
+    {
+      "text": "las",
+      "start": 26.64,
+      "end": 26.8,
+      "type": "word",
+      "logprob": -0.03834238275885582
+    },
+    {
+      "text": " ",
+      "start": 26.8,
+      "end": 26.9,
+      "type": "spacing",
+      "logprob": -0.001001571537926793
+    },
+    {
+      "text": "amo",
+      "start": 26.9,
+      "end": 27.12,
+      "type": "word",
+      "logprob": -0.001001571537926793
+    },
+    {
+      "text": " ",
+      "start": 27.12,
+      "end": 27.18,
+      "type": "spacing",
+      "logprob": -0.00015400654228869826
+    },
+    {
+      "text": "a",
+      "start": 27.18,
+      "end": 27.3,
+      "type": "word",
+      "logprob": -0.00015400654228869826
+    },
+    {
+      "text": " ",
+      "start": 27.3,
+      "end": 27.36,
+      "type": "spacing",
+      "logprob": -0.002862524939700961
+    },
+    {
+      "text": "todas,",
+      "start": 27.38,
+      "end": 27.62,
+      "type": "word",
+      "logprob": -0.0025290823250543326
+    },
+    {
+      "text": " ",
+      "start": 27.62,
+      "end": 27.7,
+      "type": "spacing",
+      "logprob": -0.021298501640558243
+    },
+    {
+      "text": "Marc",
+      "start": 27.7,
+      "end": 27.92,
+      "type": "word",
+      "logprob": -0.021298501640558243
+    },
+    {
+      "text": " ",
+      "start": 27.92,
+      "end": 28,
+      "type": "spacing",
+      "logprob": -0.0009153467253781855
+    },
+    {
+      "text": "Anthony.",
+      "start": 28,
+      "end": 28.6,
+      "type": "word",
+      "logprob": -0.0008011220996451129
+    },
+    {
+      "text": " ",
+      "start": 28.6,
+      "end": 28.88,
+      "type": "spacing",
+      "logprob": -0.004598518367856741
+    },
+    {
+      "text": "Sufrí",
+      "start": 28.88,
+      "end": 29.2,
+      "type": "word",
+      "logprob": -0.0031219206255627798
+    },
+    {
+      "text": " ",
+      "start": 29.2,
+      "end": 29.24,
+      "type": "spacing",
+      "logprob": -0.023345256224274635
+    },
+    {
+      "text": "pa",
+      "start": 29.24,
+      "end": 29.36,
+      "type": "word",
+      "logprob": -0.023345256224274635
+    },
+    {
+      "text": " ",
+      "start": 29.36,
+      "end": 29.42,
+      "type": "spacing",
+      "logprob": -0.0009058186551555991
+    },
+    {
+      "text": "llegar",
+      "start": 29.42,
+      "end": 29.74,
+      "type": "word",
+      "logprob": -0.0009058186551555991
+    },
+    {
+      "text": " ",
+      "start": 29.74,
+      "end": 29.76,
+      "type": "spacing",
+      "logprob": -0.00003576214658096433
+    },
+    {
+      "text": "hasta",
+      "start": 29.76,
+      "end": 30,
+      "type": "word",
+      "logprob": -0.00003576214658096433
+    },
+    {
+      "text": " ",
+      "start": 30,
+      "end": 30.06,
+      "type": "spacing",
+      "logprob": -0.000007271740287251305
+    },
+    {
+      "text": "aquí.",
+      "start": 30.06,
+      "end": 30.5,
+      "type": "word",
+      "logprob": -0.000042530483187874776
+    },
+    {
+      "text": " ",
+      "start": 30.5,
+      "end": 31.08,
+      "type": "spacing",
+      "logprob": -0.0007680088747292757
+    },
+    {
+      "text": "La",
+      "start": 31.08,
+      "end": 31.18,
+      "type": "word",
+      "logprob": -0.0007680088747292757
+    },
+    {
+      "text": " ",
+      "start": 31.18,
+      "end": 31.22,
+      "type": "spacing",
+      "logprob": -0.0005367745761759579
+    },
+    {
+      "text": "envidia",
+      "start": 31.22,
+      "end": 31.54,
+      "type": "word",
+      "logprob": -0.0006705420673824847
+    },
+    {
+      "text": " ",
+      "start": 31.54,
+      "end": 31.6,
+      "type": "spacing",
+      "logprob": -0.0006216024048626423
+    },
+    {
+      "text": "está",
+      "start": 31.6,
+      "end": 31.76,
+      "type": "word",
+      "logprob": -0.0006216024048626423
+    },
+    {
+      "text": " ",
+      "start": 31.76,
+      "end": 31.82,
+      "type": "spacing",
+      "logprob": -0.00012408917245920748
+    },
+    {
+      "text": "detrás",
+      "start": 31.82,
+      "end": 32.159,
+      "type": "word",
+      "logprob": -0.00012408917245920748
+    },
+    {
+      "text": " ",
+      "start": 32.159,
+      "end": 32.18,
+      "type": "spacing",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": "de",
+      "start": 32.18,
+      "end": 32.32,
+      "type": "word",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": " ",
+      "start": 32.32,
+      "end": 32.4,
+      "type": "spacing",
+      "logprob": -0.0000107287787614041
+    },
+    {
+      "text": "mí.",
+      "start": 32.4,
+      "end": 32.6,
+      "type": "word",
+      "logprob": -0.000015695741846381377
+    },
+    {
+      "text": " ",
+      "start": 32.6,
+      "end": 33.32,
+      "type": "spacing",
+      "logprob": -0.0001394651480950415
+    },
+    {
+      "text": "Mi",
+      "start": 33.32,
+      "end": 33.4,
+      "type": "word",
+      "logprob": -0.0001394651480950415
+    },
+    {
+      "text": " ",
+      "start": 33.4,
+      "end": 33.46,
+      "type": "spacing",
+      "logprob": -0.0004558716027531773
+    },
+    {
+      "text": "hijo",
+      "start": 33.46,
+      "end": 33.76,
+      "type": "word",
+      "logprob": -0.0004558716027531773
+    },
+    {
+      "text": " ",
+      "start": 33.76,
+      "end": 33.82,
+      "type": "spacing",
+      "logprob": -0.0000023841830625315197
+    },
+    {
+      "text": "se",
+      "start": 33.82,
+      "end": 33.94,
+      "type": "word",
+      "logprob": -0.0000023841830625315197
+    },
+    {
+      "text": " ",
+      "start": 33.94,
+      "end": 34.02,
+      "type": "spacing",
+      "logprob": -0.0000683045873302035
+    },
+    {
+      "text": "parece",
+      "start": 34.02,
+      "end": 34.4,
+      "type": "word",
+      "logprob": -0.0000683045873302035
+    },
+    {
+      "text": " ",
+      "start": 34.4,
+      "end": 34.44,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": "a",
+      "start": 34.44,
+      "end": 34.5,
+      "type": "word",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": " ",
+      "start": 34.5,
+      "end": 34.58,
+      "type": "spacing",
+      "logprob": -0.000007152531907195225
+    },
+    {
+      "text": "mí.",
+      "start": 34.58,
+      "end": 34.96,
+      "type": "word",
+      "logprob": -0.0022790158618590795
+    },
+    {
+      "text": " ",
+      "start": 34.96,
+      "end": 35.48,
+      "type": "spacing",
+      "logprob": -0.00015662873920518905
+    },
+    {
+      "text": "Yo",
+      "start": 35.48,
+      "end": 35.58,
+      "type": "word",
+      "logprob": -0.00015662873920518905
+    },
+    {
+      "text": " ",
+      "start": 35.58,
+      "end": 35.62,
+      "type": "spacing",
+      "logprob": -0.00008046303264563903
+    },
+    {
+      "text": "lo",
+      "start": 35.62,
+      "end": 35.74,
+      "type": "word",
+      "logprob": -0.00008046303264563903
+    },
+    {
+      "text": " ",
+      "start": 35.74,
+      "end": 35.8,
+      "type": "spacing",
+      "logprob": -0.0005222387262620032
+    },
+    {
+      "text": "trato",
+      "start": 35.8,
+      "end": 36.1,
+      "type": "word",
+      "logprob": -0.0005222387262620032
+    },
+    {
+      "text": " ",
+      "start": 36.1,
+      "end": 36.12,
+      "type": "spacing",
+      "logprob": -0.0000033378546504536644
+    },
+    {
+      "text": "de",
+      "start": 36.12,
+      "end": 36.16,
+      "type": "word",
+      "logprob": -0.0000033378546504536644
+    },
+    {
+      "text": " ",
+      "start": 36.16,
+      "end": 36.18,
+      "type": "spacing",
+      "logprob": -0.000032066785934148356
+    },
+    {
+      "text": "hacer",
+      "start": 36.18,
+      "end": 36.5,
+      "type": "word",
+      "logprob": -0.000032066785934148356
+    },
+    {
+      "text": " ",
+      "start": 36.5,
+      "end": 36.58,
+      "type": "spacing",
+      "logprob": -0.00013052565918769687
+    },
+    {
+      "text": "feliz.",
+      "start": 36.58,
+      "end": 37.08,
+      "type": "word",
+      "logprob": -0.00011348008320055669
+    },
+    {
+      "text": " ",
+      "start": 37.08,
+      "end": 37.08,
+      "type": "spacing",
+      "logprob": -0.018915507942438126
+    },
+    {
+      "text": "Me",
+      "start": 37.86,
+      "end": 38.02,
+      "type": "word",
+      "logprob": -0.018915507942438126
+    },
+    {
+      "text": " ",
+      "start": 38.02,
+      "end": 38.1,
+      "type": "spacing",
+      "logprob": -0.25633639097213745
+    },
+    {
+      "text": "fui",
+      "start": 38.1,
+      "end": 38.2,
+      "type": "word",
+      "logprob": -0.25633639097213745
+    },
+    {
+      "text": " ",
+      "start": 38.2,
+      "end": 38.2,
+      "type": "spacing",
+      "logprob": -0.01490785926580429
+    },
+    {
+      "text": "a",
+      "start": 38.22,
+      "end": 38.22,
+      "type": "word",
+      "logprob": -0.01490785926580429
+    },
+    {
+      "text": " ",
+      "start": 38.22,
+      "end": 38.24,
+      "type": "spacing",
+      "logprob": -0.1812320351600647
+    },
+    {
+      "text": "la",
+      "start": 38.24,
+      "end": 38.36,
+      "type": "word",
+      "logprob": -0.1812320351600647
+    },
+    {
+      "text": " ",
+      "start": 38.36,
+      "end": 38.44,
+      "type": "spacing",
+      "logprob": -0.007318828254938126
+    },
+    {
+      "text": "puta",
+      "start": 38.44,
+      "end": 38.74,
+      "type": "word",
+      "logprob": -0.007318828254938126
+    },
+    {
+      "text": " ",
+      "start": 38.74,
+      "end": 38.8,
+      "type": "spacing",
+      "logprob": -0.18062838912010193
+    },
+    {
+      "text": "que",
+      "start": 38.8,
+      "end": 38.92,
+      "type": "word",
+      "logprob": -0.18062838912010193
+    },
+    {
+      "text": " ",
+      "start": 38.92,
+      "end": 38.98,
+      "type": "spacing",
+      "logprob": -0.000019192511899746023
+    },
+    {
+      "text": "me",
+      "start": 39,
+      "end": 39.12,
+      "type": "word",
+      "logprob": -0.000019192511899746023
+    },
+    {
+      "text": " ",
+      "start": 39.12,
+      "end": 39.2,
+      "type": "spacing",
+      "logprob": -0.026553429663181305
+    },
+    {
+      "text": "robaron",
+      "start": 39.2,
+      "end": 39.68,
+      "type": "word",
+      "logprob": -0.009541032773475828
+    },
+    {
+      "text": " ",
+      "start": 39.68,
+      "end": 39.7,
+      "type": "spacing",
+      "logprob": -0.24175775051116943
+    },
+    {
+      "text": "hasta",
+      "start": 39.74,
+      "end": 39.98,
+      "type": "word",
+      "logprob": -0.24175775051116943
+    }
+  ],
+  "transcription_id": "XPWB6ZLtoMxYLmYEW4lG",
+  "audio_duration_secs": 40
+}

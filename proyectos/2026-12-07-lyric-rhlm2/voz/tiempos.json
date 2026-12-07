@@ -1,0 +1,673 @@
+{
+  "firma": "cancion",
+  "duracion": 38,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Me levanto en mis bóxer Mike Amiri con una diabla en mi cuarto",
+      "clave": "levanto",
+      "inicio": 1.82,
+      "fin": 5.44
+    },
+    {
+      "n": 2,
+      "texto": "Cabrón, ya yo soy millonario 100 kilo' pa' mi sicario",
+      "clave": "millonario",
+      "inicio": 5.88,
+      "fin": 9.858
+    },
+    {
+      "n": 3,
+      "texto": "Me enamoré de las puta' me enamoré de mi Rolex",
+      "clave": "enamore",
+      "inicio": 10.42,
+      "fin": 14.3
+    },
+    {
+      "n": 4,
+      "texto": "Le oro a Dios, le pido ayuda el diablo quiere mi alma pura",
+      "clave": "diablo",
+      "inicio": 14.68,
+      "fin": 18.64
+    },
+    {
+      "n": 5,
+      "texto": "Christian Dior, Louis Vuitton mámame el bicho, cabrón",
+      "clave": "christian",
+      "inicio": 18.833,
+      "fin": 22.78
+    },
+    {
+      "n": 6,
+      "texto": "Cantantes famosas texteándome, yo las amo a toda', Marc Anthony",
+      "clave": "texteandome",
+      "inicio": 23.48,
+      "fin": 27.6
+    },
+    {
+      "n": 7,
+      "texto": "Sufrí pa' llegar hasta aquí, la envidia está detrás de mí",
+      "clave": "envidia",
+      "inicio": 27.88,
+      "fin": 31.6
+    },
+    {
+      "n": 8,
+      "texto": "Mi hijo se parece a mí, yo lo trato de hacer feliz",
+      "clave": "parece",
+      "inicio": 32.32,
+      "fin": 36.08
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Me",
+      "inicio": 1.82,
+      "fin": 1.94,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "levanto",
+      "inicio": 1.98,
+      "fin": 2.38,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 2.4,
+      "fin": 2.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mis",
+      "inicio": 2.52,
+      "fin": 2.863,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "bóxer",
+      "inicio": 2.863,
+      "fin": 3.08,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Mike",
+      "inicio": 3.059,
+      "fin": 3.242,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Amiri",
+      "inicio": 3.242,
+      "fin": 3.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 3.8,
+      "fin": 3.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 4.06,
+      "fin": 4.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "diabla",
+      "inicio": 4.32,
+      "fin": 4.62,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 4.62,
+      "fin": 4.7,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 4.72,
+      "fin": 4.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 4.9,
+      "fin": 5.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Cabrón,",
+      "inicio": 5.88,
+      "fin": 6.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 6.22,
+      "fin": 6.3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 6.36,
+      "fin": 6.48,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "soy",
+      "inicio": 6.56,
+      "fin": 6.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "millonario",
+      "inicio": 6.78,
+      "fin": 7.66,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "100",
+      "inicio": 8.16,
+      "fin": 8.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "kilo'",
+      "inicio": 8.42,
+      "fin": 8.545,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "pa'",
+      "inicio": 8.74,
+      "fin": 8.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 8.92,
+      "fin": 9,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "sicario",
+      "inicio": 9.14,
+      "fin": 9.858,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Me",
+      "inicio": 10.42,
+      "fin": 10.5,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "enamoré",
+      "inicio": 10.52,
+      "fin": 11.1,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 11.16,
+      "fin": 11.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 11.28,
+      "fin": 11.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "puta'",
+      "inicio": 11.52,
+      "fin": 11.936,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 12.62,
+      "fin": 12.7,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "enamoré",
+      "inicio": 12.7,
+      "fin": 13.3,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 13.42,
+      "fin": 13.5,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 13.5,
+      "fin": 13.607,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Rolex",
+      "inicio": 13.74,
+      "fin": 14.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Le",
+      "inicio": 14.68,
+      "fin": 14.8,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "oro",
+      "inicio": 14.86,
+      "fin": 15.04,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 15.059,
+      "fin": 15.14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Dios,",
+      "inicio": 15.16,
+      "fin": 15.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 15.379,
+      "fin": 15.46,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pido",
+      "inicio": 15.54,
+      "fin": 15.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 15.8,
+      "fin": 16.46,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 16.86,
+      "fin": 16.94,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "diablo",
+      "inicio": 16.98,
+      "fin": 17.28,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "quiere",
+      "inicio": 17.36,
+      "fin": 17.7,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 17.74,
+      "fin": 17.82,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "alma",
+      "inicio": 17.8,
+      "fin": 18.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pura",
+      "inicio": 18.14,
+      "fin": 18.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Christian",
+      "inicio": 18.833,
+      "fin": 19.666,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Dior,",
+      "inicio": 19.666,
+      "fin": 19.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Louis",
+      "inicio": 19.92,
+      "fin": 20.08,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Vuitton",
+      "inicio": 20.14,
+      "fin": 20.86,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "mámame",
+      "inicio": 21.42,
+      "fin": 21.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 21.82,
+      "fin": 21.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "bicho,",
+      "inicio": 21.96,
+      "fin": 22.22,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "cabrón",
+      "inicio": 22.32,
+      "fin": 22.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Cantantes",
+      "inicio": 23.48,
+      "fin": 23.94,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "famosas",
+      "inicio": 24.02,
+      "fin": 24.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "texteándome,",
+      "inicio": 24.54,
+      "fin": 25.26,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "yo",
+      "inicio": 25.5,
+      "fin": 25.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 25.64,
+      "fin": 25.8,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "amo",
+      "inicio": 25.9,
+      "fin": 26.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 26.18,
+      "fin": 26.3,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "toda',",
+      "inicio": 26.38,
+      "fin": 26.572,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Marc",
+      "inicio": 26.7,
+      "fin": 26.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Anthony",
+      "inicio": 27,
+      "fin": 27.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Sufrí",
+      "inicio": 27.88,
+      "fin": 28.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pa'",
+      "inicio": 28.24,
+      "fin": 28.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "llegar",
+      "inicio": 28.42,
+      "fin": 28.74,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 28.76,
+      "fin": 29,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "aquí,",
+      "inicio": 29.06,
+      "fin": 29.5,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 30.08,
+      "fin": 30.18,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "envidia",
+      "inicio": 30.22,
+      "fin": 30.54,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "está",
+      "inicio": 30.6,
+      "fin": 30.76,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "detrás",
+      "inicio": 30.82,
+      "fin": 31.159,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 31.18,
+      "fin": 31.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mí",
+      "inicio": 31.4,
+      "fin": 31.6,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Mi",
+      "inicio": 32.32,
+      "fin": 32.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "hijo",
+      "inicio": 32.46,
+      "fin": 32.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 32.82,
+      "fin": 32.94,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "parece",
+      "inicio": 33.02,
+      "fin": 33.4,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 33.44,
+      "fin": 33.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mí,",
+      "inicio": 33.58,
+      "fin": 33.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 34.48,
+      "fin": 34.58,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.62,
+      "fin": 34.74,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "trato",
+      "inicio": 34.8,
+      "fin": 35.1,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 35.12,
+      "fin": 35.2,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "hacer",
+      "inicio": 35.18,
+      "fin": 35.5,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "feliz",
+      "inicio": 35.58,
+      "fin": 36.08,
+      "frase": 8,
+      "clave": false
+    }
+  ]
+}

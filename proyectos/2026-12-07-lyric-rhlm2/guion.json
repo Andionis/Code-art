@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-rhlm2",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Me levanto en mis bóxer Mike Amiri con una diabla en mi cuarto",
+      "clave": "levanto"
+    },
+    {
+      "texto": "Cabrón, ya yo soy millonario 100 kilo' pa' mi sicario",
+      "clave": "millonario"
+    },
+    {
+      "texto": "Me enamoré de las puta' me enamoré de mi Rolex",
+      "clave": "enamore"
+    },
+    {
+      "texto": "Le oro a Dios, le pido ayuda el diablo quiere mi alma pura",
+      "clave": "diablo"
+    },
+    {
+      "texto": "Christian Dior, Louis Vuitton mámame el bicho, cabrón",
+      "clave": "christian"
+    },
+    {
+      "texto": "Cantantes famosas texteándome, yo las amo a toda', Marc Anthony",
+      "clave": "texteandome"
+    },
+    {
+      "texto": "Sufrí pa' llegar hasta aquí, la envidia está detrás de mí",
+      "clave": "envidia"
+    },
+    {
+      "texto": "Mi hijo se parece a mí, yo lo trato de hacer feliz",
+      "clave": "parece"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 36.1,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
