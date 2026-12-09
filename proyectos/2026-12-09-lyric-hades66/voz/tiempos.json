@@ -1,0 +1,617 @@
+{
+  "firma": "cancion",
+  "duracion": 24,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Oye, eras mi fondo de pantalla, ahora ni fotos tuyas tengo",
+      "clave": "pantalla",
+      "inicio": 1.48,
+      "fin": 4.5
+    },
+    {
+      "n": 2,
+      "texto": "Hasta lo más puro que tú y yo tuvimos se está pudriendo",
+      "clave": "pudriendo",
+      "inicio": 4.54,
+      "fin": 7.02
+    },
+    {
+      "n": 3,
+      "texto": "En el amor todo es más claro, dijo un sabio",
+      "clave": "claro",
+      "inicio": 7.06,
+      "fin": 9.02
+    },
+    {
+      "n": 4,
+      "texto": "Que nunca gano más de lo que estoy perdiendo",
+      "clave": "perdiendo",
+      "inicio": 9.48,
+      "fin": 11.4
+    },
+    {
+      "n": 5,
+      "texto": "Y no estoy viendo que seguimos dando vueltas como loco'",
+      "clave": "seguimos",
+      "inicio": 11.42,
+      "fin": 13.936
+    },
+    {
+      "n": 6,
+      "texto": "Dieron las 11:11, un deseo, no llegaste y pedí otro",
+      "clave": "llegaste",
+      "inicio": 14.2,
+      "fin": 17.1
+    },
+    {
+      "n": 7,
+      "texto": "Tú no me reemplaza' sustituyéndome con otro",
+      "clave": "sustituyendome",
+      "inicio": 17.16,
+      "fin": 19.56
+    },
+    {
+      "n": 8,
+      "texto": "Es como querer arreglar un vaso 'e cristal que está roto",
+      "clave": "arreglar",
+      "inicio": 19.58,
+      "fin": 22.16
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Oye,",
+      "inicio": 1.48,
+      "fin": 1.74,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "eras",
+      "inicio": 2,
+      "fin": 2.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 2.26,
+      "fin": 2.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "fondo",
+      "inicio": 2.44,
+      "fin": 2.68,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 2.72,
+      "fin": 2.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pantalla,",
+      "inicio": 2.88,
+      "fin": 3.26,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "ahora",
+      "inicio": 3.28,
+      "fin": 3.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 3.48,
+      "fin": 3.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "fotos",
+      "inicio": 3.66,
+      "fin": 3.9,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tuyas",
+      "inicio": 3.96,
+      "fin": 4.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tengo",
+      "inicio": 4.3,
+      "fin": 4.5,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 4.54,
+      "fin": 4.72,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 4.76,
+      "fin": 4.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 4.88,
+      "fin": 5,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "puro",
+      "inicio": 5.1,
+      "fin": 5.3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 5.36,
+      "fin": 5.46,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 5.52,
+      "fin": 5.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 5.64,
+      "fin": 5.72,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 5.7,
+      "fin": 5.78,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tuvimos",
+      "inicio": 5.86,
+      "fin": 6.26,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 6.3,
+      "fin": 6.38,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 6.38,
+      "fin": 6.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "pudriendo",
+      "inicio": 6.62,
+      "fin": 7.02,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 7.06,
+      "fin": 7.14,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 7.16,
+      "fin": 7.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "amor",
+      "inicio": 7.28,
+      "fin": 7.52,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 7.58,
+      "fin": 7.74,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 7.76,
+      "fin": 7.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 7.88,
+      "fin": 8.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "claro,",
+      "inicio": 8.08,
+      "fin": 8.26,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "dijo",
+      "inicio": 8.32,
+      "fin": 8.46,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 8.48,
+      "fin": 8.58,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "sabio",
+      "inicio": 8.66,
+      "fin": 9.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 9.48,
+      "fin": 9.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 9.62,
+      "fin": 9.9,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "gano",
+      "inicio": 9.96,
+      "fin": 10.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 10.26,
+      "fin": 10.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 10.44,
+      "fin": 10.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.56,
+      "fin": 10.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 10.68,
+      "fin": 10.76,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "estoy",
+      "inicio": 10.76,
+      "fin": 10.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "perdiendo",
+      "inicio": 11.02,
+      "fin": 11.4,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.42,
+      "fin": 11.5,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 11.48,
+      "fin": 11.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "estoy",
+      "inicio": 11.56,
+      "fin": 11.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "viendo",
+      "inicio": 11.84,
+      "fin": 12.1,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 12.14,
+      "fin": 12.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "seguimos",
+      "inicio": 12.3,
+      "fin": 12.68,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "dando",
+      "inicio": 12.74,
+      "fin": 13,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 13.04,
+      "fin": 13.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 13.44,
+      "fin": 13.62,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "loco'",
+      "inicio": 13.68,
+      "fin": 13.936,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Dieron",
+      "inicio": 14.2,
+      "fin": 14.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 14.48,
+      "fin": 14.58,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "11:11,",
+      "inicio": 14.64,
+      "fin": 15.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 15.32,
+      "fin": 15.4,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "deseo,",
+      "inicio": 15.46,
+      "fin": 15.82,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 15.9,
+      "fin": 15.98,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "llegaste",
+      "inicio": 16.02,
+      "fin": 16.44,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 16.46,
+      "fin": 16.54,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "pedí",
+      "inicio": 16.54,
+      "fin": 16.78,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "otro",
+      "inicio": 16.9,
+      "fin": 17.1,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Tú",
+      "inicio": 17.16,
+      "fin": 17.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 17.28,
+      "fin": 17.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 17.42,
+      "fin": 17.5,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "reemplaza'",
+      "inicio": 17.54,
+      "fin": 18.062,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sustituyéndome",
+      "inicio": 18.24,
+      "fin": 19.1,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 19.14,
+      "fin": 19.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "otro",
+      "inicio": 19.4,
+      "fin": 19.56,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Es",
+      "inicio": 19.58,
+      "fin": 19.66,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 19.68,
+      "fin": 19.86,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "querer",
+      "inicio": 19.94,
+      "fin": 20.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "arreglar",
+      "inicio": 20.3,
+      "fin": 20.68,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "un",
+      "inicio": 20.74,
+      "fin": 20.82,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vaso 'e",
+      "inicio": 20.86,
+      "fin": 21.15,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cristal",
+      "inicio": 21.16,
+      "fin": 21.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 21.48,
+      "fin": 21.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 21.56,
+      "fin": 21.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "roto",
+      "inicio": 21.84,
+      "fin": 22.16,
+      "frase": 8,
+      "clave": false
+    }
+  ]
+}

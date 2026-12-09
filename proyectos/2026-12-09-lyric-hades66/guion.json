@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-hades66",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Oye, eras mi fondo de pantalla, ahora ni fotos tuyas tengo",
+      "clave": "pantalla"
+    },
+    {
+      "texto": "Hasta lo más puro que tú y yo tuvimos se está pudriendo",
+      "clave": "pudriendo"
+    },
+    {
+      "texto": "En el amor todo es más claro, dijo un sabio",
+      "clave": "claro"
+    },
+    {
+      "texto": "Que nunca gano más de lo que estoy perdiendo",
+      "clave": "perdiendo"
+    },
+    {
+      "texto": "Y no estoy viendo que seguimos dando vueltas como loco'",
+      "clave": "seguimos"
+    },
+    {
+      "texto": "Dieron las 11:11, un deseo, no llegaste y pedí otro",
+      "clave": "llegaste"
+    },
+    {
+      "texto": "Tú no me reemplaza' sustituyéndome con otro",
+      "clave": "sustituyendome"
+    },
+    {
+      "texto": "Es como querer arreglar un vaso 'e cristal que está roto",
+      "clave": "arreglar"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 22.2,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
