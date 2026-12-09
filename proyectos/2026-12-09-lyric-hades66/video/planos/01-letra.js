@@ -68,8 +68,8 @@ const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/(?<!\d):|:(?!\d)/g, "").replace(/[.,"¡!¿?]/g, "").toUpperCase();
 
 // los trozos (Hades66, lo pidió): «Oye» del inicio solo, grande y en rojo; luego cada frase en grupos de hasta
-// 6 palabras, en dos líneas (3 y 3 como mucho), y detrás el mismo trozo más grande y desvanecido.
-const ROJO = "#FF3B30", TAM_OYE = 170, TAM_FONDO = 150, ALFA_FONDO = 0.13, ENTRE = 74;
+// 6 palabras, en dos líneas (3 y 3 como mucho), y detrás del «Oye», el mismo más grande y desvanecido.
+const ROJO = "#FF3B30", TAM_OYE = 170, TAM_GRANDE = 520, ALFA_FONDO = 0.13, ENTRE = 74;
 const trozos = [];
 for (const f of v.frases) {
   let ws = v.palabras.filter((w) => w.frase === f.n);
@@ -103,10 +103,6 @@ function coloca(g) {
     tr.esc = Math.min(1, (FW * 0.9) / mayor);
     const todas = tr.lineas.flat();
     tr.inicio = todas[0].w.inicio; tr.fin = todas[todas.length - 1].w.fin;
-    // detrás: el mismo trozo, más grande y desvanecido, en sus líneas
-    g.font = `${TAM_FONDO}px SofiaXC`;
-    tr.grande = tr.lineas.map((ln) => ln.map((p) => p.texto).join(" "));
-    tr.escG = Math.min(1, (FW * 0.98) / Math.max(...tr.grande.map((s) => anchoDe(g, s))));
   }
   colocado = true;
 }
@@ -120,17 +116,13 @@ function letra(g, t) {
     if (t < tr.inicio - 0.08 || t > z + 0.15) return;
     const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
     const col = tr.oye ? ROJO : GRIS;
-    // detrás, grande y desvanecido (no en el «Oye», que ya va solo y grande)
-    if (!tr.oye) {
+    // detrás del «Oye», el mismo «OYE» mucho más grande y desvanecido; se va con él (solo ahí, lo pidió)
+    if (tr.oye) {
       const ent = k.suave(k.tramo(t, tr.inicio - 0.05, tr.inicio + 0.35));
-      g.save(); g.font = `${TAM_FONDO}px SofiaXC`; g.textAlign = "center";
+      g.save(); g.font = `${TAM_GRANDE}px SofiaXC`; g.textAlign = "center";
       g.fillStyle = "#ffffff"; g.globalAlpha = ALFA_FONDO * ent * sal;
-      const altoG = TAM_FONDO * 0.95 * tr.escG, n = tr.grande.length;
-      tr.grande.forEach((s, j) => {
-        const y = Y + (j - (n - 1) / 2) * altoG;
-        g.save(); g.translate(CX, y); g.scale(tr.escG * (1.04 - 0.04 * ent), tr.escG * (1.04 - 0.04 * ent));
-        g.fillText(s, 0, 0); g.restore();
-      });
+      const e = 1.04 - 0.04 * ent;
+      g.translate(CX, Y); g.scale(e, e); g.fillText("OYE", 0, 0);
       g.restore(); g.textAlign = "left";
     }
     g.font = tr.oye ? `${TAM_OYE}px SofiaXC` : fuente;
