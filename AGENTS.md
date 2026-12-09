@@ -94,7 +94,8 @@ El nivel es el de los ejemplos: `ejemplo/estrella-verde/estrella-verde.mp4` y `e
   Los packs deciden el tema; el video se hace siempre con `METODO.md`.
 - **«Hazme un video estilo Ansiedad»** (o «como el de Ansiedad», «lyric estilo Ansiedad»), **o manda un video de
   fondo (del formato que sea) o pide un lyric sin decir el estilo** (es su estilo por defecto, `preferencias.md`): es
-  un lyric video con un estilo ya decidido. Lee `plantillas.md`, «Lyric video estilo Ansiedad», y hazlo con
+  un lyric video con un estilo ya decidido. Solo para lyric videos: un video explicativo («hazme un video sobre…»)
+  va siempre con `METODO.md`. Lee `plantillas.md`, «Lyric video estilo Ansiedad», y hazlo con
   `node piezas/lyric/estilo-ansiedad.mjs`. Pide en un solo mensaje solo lo que falte (el video de fondo, la canción y
   desde qué segundo, la letra) y no preguntes nada del estilo. Sin guion, voz ni cierre; borrador y final como dice ahí.
 - **«Continúa el proyecto …»:** lee su `CONTINUAR.md` (y `METODO.md`) y sigue desde el paso en que quedó.

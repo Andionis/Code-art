@@ -32,6 +32,8 @@
   Ansiedad es su estilo por defecto.** Cuando mande un video (vertical, horizontal o cuadrado) para hacer un lyric, se
   hace estilo Ansiedad (`plantillas.md`) aunque no lo diga, sin preguntar el estilo; el video final queda en el formato
   del fondo que mandó. Solo si pide otro estilo (p. ej. «como Hombre» o «Michi Lyrics»), se hace ese.
+  «Pero solo que sean los videos de estilo ansiedad los explicativos no»: esto es **solo para los lyric videos**. Los
+  videos explicativos («hazme un video sobre…») siguen como siempre: `METODO.md`, estilo 2D de CODE ART.
 - (Antes) «Cómo puedo hacer para abrir otra sección y que todos mis video sean así»: lyric videos como «Hombre» y
   «Dios Primero» (`plantillas.md`, «Lyric video Michi Lyrics»); ahora solo si lo pide.
 - «Quiero que cambies algo en las letras que no sean tan largas ponlas mínimos dos o tres líneas»: como mucho 3 filas
