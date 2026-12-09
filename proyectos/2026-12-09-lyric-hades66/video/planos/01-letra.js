@@ -30,9 +30,11 @@ const carpeta = new URL("fondo/f/", raiz);
 // los fotogramas: cada hilo del render abre solo los que va a usar (701 abiertos de golpe no caben en memoria)
 const FPS_FONDO = R.fps ?? 96;
 const nombres = existsSync(carpeta) ? readdirSync(carpeta).filter((f) => f.endsWith(".jpg")).sort() : [];
+// el TikTok entra desde negro (fotogramas 0-30) y se va a negro (672-701): al repetirse, de 30 a 672
+const BUCLE = L.bucle ?? [30, 672];
 function indice(t) {
   const N = nombres.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  const f = L.normal ? (Math.floor(pos / M) % 2 ? M - (pos % M) : pos % M) : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
+  const f = L.normal ? (pos < BUCLE[1] ? pos : BUCLE[0] + ((pos - BUCLE[1]) % (BUCLE[1] - BUCLE[0]))) /* si se acaba, vuelve a empezar, sin el fundido a negro de su TikTok */ : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
   return Math.min(M, Math.round(f));
 }
 const cuadros = [];
