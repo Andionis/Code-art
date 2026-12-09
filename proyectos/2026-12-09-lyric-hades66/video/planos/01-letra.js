@@ -11,6 +11,7 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { loadImage, GlobalFonts } from "@napi-rs/canvas";
+import { isMainThread, workerData } from "node:worker_threads";
 import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
@@ -26,23 +27,32 @@ const R = existsSync(new URL("fondo/formato.json", raiz)) ? JSON.parse(readFileS
 const FX = R.x, FY = R.y, FW = R.w, FH = R.h, CX = FX + FW / 2;
 
 const carpeta = new URL("fondo/f/", raiz);
-const cuadros = existsSync(carpeta)
-  ? await Promise.all(readdirSync(carpeta).filter((f) => f.endsWith(".jpg")).sort().map((f) => loadImage(new URL(f, carpeta).pathname)))
-  : [];
-const FPS_FONDO = R.fps ?? 96; // fondo/f: sin los repetidos y con intermedios (minterpolate), para que no haya imagen doble
+// los fotogramas: cada hilo del render abre solo los que va a usar (701 abiertos de golpe no caben en memoria)
+const FPS_FONDO = R.fps ?? 96;
+const nombres = existsSync(carpeta) ? readdirSync(carpeta).filter((f) => f.endsWith(".jpg")).sort() : [];
+function indice(t) {
+  const N = nombres.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
+  const f = L.normal ? (Math.floor(pos / M) % 2 ? M - (pos % M) : pos % M) : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
+  return Math.min(M, Math.round(f));
+}
+const cuadros = [];
+if (nombres.length) {
+  const tramo = !isMainThread && workerData && workerData.fps ? [workerData.primero, workerData.ultimo, workerData.fps] : null;
+  const usa = new Set();
+  if (tramo) for (let f = tramo[0]; f < tramo[1]; f++) usa.add(indice(f / tramo[2]));
+  else if (!/render\.mjs$/.test(process.argv[1] || "")) for (let q = 0; q < nombres.length; q++) usa.add(q); // ver.mjs: todos; render: solo sus hilos
+  await Promise.all([...usa].map(async (q) => { cuadros[q] = await loadImage(new URL(nombres[q], carpeta).pathname); }));
+}
 
 function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
-  if (!cuadros.length) return;
-  // ida y vuelta suave, sin tope ni transparencias (Amanece): el ir y volver sigue una onda (coseno), así que
-  // frena y arranca poco a poco en cada extremo; sin mezclar fotogramas (fondo/f ya trae los intermedios).
-  const N = cuadros.length, M = Math.max(1, N - 1), pos = t * FPS_FONDO * VEL;
-  // a su velocidad (lo pidió en Hades66: «al video no le cambies la velocidad»): seguido, sin onda; si se acaba, ida y vuelta
-  const f = L.normal ? (Math.floor(pos / M) % 2 ? M - (pos % M) : pos % M) : (M / 2) * (1 - Math.cos((Math.PI * pos) / M));
-  const q0 = Math.min(M, Math.round(f)); // el más cercano: sin imagen doble
+  const q0 = indice(t);
+  if (!cuadros[q0]) return;
+  // a su velocidad (lo pidió en Hades66: «al video no le cambies la velocidad»): seguido, sin onda (indice())
   // más oscuro y más opaco (Amanece): menos brillo y menos color
   g.filter = "brightness(0.72) saturate(0.8)";
-  g.drawImage(cuadros[q0], FX, FY, FW, FH);
+  // recortado al formato que pidió (1080 × 848): se dibuja entero, centrado, y el render se recorta a R
+  g.drawImage(cuadros[q0], FX, R.iy ?? FY, FW, R.ih ?? FH);
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);

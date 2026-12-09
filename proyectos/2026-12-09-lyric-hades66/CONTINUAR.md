@@ -34,3 +34,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Letra: la que mandó el creador. «11:11» con sus dos puntos (arreglado en video/planos: limpia) y «vaso 'e» juntos (voz/tiempos.json).
 - [x] Borrador v1: revisar/Hades66 v1 (borrador).mp4
 - [x] Borrador v2 (pidió «al video no le cambies la velocidad»): fondo a su velocidad original, seguido, sin onda (guion.json → lyric: velocidad 1, normal; video/planos/01-letra.js). Pendiente: preguntar si lo quiere así en todos.
+- [x] Borrador v4 (pidió «ponlo en 1080 × 848»): recortado al centro (fondo/formato.json: iy/ih); fondo/f a 30 fps sin quitar fotogramas (antes mpdecimate lo aceleraba); cada hilo del render abre solo sus fotogramas (701 no cabían en memoria).
