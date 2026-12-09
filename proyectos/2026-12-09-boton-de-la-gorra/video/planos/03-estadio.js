@@ -7,7 +7,6 @@
 //   guante la atrapa delante en «sol»; reposa antes del corte.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 
 export const desde = "y#2";
 export const entrada = "corte";
@@ -195,7 +194,6 @@ export function dibuja(g, t) {
   if (vd > 0.01) { const vg = g.createLinearGradient(0, 180, 0, 640); vg.addColorStop(0, `rgba(30,24,10,${vd})`); vg.addColorStop(0.6, `rgba(30,24,10,${vd * 0.7})`); vg.addColorStop(1, "rgba(30,24,10,0)"); g.fillStyle = vg; g.fillRect(0, 0, 1080, 640); }
   // el sol se asoma por debajo del borde
   if (baja > 0.9) { g.save(); g.globalCompositeOperation = "lighter"; k.brillo(g, SOLX, yv + 150, 500, "255,230,190", 0.25); g.restore(); }
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { visera: Tsombra, lanza: Tlanza, atrapa: Tllega };

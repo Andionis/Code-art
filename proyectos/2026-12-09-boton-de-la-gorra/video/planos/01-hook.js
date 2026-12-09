@@ -7,7 +7,6 @@
 //   «todas», todos los botones brillan a la vez. Reposa antes del corte en «Para».
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, vineta, velo, gorraConTela, H } from "../mundo.js";
 
 export const desde = 0;
@@ -63,7 +62,6 @@ export function dibuja(g, t) {
   }
   vineta(g);
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const golpes = OTRAS.map((o) => o.t0 + 0.42);

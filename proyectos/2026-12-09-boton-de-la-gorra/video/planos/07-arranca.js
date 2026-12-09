@@ -3,7 +3,6 @@
 // la cámara baja a la punta y en «agujero» está otra vez el nudo con su hueco.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, vineta, velo, gorraConTela, H } from "../mundo.js";
 
 export const desde = (v) => v.frase(13).inicio;
@@ -39,7 +38,6 @@ export function dibuja(g, t) {
   if (fl > 0.01) { const p = k.proyecta(c, [0, H, 0]); if (p) { g.save(); g.globalCompositeOperation = "lighter"; k.brillo(g, p.x, p.y, 500, "255,120,110", 0.35 * fl); g.restore(); } }
   vineta(g);
   velo(g, 0.4);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { arranca: Tarr + 0.2, agujero: Tagu };

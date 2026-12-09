@@ -7,7 +7,6 @@
 // - «para que no se doble»: la visera se dobla hacia abajo y vuelve de golpe, con un rebote; reposa antes del corte.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, vineta, velo, gorraConTela } from "../mundo.js";
 
 export const desde = "para";
@@ -59,7 +58,6 @@ export function dibuja(g, t) {
   gorraConTela(g, c, [visera]);
   vineta(g);
   velo(g, 0.35);
-  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { desarmar: Tdes, junta: Tgorra + 0.3, sale: Tsale, pela: Ttela, doble: Tdoble + 0.05 };
