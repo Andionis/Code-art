@@ -49,7 +49,7 @@ const sombreado = (n, color, extra = 0) => {
 };
 
 // La capa donde se dibuja la gorra (para poder ponerle textura y transparencia entera).
-let capa, tela;
+let capa, tela, turno = 0;
 const hacerTela = () => {
   const c = k.lienzo(1080, 1920), x = c.getContext("2d");
   x.globalAlpha = 0.6; x.strokeStyle = "#000"; x.lineWidth = 1.2;
@@ -336,8 +336,10 @@ function nudo(g, cam, P, esc, n, ag, color) {
 
 // La gorra con textura de tela, en su capa (al: transparencia de toda la gorra).
 export function gorraConTela(g, cam, op = {}, al = 1) {
-  capa ??= k.lienzo(1080, 1920); tela ??= hacerTela();
-  const c = capa.getContext("2d");
+  // varias capas: el lienzo dibujado se lee al final del fotograma, así que cada gorra del mismo fotograma va en la suya
+  capa ??= Array.from({ length: 4 }, () => k.lienzo(1080, 1920)); tela ??= hacerTela();
+  turno = (turno + 1) % capa.length;
+  const lz = capa[turno], c = lz.getContext("2d");
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
   c.clearRect(0, 0, 1080, 1920);
   const lista = Array.isArray(op) ? op : [op];
@@ -349,7 +351,7 @@ export function gorraConTela(g, cam, op = {}, al = 1) {
   c.globalCompositeOperation = "source-atop"; c.globalAlpha = 0.07; c.drawImage(tela, 0, 0);
   c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
   // sombra suave en el suelo
-  g.save(); g.globalAlpha *= al; g.drawImage(capa, 0, 0); g.restore();
+  g.save(); g.globalAlpha *= al; g.drawImage(lz, 0, 0); g.restore();
 }
 
 // La sombra de contacto en el suelo (y = suelo), debajo de algo de radio r en (x, z).
