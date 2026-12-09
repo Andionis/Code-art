@@ -38,3 +38,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v5 (pidió): letra en dos líneas (trozos de hasta 6 palabras, 3 y 3); «Oye» del inicio solo, grande (170 px) y en rojo #FF3B30; detrás, el mismo trozo más grande (150 px) y desvanecido (13 %). En video/planos/01-letra.js.
 - [x] Borrador v6 (pidió «las letras en desvanecido solo es en oye y se quita cuando se quite el oye»): detrás solo un «OYE» enorme (520 px) desvanecido, que se va con el «Oye»; el resto de la letra, sin nada detrás.
 - [x] Borrador v7 (pidió «que la música empiece 5 segundos antes»): canción del 107,3 al 136,3 (29 s); audio rehecho a mano y voz/tiempos.json +5 s; funde 27,2. El fondo, al acabarse, vuelve a empezar del fotograma 30 al 672 (sin el fundido a negro de su TikTok).
+- [x] Aprobado v7. Final a 60 fps, 1080 × 848: salida/2026-12-09-lyric-hades66/LNMLDM - Hades66 (letra).mp4. Sin miniatura ni descripciones.

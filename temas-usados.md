@@ -10,3 +10,4 @@ Los temas que ya tienen video, uno por línea (fecha · tema · carpeta en salid
 - 2026-11-24 · Lyric video «Estrellas fugaces» (letra)
 - 2026-11-25 · Lyric video «Ser rico» (letra)
 - 2026-11-28 · Lyric video «Ansiedad» (Fuerza Regida)
+- 2026-12-09 · Lyric video «Hades66» (LNMLDM)
