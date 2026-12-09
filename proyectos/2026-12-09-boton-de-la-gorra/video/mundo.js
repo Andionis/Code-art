@@ -133,6 +133,7 @@ export function gorra(g, cam, op = {}) {
       const pr = q.map((p) => k.proyecta(cam, p));
       if (pr.some((p) => !p)) continue;
       const delante = pto(n, res(camLocal, cen)) > 0;
+      if (!delante && op.sinDorso) continue;
       const z = pto(res(cen, cam.p), cam.e.f);
       const vista = uni(res(camLocal, cen));
       cosas.push({ z, dibuja: () => {
