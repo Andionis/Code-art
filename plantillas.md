@@ -40,7 +40,8 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
 
 ## Lyric video estilo «Ansiedad» (Fuerza Regida)
 
-Cuando diga «estilo Ansiedad», «como el de Ansiedad» o similar (`preferencias.md`). Hazlo directamente: no preguntes
+Es su estilo **por defecto**: cuando diga «estilo Ansiedad» o similar, y también cuando mande un video de fondo
+(del formato que sea) o pida un lyric sin decir el estilo (`preferencias.md`). Hazlo directamente: no preguntes
 el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-12-03-lyric-amanece`
 (final en `salida/2026-12-03-lyric-amanece/`; el primero fue `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`). No lleva guion, voz ni cierre: la canción es la voz.
 

@@ -28,8 +28,12 @@
   Sustituye a la de Michi Lyrics.
 
 ## Mis videos
-- «Cómo puedo hacer para abrir otra sección y que todos mis video sean así»: todos sus videos son lyric videos como
-  «Hombre» y «Dios Primero» (`plantillas.md`, «Lyric video Michi Lyrics»), salvo que pida otra cosa.
+- «Guárdame el formato del video para cuando te mande otro del formato que sea lo pongas como ansiedad»: **el estilo
+  Ansiedad es su estilo por defecto.** Cuando mande un video (vertical, horizontal o cuadrado) para hacer un lyric, se
+  hace estilo Ansiedad (`plantillas.md`) aunque no lo diga, sin preguntar el estilo; el video final queda en el formato
+  del fondo que mandó. Solo si pide otro estilo (p. ej. «como Hombre» o «Michi Lyrics»), se hace ese.
+- (Antes) «Cómo puedo hacer para abrir otra sección y que todos mis video sean así»: lyric videos como «Hombre» y
+  «Dios Primero» (`plantillas.md`, «Lyric video Michi Lyrics»); ahora solo si lo pide.
 - «Quiero que cambies algo en las letras que no sean tan largas ponlas mínimos dos o tres líneas»: como mucho 3 filas
   de letra en pantalla.
 - Al final, la letra termina y la música sigue sonando, sin letra, mientras imagen y música se desvanecen hasta acabar.
