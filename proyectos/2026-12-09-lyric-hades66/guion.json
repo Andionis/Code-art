@@ -40,6 +40,7 @@
     "bn": false,
     "funde": 22.2,
     "marca": false,
-    "velocidad": 0.28
+    "velocidad": 1,
+    "normal": true
   }
 }
