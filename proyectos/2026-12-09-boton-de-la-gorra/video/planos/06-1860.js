@@ -3,6 +3,7 @@
 // botón; «1860» en su pastilla; la cámara se acerca al botón y en «squatchee» su nombre lo señala.
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, gorraConTela, H } from "../mundo.js";
 
 export const desde = (v) => v.frase(12).inicio;
@@ -50,6 +51,7 @@ export function dibuja(g, t) {
       k.pastilla(g, 540, 1340, "SQUATCHEE", "", "255,226,170", b, 110);
     }
   }
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { ano: T1860, nombre: Tsq };

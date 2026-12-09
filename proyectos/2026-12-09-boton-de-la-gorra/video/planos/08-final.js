@@ -10,6 +10,7 @@
 // - «Envíaselo…»: la cámara se aleja y la gorra gira entera, como en el primer fotograma.
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, vineta, velo, gorraConTela, puntoPanel, H } from "../mundo.js";
 
 export const desde = (v) => v.frase(14).inicio;
@@ -35,7 +36,7 @@ const cam = k.ruta([
 
 const rotY = (p, a) => { const c = Math.cos(a), s = Math.sin(a); return [p[0] * c + p[2] * s, p[1], -p[0] * s + p[2] * c]; };
 // el giro de la gorra: despacio al ver los ojales; al final, como al principio
-const giro = (t) => 0.35 * (t - T0) - 3.28 + 2.2 * su(tr(t, Tenv, Tfin));
+const giro = (t) => 0.4 + 0.6 * (t - T0) + 2.2 * su(tr(t, Tenv, Tfin));
 const Toj = (i) => Thay + i * ((Ttela - Thay + 0.2) / 6);
 const azA = k.azar(77);
 const SOPLOS = Array.from({ length: 6 * 5 }, () => ({ fase: azA(), dx: azA() * 2 - 1, tam: 0.7 + azA() * 0.6 }));
@@ -92,6 +93,7 @@ export function dibuja(g, t) {
   }
   vineta(g);
   velo(g, 0.4);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { ojales: Array.from({ length: 6 }, (_, i) => Toj(i)), respira: Tresp, naranja: Tnar, visera: Tvis, cierra: Tcierra, tapa: Ttapa };

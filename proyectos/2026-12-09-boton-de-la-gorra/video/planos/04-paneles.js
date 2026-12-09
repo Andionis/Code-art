@@ -8,6 +8,7 @@
 //   punto, con un destello; «arriba»: la cámara sube a la punta.
 import * as k from "#kit";
 import { v } from "#voz";
+import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { estudio, vineta, velo, gorraConTela, puntoPanel, H } from "../mundo.js";
 
 export const desde = "lo";
@@ -85,6 +86,7 @@ export function dibuja(g, t) {
   }
   vineta(g);
   velo(g, 0.35);
+  if (process.env.SIN_MARCA !== "1") marcaDeAgua(g, { t }); // SIN_MARCA=1: para la portada
 }
 
 export const momentos = { abre: Tseis, petalos: Array.from({ length: 6 }, (_, i) => Tpet(i)), cose: Tcosen, naranja: Tnar, juntas: Tjuntas + 0.05 };
