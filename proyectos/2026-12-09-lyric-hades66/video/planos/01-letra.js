@@ -67,14 +67,21 @@ const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH 
 const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/(?<!\d):|:(?!\d)/g, "").replace(/[.,"¡!¿?]/g, "").toUpperCase();
 
-// los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
+// los trozos (Hades66, lo pidió): «Oye» del inicio solo, grande y en rojo; luego cada frase en grupos de hasta
+// 6 palabras, en dos líneas (3 y 3 como mucho), y detrás el mismo trozo más grande y desvanecido.
+const ROJO = "#FF3B30", TAM_OYE = 170, TAM_FONDO = 150, ALFA_FONDO = 0.13, ENTRE = 74;
 const trozos = [];
 for (const f of v.frases) {
-  const ws = v.palabras.filter((w) => w.frase === f.n);
-  const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
+  let ws = v.palabras.filter((w) => w.frase === f.n);
+  if (!trozos.length && ws.length && limpia(ws[0].texto) === "OYE") {
+    trozos.push({ oye: true, lineas: [[{ w: ws[0], texto: "OYE" }]] }); ws = ws.slice(1);
+  }
+  const n = Math.max(1, Math.ceil(ws.length / 6));
   for (let j = 0, i0 = 0; j < n; j++) {
     const c = Math.ceil((ws.length - i0) / (n - j));
-    trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
+    const ps = ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })); i0 += c;
+    const a = Math.ceil(ps.length / 2);
+    trozos.push({ lineas: ps.length > 3 ? [ps.slice(0, a), ps.slice(a)] : [ps] });
   }
 }
 const anchoDe = (g, s) => { let w = 0; for (const ch of s) w += g.measureText(ch).width + ESP; return w - ESP; };
@@ -83,41 +90,67 @@ function escribe(g, s, x, y) {
 }
 let colocado = false;
 function coloca(g) {
-  g.font = fuente;
-  const hueco = g.measureText(" ").width + ESP * 2;
   for (const tr of trozos) {
-    for (const p of tr.ps) p.ancho = anchoDe(g, p.texto);
-    const total = tr.ps.reduce((s, p) => s + p.ancho, 0) + hueco * (tr.ps.length - 1);
-    tr.esc = Math.min(1, (FW * 0.9) / total); // si la línea no cabe en el ancho del video, un poco más chica
-    let x = 0;
-    for (const p of tr.ps) { p.rel = x; x += p.ancho + hueco; }
+    g.font = tr.oye ? `${TAM_OYE}px SofiaXC` : fuente;
+    const hueco = g.measureText(" ").width + ESP * 2;
     tr.hueco = hueco;
-    tr.inicio = tr.ps[0].w.inicio; tr.fin = tr.ps[tr.ps.length - 1].w.fin;
+    let mayor = 0;
+    for (const ln of tr.lineas) {
+      let x = 0;
+      for (const p of ln) { p.ancho = anchoDe(g, p.texto); p.rel = x; x += p.ancho + hueco; }
+      mayor = Math.max(mayor, x - hueco);
+    }
+    tr.esc = Math.min(1, (FW * 0.9) / mayor);
+    const todas = tr.lineas.flat();
+    tr.inicio = todas[0].w.inicio; tr.fin = todas[todas.length - 1].w.fin;
+    // detrás: el mismo trozo, más grande y desvanecido, en sus líneas
+    g.font = `${TAM_FONDO}px SofiaXC`;
+    tr.grande = tr.lineas.map((ln) => ln.map((p) => p.texto).join(" "));
+    tr.escG = Math.min(1, (FW * 0.98) / Math.max(...tr.grande.map((s) => anchoDe(g, s))));
   }
   colocado = true;
 }
 
 function letra(g, t) {
   if (!colocado) coloca(g);
-  g.font = fuente; g.textAlign = "left"; g.textBaseline = "middle";
-  g.fillStyle = GRIS; g.strokeStyle = GRIS; g.lineWidth = 1.6; g.lineJoin = "round";
+  g.textAlign = "left"; g.textBaseline = "middle"; g.lineJoin = "round";
   trozos.forEach((tr, i) => {
     const sig = trozos[i + 1];
     const z = sig ? Math.min(sig.inicio - 0.1, Math.max(tr.fin + 0.8, tr.inicio + 0.8)) : FUNDE + 0.4;
     if (t < tr.inicio - 0.08 || t > z + 0.15) return;
     const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
-    g.save(); g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
-    // centrada siempre en lo que ya ha salido: una palabra sola va en el medio, y la línea se recoloca suave
-    const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
-    let W = 0;
-    tr.ps.forEach((p, j) => { W += ents[j] * (p.ancho + (j ? tr.hueco : 0)); });
-    const x0 = CX - W / 2;
-    tr.ps.forEach((p, j) => {
-      if (t < p.w.inicio - 0.06) return;
-      g.globalAlpha = ents[j] * sal;
-      escribe(g, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
+    const col = tr.oye ? ROJO : GRIS;
+    // detrás, grande y desvanecido (no en el «Oye», que ya va solo y grande)
+    if (!tr.oye) {
+      const ent = k.suave(k.tramo(t, tr.inicio - 0.05, tr.inicio + 0.35));
+      g.save(); g.font = `${TAM_FONDO}px SofiaXC`; g.textAlign = "center";
+      g.fillStyle = "#ffffff"; g.globalAlpha = ALFA_FONDO * ent * sal;
+      const altoG = TAM_FONDO * 0.95 * tr.escG, n = tr.grande.length;
+      tr.grande.forEach((s, j) => {
+        const y = Y + (j - (n - 1) / 2) * altoG;
+        g.save(); g.translate(CX, y); g.scale(tr.escG * (1.04 - 0.04 * ent), tr.escG * (1.04 - 0.04 * ent));
+        g.fillText(s, 0, 0); g.restore();
+      });
+      g.restore(); g.textAlign = "left";
+    }
+    g.font = tr.oye ? `${TAM_OYE}px SofiaXC` : fuente;
+    g.fillStyle = col; g.strokeStyle = col; g.lineWidth = 1.6;
+    const n = tr.lineas.length;
+    tr.lineas.forEach((ln, li) => {
+      const y = Y + (li - (n - 1) / 2) * ENTRE;
+      g.save(); g.translate(CX, y); g.scale(tr.esc, tr.esc); g.translate(-CX, -y);
+      // cada línea, centrada siempre en lo que ya ha salido
+      const ents = ln.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
+      let W = 0;
+      ln.forEach((p, j) => { W += ents[j] * (p.ancho + (j ? tr.hueco : 0)); });
+      const x0 = CX - W / 2;
+      ln.forEach((p, j) => {
+        if (t < p.w.inicio - 0.06) return;
+        g.globalAlpha = ents[j] * sal;
+        escribe(g, p.texto, x0 + p.rel, y + 6 * (1 - ents[j]));
+      });
+      g.restore();
     });
-    g.restore();
     g.globalAlpha = 1;
   });
 }

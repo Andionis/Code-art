@@ -35,3 +35,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v1: revisar/Hades66 v1 (borrador).mp4
 - [x] Borrador v2 (pidió «al video no le cambies la velocidad»): fondo a su velocidad original, seguido, sin onda (guion.json → lyric: velocidad 1, normal; video/planos/01-letra.js). Pendiente: preguntar si lo quiere así en todos.
 - [x] Borrador v4 (pidió «ponlo en 1080 × 848»): recortado al centro (fondo/formato.json: iy/ih); fondo/f a 30 fps sin quitar fotogramas (antes mpdecimate lo aceleraba); cada hilo del render abre solo sus fotogramas (701 no cabían en memoria).
+- [x] Borrador v5 (pidió): letra en dos líneas (trozos de hasta 6 palabras, 3 y 3); «Oye» del inicio solo, grande (170 px) y en rojo #FF3B30; detrás, el mismo trozo más grande (150 px) y desvanecido (13 %). En video/planos/01-letra.js.
