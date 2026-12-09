@@ -90,7 +90,8 @@ const normalPanel = (i, a, b, abre, plano, esfera) => {
 const FV = 1.25; // media apertura (rad)
 function puntoVisera(f, s, op, abajo = 0) {
   const a = f * FV, fo = f * Math.PI / 2;
-  const x = k.mez(R * 0.99 * Math.sin(a), 1.0 * Math.sin(fo), s), zz = k.mez(R * 0.99 * Math.cos(a), 0.3 + 1.45 * Math.cos(fo), s);
+  const lv = op.largo ?? 1;
+  const x = k.mez(R * 0.99 * Math.sin(a), 1.0 * Math.sin(fo), s), zz = k.mez(R * 0.99 * Math.cos(a), k.mez(R * 0.99 * Math.cos(a), 0.3 + 1.45 * Math.cos(fo), lv), s);
   let y = 0.02 - 0.07 * s - 0.2 * f * f * s - abajo;
   y -= (op.dobla || 0) * 0.9 * s * s * (1 - 0.3 * Math.abs(f));
   let P = [x, y, zz];
@@ -276,8 +277,8 @@ export function gorra(g, cam, op = {}) {
   const bo = op.boton || {};
   if (!op.sinBoton && !esfera && (bo.al ?? 1) > 0) {
     const sube = bo.sube || 0, rb = 0.095 * esc, hb = 0.045 * esc;
-    const base = sum(punta, [0, sube * esc - 0.012 * esc, 0]);
-    const arriba = cam.p[1] > base[1] + 0.05 && Math.abs(sube) < 0.5;
+    const base = sum(sum(punta, [0, sube * esc - 0.012 * esc, 0]), por(bo.off || [0, 0, 0], esc));
+    const arriba = cam.p[1] > punta[1] + 0.05;
     const z = arriba ? -1e9 : pto(res(base, cam.p), cam.e.f) - 0.03;
     cosas.push({ z, dibuja: () => boton(g, cam, base, rb, hb, color, bo.brillo || 0) });
   }
