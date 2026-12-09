@@ -1,0 +1,1189 @@
+{
+  "firma": "2afb6be72ab2",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.24,
+      "fin": 0.32
+    },
+    {
+      "texto": "todas",
+      "inicio": 0.48,
+      "fin": 0.72
+    },
+    {
+      "texto": "las",
+      "inicio": 0.8,
+      "fin": 0.88
+    },
+    {
+      "texto": "gorras",
+      "inicio": 0.96,
+      "fin": 1.28
+    },
+    {
+      "texto": "tienen",
+      "inicio": 1.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "un",
+      "inicio": 1.56,
+      "fin": 1.6
+    },
+    {
+      "texto": "botón",
+      "inicio": 1.68,
+      "fin": 1.92
+    },
+    {
+      "texto": "arriba?",
+      "inicio": 2,
+      "fin": 2.48
+    },
+    {
+      "texto": "No",
+      "inicio": 2.88,
+      "fin": 2.96
+    },
+    {
+      "texto": "abrocha",
+      "inicio": 3,
+      "fin": 3.36
+    },
+    {
+      "texto": "nada,",
+      "inicio": 3.44,
+      "fin": 4.08
+    },
+    {
+      "texto": "no",
+      "inicio": 4.12,
+      "fin": 4.16
+    },
+    {
+      "texto": "se",
+      "inicio": 4.24,
+      "fin": 4.4
+    },
+    {
+      "texto": "mueve…",
+      "inicio": 4.48,
+      "fin": 5.36
+    },
+    {
+      "texto": "y",
+      "inicio": 5.4,
+      "fin": 5.44
+    },
+    {
+      "texto": "aun",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "así",
+      "inicio": 5.68,
+      "fin": 5.92
+    },
+    {
+      "texto": "está",
+      "inicio": 6,
+      "fin": 6.16
+    },
+    {
+      "texto": "en",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "todas.",
+      "inicio": 6.52,
+      "fin": 6.96
+    },
+    {
+      "texto": "Para",
+      "inicio": 7.44,
+      "fin": 7.6
+    },
+    {
+      "texto": "entenderlo,",
+      "inicio": 7.68,
+      "fin": 8.32
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.4,
+      "fin": 8.48
+    },
+    {
+      "texto": "que",
+      "inicio": 8.56,
+      "fin": 8.64
+    },
+    {
+      "texto": "desarmar",
+      "inicio": 8.72,
+      "fin": 9.36
+    },
+    {
+      "texto": "una",
+      "inicio": 9.44,
+      "fin": 9.52
+    },
+    {
+      "texto": "gorra.",
+      "inicio": 9.6,
+      "fin": 10
+    },
+    {
+      "texto": "Primero",
+      "inicio": 10.4,
+      "fin": 10.8
+    },
+    {
+      "texto": "sale",
+      "inicio": 10.88,
+      "fin": 11.04
+    },
+    {
+      "texto": "la",
+      "inicio": 11.12,
+      "fin": 11.2
+    },
+    {
+      "texto": "visera.",
+      "inicio": 11.32,
+      "fin": 11.68
+    },
+    {
+      "texto": "Por",
+      "inicio": 12.08,
+      "fin": 12.24
+    },
+    {
+      "texto": "dentro",
+      "inicio": 12.36,
+      "fin": 12.64
+    },
+    {
+      "texto": "no",
+      "inicio": 12.8,
+      "fin": 12.96
+    },
+    {
+      "texto": "es",
+      "inicio": 13.04,
+      "fin": 13.12
+    },
+    {
+      "texto": "tela:",
+      "inicio": 13.16,
+      "fin": 13.76
+    },
+    {
+      "texto": "lleva",
+      "inicio": 13.813,
+      "fin": 13.96
+    },
+    {
+      "texto": "una",
+      "inicio": 14,
+      "fin": 14.16
+    },
+    {
+      "texto": "lámina",
+      "inicio": 14.24,
+      "fin": 14.48
+    },
+    {
+      "texto": "de",
+      "inicio": 14.56,
+      "fin": 14.64
+    },
+    {
+      "texto": "cartón",
+      "inicio": 14.72,
+      "fin": 15.28
+    },
+    {
+      "texto": "o",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "texto": "de",
+      "inicio": 15.4,
+      "fin": 15.44
+    },
+    {
+      "texto": "plástico,",
+      "inicio": 15.6,
+      "fin": 16.16
+    },
+    {
+      "texto": "para",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "texto": "que",
+      "inicio": 16.4,
+      "fin": 16.48
+    },
+    {
+      "texto": "no",
+      "inicio": 16.52,
+      "fin": 16.56
+    },
+    {
+      "texto": "se",
+      "inicio": 16.64,
+      "fin": 16.8
+    },
+    {
+      "texto": "doble.",
+      "inicio": 16.907,
+      "fin": 17.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.6,
+      "fin": 17.64
+    },
+    {
+      "texto": "está",
+      "inicio": 17.68,
+      "fin": 17.88
+    },
+    {
+      "texto": "ahí",
+      "inicio": 17.92,
+      "fin": 18.08
+    },
+    {
+      "texto": "para",
+      "inicio": 18.16,
+      "fin": 18.32
+    },
+    {
+      "texto": "darte",
+      "inicio": 18.36,
+      "fin": 18.64
+    },
+    {
+      "texto": "sombra",
+      "inicio": 18.72,
+      "fin": 18.96
+    },
+    {
+      "texto": "en",
+      "inicio": 19,
+      "fin": 19.04
+    },
+    {
+      "texto": "los",
+      "inicio": 19.12,
+      "fin": 19.2
+    },
+    {
+      "texto": "ojos:",
+      "inicio": 19.28,
+      "fin": 19.92
+    },
+    {
+      "texto": "nació",
+      "inicio": 20,
+      "fin": 20.4
+    },
+    {
+      "texto": "para",
+      "inicio": 20.48,
+      "fin": 20.64
+    },
+    {
+      "texto": "que",
+      "inicio": 20.68,
+      "fin": 20.72
+    },
+    {
+      "texto": "los",
+      "inicio": 20.8,
+      "fin": 20.88
+    },
+    {
+      "texto": "jugadores",
+      "inicio": 20.96,
+      "fin": 21.36
+    },
+    {
+      "texto": "de",
+      "inicio": 21.4,
+      "fin": 21.44
+    },
+    {
+      "texto": "béisbol",
+      "inicio": 21.52,
+      "fin": 21.92
+    },
+    {
+      "texto": "vieran",
+      "inicio": 22.08,
+      "fin": 22.32
+    },
+    {
+      "texto": "la",
+      "inicio": 22.4,
+      "fin": 22.48
+    },
+    {
+      "texto": "pelota",
+      "inicio": 22.56,
+      "fin": 22.88
+    },
+    {
+      "texto": "con",
+      "inicio": 22.96,
+      "fin": 23.04
+    },
+    {
+      "texto": "el",
+      "inicio": 23.08,
+      "fin": 23.12
+    },
+    {
+      "texto": "sol",
+      "inicio": 23.28,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "frente.",
+      "inicio": 23.6,
+      "fin": 24
+    },
+    {
+      "texto": "Lo",
+      "inicio": 24.56,
+      "fin": 24.64
+    },
+    {
+      "texto": "que",
+      "inicio": 24.72,
+      "fin": 24.8
+    },
+    {
+      "texto": "queda",
+      "inicio": 24.92,
+      "fin": 25.04
+    },
+    {
+      "texto": "arriba",
+      "inicio": 25.12,
+      "fin": 25.44
+    },
+    {
+      "texto": "son",
+      "inicio": 25.52,
+      "fin": 25.76
+    },
+    {
+      "texto": "seis",
+      "inicio": 25.92,
+      "fin": 26.08
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "texto": "de",
+      "inicio": 26.64,
+      "fin": 26.72
+    },
+    {
+      "texto": "tela",
+      "inicio": 26.8,
+      "fin": 27.04
+    },
+    {
+      "texto": "en",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "forma",
+      "inicio": 27.4,
+      "fin": 27.52
+    },
+    {
+      "texto": "de",
+      "inicio": 27.6,
+      "fin": 27.68
+    },
+    {
+      "texto": "triángulo.",
+      "inicio": 27.76,
+      "fin": 28.32
+    },
+    {
+      "texto": "Se",
+      "inicio": 28.72,
+      "fin": 28.8
+    },
+    {
+      "texto": "cosen",
+      "inicio": 28.88,
+      "fin": 29.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 29.36,
+      "fin": 29.52
+    },
+    {
+      "texto": "al",
+      "inicio": 29.6,
+      "fin": 29.68
+    },
+    {
+      "texto": "lado",
+      "inicio": 29.72,
+      "fin": 29.92
+    },
+    {
+      "texto": "del",
+      "inicio": 30,
+      "fin": 30.08
+    },
+    {
+      "texto": "otro,",
+      "inicio": 30.16,
+      "fin": 30.48
+    },
+    {
+      "texto": "como",
+      "inicio": 30.56,
+      "fin": 30.64
+    },
+    {
+      "texto": "los",
+      "inicio": 30.72,
+      "fin": 30.8
+    },
+    {
+      "texto": "gajos",
+      "inicio": 30.88,
+      "fin": 31.12
+    },
+    {
+      "texto": "de",
+      "inicio": 31.16,
+      "fin": 31.2
+    },
+    {
+      "texto": "una",
+      "inicio": 31.28,
+      "fin": 31.36
+    },
+    {
+      "texto": "naranja.",
+      "inicio": 31.4,
+      "fin": 31.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 32.24,
+      "fin": 32.32
+    },
+    {
+      "texto": "las",
+      "inicio": 32.4,
+      "fin": 32.56
+    },
+    {
+      "texto": "seis",
+      "inicio": 32.64,
+      "fin": 32.8
+    },
+    {
+      "texto": "puntas",
+      "inicio": 32.96,
+      "fin": 33.28
+    },
+    {
+      "texto": "terminan",
+      "inicio": 33.36,
+      "fin": 33.68
+    },
+    {
+      "texto": "juntas",
+      "inicio": 33.84,
+      "fin": 34.24
+    },
+    {
+      "texto": "en",
+      "inicio": 34.32,
+      "fin": 34.4
+    },
+    {
+      "texto": "el",
+      "inicio": 34.48,
+      "fin": 34.56
+    },
+    {
+      "texto": "mismo",
+      "inicio": 34.72,
+      "fin": 34.96
+    },
+    {
+      "texto": "lugar:",
+      "inicio": 35,
+      "fin": 35.68
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 35.76,
+      "fin": 36.24
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 36.72,
+      "fin": 36.96
+    },
+    {
+      "texto": "se",
+      "inicio": 37.04,
+      "fin": 37.12
+    },
+    {
+      "texto": "cruzan",
+      "inicio": 37.2,
+      "fin": 37.52
+    },
+    {
+      "texto": "todas",
+      "inicio": 37.68,
+      "fin": 37.92
+    },
+    {
+      "texto": "las",
+      "inicio": 38,
+      "fin": 38.08
+    },
+    {
+      "texto": "costuras,",
+      "inicio": 38.16,
+      "fin": 38.88
+    },
+    {
+      "texto": "y",
+      "inicio": 38.96,
+      "fin": 39
+    },
+    {
+      "texto": "queda",
+      "inicio": 39.04,
+      "fin": 39.28
+    },
+    {
+      "texto": "un",
+      "inicio": 39.32,
+      "fin": 39.36
+    },
+    {
+      "texto": "nudo",
+      "inicio": 39.44,
+      "fin": 39.68
+    },
+    {
+      "texto": "de",
+      "inicio": 39.72,
+      "fin": 39.76
+    },
+    {
+      "texto": "hilo",
+      "inicio": 39.84,
+      "fin": 40.08
+    },
+    {
+      "texto": "feo,",
+      "inicio": 40.24,
+      "fin": 40.72
+    },
+    {
+      "texto": "con",
+      "inicio": 40.8,
+      "fin": 40.88
+    },
+    {
+      "texto": "un",
+      "inicio": 40.92,
+      "fin": 40.96
+    },
+    {
+      "texto": "agujerito",
+      "inicio": 41.04,
+      "fin": 41.52
+    },
+    {
+      "texto": "en",
+      "inicio": 41.6,
+      "fin": 41.68
+    },
+    {
+      "texto": "medio.",
+      "inicio": 41.76,
+      "fin": 42.08
+    },
+    {
+      "texto": "El",
+      "inicio": 42.56,
+      "fin": 42.64
+    },
+    {
+      "texto": "botón",
+      "inicio": 42.76,
+      "fin": 43.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 43.2,
+      "fin": 43.28
+    },
+    {
+      "texto": "tapa",
+      "inicio": 43.32,
+      "fin": 43.52
+    },
+    {
+      "texto": "todo",
+      "inicio": 43.76,
+      "fin": 44
+    },
+    {
+      "texto": "de",
+      "inicio": 44.08,
+      "fin": 44.24
+    },
+    {
+      "texto": "un",
+      "inicio": 44.32,
+      "fin": 44.4
+    },
+    {
+      "texto": "solo",
+      "inicio": 44.48,
+      "fin": 44.64
+    },
+    {
+      "texto": "golpe.",
+      "inicio": 44.72,
+      "fin": 45.12
+    },
+    {
+      "texto": "Por",
+      "inicio": 45.52,
+      "fin": 45.68
+    },
+    {
+      "texto": "eso",
+      "inicio": 45.8,
+      "fin": 45.92
+    },
+    {
+      "texto": "ya",
+      "inicio": 46.08,
+      "fin": 46.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 46.2,
+      "fin": 46.24
+    },
+    {
+      "texto": "llevaban",
+      "inicio": 46.32,
+      "fin": 46.64
+    },
+    {
+      "texto": "las",
+      "inicio": 46.72,
+      "fin": 46.8
+    },
+    {
+      "texto": "gorras",
+      "inicio": 46.88,
+      "fin": 47.04
+    },
+    {
+      "texto": "de",
+      "inicio": 47.12,
+      "fin": 47.2
+    },
+    {
+      "texto": "béisbol",
+      "inicio": 47.24,
+      "fin": 47.52
+    },
+    {
+      "texto": "de",
+      "inicio": 47.6,
+      "fin": 47.68
+    },
+    {
+      "texto": "mil",
+      "inicio": 47.76,
+      "fin": 47.92
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 48,
+      "fin": 48.48
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 48.56,
+      "fin": 49.28
+    },
+    {
+      "texto": "y",
+      "inicio": 49.307,
+      "fin": 49.333
+    },
+    {
+      "texto": "en",
+      "inicio": 49.36,
+      "fin": 49.44
+    },
+    {
+      "texto": "inglés",
+      "inicio": 49.52,
+      "fin": 49.84
+    },
+    {
+      "texto": "hasta",
+      "inicio": 49.92,
+      "fin": 50.16
+    },
+    {
+      "texto": "tiene",
+      "inicio": 50.2,
+      "fin": 50.4
+    },
+    {
+      "texto": "nombre:",
+      "inicio": 50.56,
+      "fin": 51.12
+    },
+    {
+      "texto": "scuáchi.",
+      "inicio": 51.2,
+      "fin": 51.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 52.32,
+      "fin": 52.36
+    },
+    {
+      "texto": "si",
+      "inicio": 52.4,
+      "fin": 52.48
+    },
+    {
+      "texto": "alguna",
+      "inicio": 52.56,
+      "fin": 52.8
+    },
+    {
+      "texto": "vez",
+      "inicio": 52.88,
+      "fin": 52.96
+    },
+    {
+      "texto": "se",
+      "inicio": 53,
+      "fin": 53.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 53.12,
+      "fin": 53.16
+    },
+    {
+      "texto": "arrancas,",
+      "inicio": 53.2,
+      "fin": 53.92
+    },
+    {
+      "texto": "ahí",
+      "inicio": 54.04,
+      "fin": 54.2
+    },
+    {
+      "texto": "está",
+      "inicio": 54.24,
+      "fin": 54.48
+    },
+    {
+      "texto": "otra",
+      "inicio": 54.56,
+      "fin": 54.72
+    },
+    {
+      "texto": "vez",
+      "inicio": 54.8,
+      "fin": 54.88
+    },
+    {
+      "texto": "el",
+      "inicio": 54.92,
+      "fin": 54.96
+    },
+    {
+      "texto": "agujero.",
+      "inicio": 55.04,
+      "fin": 55.52
+    },
+    {
+      "texto": "Los",
+      "inicio": 56,
+      "fin": 56.08
+    },
+    {
+      "texto": "agujeritos",
+      "inicio": 56.16,
+      "fin": 56.64
+    },
+    {
+      "texto": "de",
+      "inicio": 56.68,
+      "fin": 56.72
+    },
+    {
+      "texto": "los",
+      "inicio": 56.8,
+      "fin": 56.88
+    },
+    {
+      "texto": "lados",
+      "inicio": 56.96,
+      "fin": 57.28
+    },
+    {
+      "texto": "tampoco",
+      "inicio": 57.36,
+      "fin": 57.84
+    },
+    {
+      "texto": "son",
+      "inicio": 57.92,
+      "fin": 58
+    },
+    {
+      "texto": "adorno:",
+      "inicio": 58.08,
+      "fin": 58.8
+    },
+    {
+      "texto": "hay",
+      "inicio": 58.92,
+      "fin": 59.04
+    },
+    {
+      "texto": "uno",
+      "inicio": 59.12,
+      "fin": 59.36
+    },
+    {
+      "texto": "en",
+      "inicio": 59.44,
+      "fin": 59.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 59.72,
+      "fin": 59.92
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 60,
+      "fin": 60.4
+    },
+    {
+      "texto": "de",
+      "inicio": 60.44,
+      "fin": 60.48
+    },
+    {
+      "texto": "tela,",
+      "inicio": 60.56,
+      "fin": 61.12
+    },
+    {
+      "texto": "y",
+      "inicio": 61.16,
+      "fin": 61.2
+    },
+    {
+      "texto": "son",
+      "inicio": 61.32,
+      "fin": 61.44
+    },
+    {
+      "texto": "para",
+      "inicio": 61.52,
+      "fin": 61.68
+    },
+    {
+      "texto": "que",
+      "inicio": 61.72,
+      "fin": 61.76
+    },
+    {
+      "texto": "respire",
+      "inicio": 61.84,
+      "fin": 62.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 62.28,
+      "fin": 62.32
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 62.4,
+      "fin": 62.88
+    },
+    {
+      "texto": "Así",
+      "inicio": 63.28,
+      "fin": 63.48
+    },
+    {
+      "texto": "que",
+      "inicio": 63.52,
+      "fin": 63.6
+    },
+    {
+      "texto": "la",
+      "inicio": 63.64,
+      "fin": 63.68
+    },
+    {
+      "texto": "gorra",
+      "inicio": 63.76,
+      "fin": 64
+    },
+    {
+      "texto": "que",
+      "inicio": 64.04,
+      "fin": 64.08
+    },
+    {
+      "texto": "llevas",
+      "inicio": 64.16,
+      "fin": 64.4
+    },
+    {
+      "texto": "puesta",
+      "inicio": 64.48,
+      "fin": 64.8
+    },
+    {
+      "texto": "es",
+      "inicio": 64.96,
+      "fin": 65.04
+    },
+    {
+      "texto": "una",
+      "inicio": 65.12,
+      "fin": 65.2
+    },
+    {
+      "texto": "naranja",
+      "inicio": 65.28,
+      "fin": 65.68
+    },
+    {
+      "texto": "de",
+      "inicio": 65.76,
+      "fin": 65.84
+    },
+    {
+      "texto": "tela",
+      "inicio": 65.92,
+      "fin": 66.16
+    },
+    {
+      "texto": "con",
+      "inicio": 66.24,
+      "fin": 66.32
+    },
+    {
+      "texto": "visera…",
+      "inicio": 66.44,
+      "fin": 67.2
+    },
+    {
+      "texto": "y",
+      "inicio": 67.24,
+      "fin": 67.28
+    },
+    {
+      "texto": "un",
+      "inicio": 67.36,
+      "fin": 67.44
+    },
+    {
+      "texto": "botón",
+      "inicio": 67.56,
+      "fin": 67.84
+    },
+    {
+      "texto": "que",
+      "inicio": 67.88,
+      "fin": 67.92
+    },
+    {
+      "texto": "le",
+      "inicio": 68,
+      "fin": 68.08
+    },
+    {
+      "texto": "cierra",
+      "inicio": 68.16,
+      "fin": 68.4
+    },
+    {
+      "texto": "la",
+      "inicio": 68.44,
+      "fin": 68.48
+    },
+    {
+      "texto": "punta.",
+      "inicio": 68.56,
+      "fin": 69.04
+    },
+    {
+      "texto": "Ese",
+      "inicio": 69.44,
+      "fin": 69.68
+    },
+    {
+      "texto": "botón",
+      "inicio": 69.8,
+      "fin": 70.16
+    },
+    {
+      "texto": "no",
+      "inicio": 70.32,
+      "fin": 70.48
+    },
+    {
+      "texto": "es",
+      "inicio": 70.52,
+      "fin": 70.56
+    },
+    {
+      "texto": "decoración:",
+      "inicio": 70.64,
+      "fin": 71.52
+    },
+    {
+      "texto": "es",
+      "inicio": 71.6,
+      "fin": 71.68
+    },
+    {
+      "texto": "la",
+      "inicio": 71.76,
+      "fin": 71.84
+    },
+    {
+      "texto": "tapa",
+      "inicio": 72,
+      "fin": 72.32
+    },
+    {
+      "texto": "de",
+      "inicio": 72.4,
+      "fin": 72.56
+    },
+    {
+      "texto": "toda",
+      "inicio": 72.8,
+      "fin": 72.96
+    },
+    {
+      "texto": "la",
+      "inicio": 73.04,
+      "fin": 73.12
+    },
+    {
+      "texto": "gorra.",
+      "inicio": 73.2,
+      "fin": 73.6
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 73.92,
+      "fin": 74.4
+    },
+    {
+      "texto": "a",
+      "inicio": 74.44,
+      "fin": 74.48
+    },
+    {
+      "texto": "un",
+      "inicio": 74.52,
+      "fin": 74.56
+    },
+    {
+      "texto": "amigo",
+      "inicio": 74.64,
+      "fin": 74.88
+    },
+    {
+      "texto": "que",
+      "inicio": 74.92,
+      "fin": 74.96
+    },
+    {
+      "texto": "le",
+      "inicio": 75,
+      "fin": 75.04
+    },
+    {
+      "texto": "pueda",
+      "inicio": 75.12,
+      "fin": 75.28
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 75.4,
+      "fin": 76.08
+    }
+  ]
+}
