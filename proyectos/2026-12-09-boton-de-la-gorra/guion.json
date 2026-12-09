@@ -6,14 +6,19 @@
     { "texto": "¿Por qué todas las gorras tienen un botón arriba?", "clave": "botón", "hook": true },
     { "texto": "No abrocha nada, no se mueve… y aun así está en todas.", "clave": "todas", "hook": true },
     { "texto": "Para entenderlo, hay que desarmar una gorra.", "clave": "desarmar" },
-    { "texto": "Una gorra son seis pedazos de tela en forma de triángulo.", "clave": "seis" },
+    { "texto": "Primero sale la visera.", "clave": "visera" },
+    { "texto": "Por dentro no es tela: lleva una lámina de cartón o de plástico, para que no se doble.", "clave": "plástico" },
+    { "texto": "Y está ahí para darte sombra en los ojos: nació para que los jugadores de béisbol vieran la pelota con el sol de frente.", "clave": "sombra" },
+    { "texto": "Lo que queda arriba son seis pedazos de tela en forma de triángulo.", "clave": "seis" },
     { "texto": "Se cosen uno al lado del otro, como los gajos de una naranja.", "clave": "naranja" },
     { "texto": "Y las seis puntas terminan juntas en el mismo lugar: arriba.", "clave": "arriba" },
     { "texto": "Ahí se cruzan todas las costuras, y queda un nudo de hilo feo, con un agujerito en medio.", "clave": "agujerito" },
     { "texto": "El botón lo tapa todo de un solo golpe.", "clave": "tapa" },
     { "texto": "Por eso ya lo llevaban las gorras de béisbol de 1860, y en inglés hasta tiene nombre: squatchee.", "dicho": "Por eso ya lo llevaban las gorras de béisbol de mil ochocientos sesenta, y en inglés hasta tiene nombre: scuáchi.", "clave": "1860" },
-    { "texto": "Y los agujeritos de los lados tampoco son adorno: son para que respire tu cabeza.", "clave": "respire" },
-    { "texto": "Así que ese botón no es decoración: es la tapa de toda la gorra.", "clave": "tapa" },
+    { "texto": "Y si alguna vez se lo arrancas, ahí está otra vez el agujero.", "clave": "agujero" },
+    { "texto": "Los agujeritos de los lados tampoco son adorno: hay uno en cada pedazo de tela, y son para que respire tu cabeza.", "clave": "respire" },
+    { "texto": "Así que la gorra que llevas puesta es una naranja de tela con visera… y un botón que le cierra la punta.", "clave": "naranja" },
+    { "texto": "Ese botón no es decoración: es la tapa de toda la gorra.", "clave": "tapa" },
     { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
   ]
 }

@@ -16,3 +16,6 @@ nudo de costuras feo y un agujerito.
 - Si se quita mal, queda un agujero en la punta. Fuente: knowledgestew.com.
 - Cuidado: que el botón «sostiene» la gorra está discutido; el guion solo dice que tapa la unión.
 - Los ojalitos (agujeritos bordados) de cada panel son para que salga el calor (ventilación). Fuente: Browning.
+- La visera da sombra a los ojos (para ver la pelota con sol); va endurecida por dentro con cartón o plástico.
+  Fuente: Wikipedia, «Baseball cap».
+- 59FIFTY de New Era (1954): visera plana, ocho filas de costura en la visera, ojales de ventilación. Fuente: Wikipedia, «59Fifty».
