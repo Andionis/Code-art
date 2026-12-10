@@ -1,0 +1,547 @@
+{
+  "firma": "cancion",
+  "duracion": 41.7,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Chale, ya se apagó la llama",
+      "clave": "chale",
+      "inicio": 4.96,
+      "fin": 6.92
+    },
+    {
+      "n": 2,
+      "texto": "Desde esa noche van tres noches que no llamas",
+      "clave": "noches",
+      "inicio": 7.28,
+      "fin": 9.98
+    },
+    {
+      "n": 3,
+      "texto": "Yo llame y llame y tú estabas con otro güey",
+      "clave": "estabas",
+      "inicio": 10.26,
+      "fin": 12.64
+    },
+    {
+      "n": 4,
+      "texto": "Te valió verga, creo no vamos a volver",
+      "clave": "volver",
+      "inicio": 13.293,
+      "fin": 15.9
+    },
+    {
+      "n": 5,
+      "texto": "Este amor es anormal",
+      "clave": "anormal",
+      "inicio": 17.5,
+      "fin": 19.98
+    },
+    {
+      "n": 6,
+      "texto": "Caperuza, ¿dónde estás?",
+      "clave": "caperuza",
+      "inicio": 20.54,
+      "fin": 23.24
+    },
+    {
+      "n": 7,
+      "texto": "Porfa, no te escondas más",
+      "clave": "escondas",
+      "inicio": 23.52,
+      "fin": 26.14
+    },
+    {
+      "n": 8,
+      "texto": "Soy tu lobo, animal",
+      "clave": "animal",
+      "inicio": 26.78,
+      "fin": 29.24
+    },
+    {
+      "n": 9,
+      "texto": "Pregunta tu papá \"Cabrón, ¿qué le hiciste a mi niña?\"",
+      "clave": "pregunta",
+      "inicio": 29.32,
+      "fin": 34.4
+    },
+    {
+      "n": 10,
+      "texto": "Supiera, viejón, que me hizo chivo su niña",
+      "clave": "supiera",
+      "inicio": 35.32,
+      "fin": 40.4
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Chale,",
+      "inicio": 4.96,
+      "fin": 5.24,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "ya",
+      "inicio": 5.3,
+      "fin": 5.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 5.46,
+      "fin": 5.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "apagó",
+      "inicio": 5.58,
+      "fin": 6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 6.04,
+      "fin": 6.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "llama",
+      "inicio": 6.24,
+      "fin": 6.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Desde",
+      "inicio": 7.28,
+      "fin": 7.48,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "esa",
+      "inicio": 7.52,
+      "fin": 7.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "noche",
+      "inicio": 7.76,
+      "fin": 8.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "van",
+      "inicio": 8.12,
+      "fin": 8.26,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tres",
+      "inicio": 8.3,
+      "fin": 8.46,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "noches",
+      "inicio": 8.52,
+      "fin": 8.84,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 8.92,
+      "fin": 9.02,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 9.06,
+      "fin": 9.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "llamas",
+      "inicio": 9.26,
+      "fin": 9.98,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Yo",
+      "inicio": 10.26,
+      "fin": 10.34,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "llame",
+      "inicio": 10.37,
+      "fin": 10.72,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 10.73,
+      "fin": 10.81,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "llame",
+      "inicio": 10.74,
+      "fin": 11,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 11.06,
+      "fin": 11.14,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 11.12,
+      "fin": 11.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "estabas",
+      "inicio": 11.24,
+      "fin": 11.68,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 11.74,
+      "fin": 11.9,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "otro",
+      "inicio": 11.96,
+      "fin": 12.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "güey",
+      "inicio": 12.28,
+      "fin": 12.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Te",
+      "inicio": 13.293,
+      "fin": 13.373,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "valió",
+      "inicio": 13.4,
+      "fin": 13.7,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "verga,",
+      "inicio": 13.74,
+      "fin": 14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "creo",
+      "inicio": 14.1,
+      "fin": 14.26,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 14.32,
+      "fin": 14.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "vamos",
+      "inicio": 14.48,
+      "fin": 14.86,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 14.92,
+      "fin": 15,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "volver",
+      "inicio": 15.04,
+      "fin": 15.9,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Este",
+      "inicio": 17.5,
+      "fin": 18.1,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "amor",
+      "inicio": 18.16,
+      "fin": 18.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 18.96,
+      "fin": 19.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "anormal",
+      "inicio": 19.34,
+      "fin": 19.98,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Caperuza,",
+      "inicio": 20.54,
+      "fin": 21.96,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "¿dónde",
+      "inicio": 22.02,
+      "fin": 22.54,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "estás?",
+      "inicio": 22.54,
+      "fin": 23.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Porfa,",
+      "inicio": 23.52,
+      "fin": 24.06,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 24.26,
+      "fin": 24.46,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 24.82,
+      "fin": 24.94,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "escondas",
+      "inicio": 25.02,
+      "fin": 25.72,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "más",
+      "inicio": 25.82,
+      "fin": 26.14,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Soy",
+      "inicio": 26.78,
+      "fin": 26.98,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.04,
+      "fin": 27.2,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lobo,",
+      "inicio": 27.28,
+      "fin": 27.8,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "animal",
+      "inicio": 28.3,
+      "fin": 29.24,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 29.32,
+      "fin": 29.96,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "tu",
+      "inicio": 30.06,
+      "fin": 30.16,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "papá",
+      "inicio": 30.3,
+      "fin": 30.68,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "\"Cabrón,",
+      "inicio": 30.82,
+      "fin": 31.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 31.34,
+      "fin": 31.52,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 31.58,
+      "fin": 31.72,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "hiciste",
+      "inicio": 31.759,
+      "fin": 32.7,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 32.76,
+      "fin": 32.86,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 32.96,
+      "fin": 33.16,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "niña?\"",
+      "inicio": 33.76,
+      "fin": 34.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Supiera,",
+      "inicio": 35.32,
+      "fin": 35.86,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "viejón,",
+      "inicio": 36.04,
+      "fin": 36.48,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 36.58,
+      "fin": 36.74,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 36.82,
+      "fin": 36.98,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "hizo",
+      "inicio": 37.04,
+      "fin": 37.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "chivo",
+      "inicio": 38.46,
+      "fin": 38.98,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 39.58,
+      "fin": 39.78,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "niña",
+      "inicio": 39.9,
+      "fin": 40.4,
+      "frase": 10,
+      "clave": false
+    }
+  ]
+}

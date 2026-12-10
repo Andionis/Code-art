@@ -1,0 +1,53 @@
+{
+  "titulo": "Lyric video lyric-caperuza",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Chale, ya se apagó la llama",
+      "clave": "chale"
+    },
+    {
+      "texto": "Desde esa noche van tres noches que no llamas",
+      "clave": "noches"
+    },
+    {
+      "texto": "Yo llame y llame y tú estabas con otro güey",
+      "clave": "estabas"
+    },
+    {
+      "texto": "Te valió verga, creo no vamos a volver",
+      "clave": "volver"
+    },
+    {
+      "texto": "Este amor es anormal",
+      "clave": "anormal"
+    },
+    {
+      "texto": "Caperuza, ¿dónde estás?",
+      "clave": "caperuza"
+    },
+    {
+      "texto": "Porfa, no te escondas más",
+      "clave": "escondas"
+    },
+    {
+      "texto": "Soy tu lobo, animal",
+      "clave": "animal"
+    },
+    {
+      "texto": "Pregunta tu papá \"Cabrón, ¿qué le hiciste a mi niña?\"",
+      "clave": "pregunta"
+    },
+    {
+      "texto": "Supiera, viejón, que me hizo chivo su niña",
+      "clave": "supiera"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 40.4,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
