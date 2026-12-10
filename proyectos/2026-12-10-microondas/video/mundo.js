@@ -54,7 +54,8 @@ const PAREDES = [
 export function caja(g, cam, o = {}) {
   const frio = o.frio || 0;
   g.save();
-  for (const pa of PAREDES) {
+  PAREDES.forEach((pa, ip) => {
+    if (o.paredes && !o.paredes.includes(ip)) return;
     for (let i = 0; i < pa.n; i++) for (let j = 0; j < pa.m; j++) {
       const u0 = i / pa.n, u1 = (i + 1) / pa.n, w0 = j / pa.m, w1 = (j + 1) / pa.m;
       const P = poligono(cam, [pa.p(u0, w0), pa.p(u1, w0), pa.p(u1, w1), pa.p(u0, w1)]);
@@ -62,7 +63,7 @@ export function caja(g, cam, o = {}) {
       const c = luzEn(pa.p((u0 + u1) / 2, (w0 + w1) / 2), frio);
       traza(g, P); g.fillStyle = `rgb(${c})`; g.fill(); g.strokeStyle = `rgb(${c})`; g.lineWidth = 1.5; g.stroke();
     }
-  }
+  });
   // la textura del esmalte, muy suave
   g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.12; g.drawImage(k.manchas, -200, -200, 1480, 2320);
   g.restore();
@@ -80,8 +81,9 @@ export function caja(g, cam, o = {}) {
   }
   const L = k.proyecta(cam, LAMPARA);
   if (L) k.brillo(g, L.x, L.y, (F * 1.6) / L.z, "255,190,110", 0.55 * (o.encendido ?? 1));
+  if (o.sinMica) return;
   // la tapa de mica de la pared derecha (por donde entran las ondas)
-  const M = poligono(cam, [[W - 0.005, 0.25, -0.75], [W - 0.005, 0.25, 0.05], [W - 0.005, 0.85, 0.05], [W - 0.005, 0.85, -0.75]]);
+  const M = poligono(cam, [[W - 0.005, 0.5, -0.75], [W - 0.005, 0.5, 0.05], [W - 0.005, 1.0, 0.05], [W - 0.005, 1.0, -0.75]]);
   if (M.length >= 3) { traza(g, M); g.fillStyle = "rgba(196,160,110,0.85)"; g.fill(); g.strokeStyle = "rgba(120,80,40,0.6)"; g.lineWidth = 2; g.stroke(); }
 }
 
@@ -296,7 +298,8 @@ export function puerta(g, cam, t, o = {}) {
   const m0 = k.proyecta(cam, [1.32, -0.85, z + 0.08]), m1 = k.proyecta(cam, [1.32, 0.85, z + 0.08]);
   if (m0 && m1) { g.save(); g.lineCap = "round"; g.strokeStyle = "#9da2ab"; g.lineWidth = (F * 0.09) / m0.z; g.beginPath(); g.moveTo(m0.x, m0.y); g.lineTo(m1.x, m1.y); g.stroke(); g.strokeStyle = "rgba(255,255,255,0.6)"; g.lineWidth = (F * 0.025) / m0.z; g.beginPath(); g.moveTo(m0.x - (F * 0.02) / m0.z, m0.y); g.lineTo(m1.x - (F * 0.02) / m0.z, m1.y); g.stroke(); g.restore(); }
   const Pd = poligono(cam, [[1.72, 0.55, z], [2.38, 0.55, z], [2.38, 1.05, z], [1.72, 1.05, z]]);
-  if (Pd.length >= 3) {
+  if (Pd.length >= 3 && (o.reloj ?? 1) > 0.02) {
+    g.save(); g.globalAlpha *= o.reloj ?? 1;
     traza(g, Pd); g.fillStyle = "#050806"; g.fill();
     const c = k.proyecta(cam, [2.05, 0.8, z]);
     if (c) {
@@ -304,6 +307,7 @@ export function puerta(g, cam, t, o = {}) {
       g.save(); g.font = `700 ${(F * 0.3) / c.z}px Figtree`; g.textAlign = "center"; g.textBaseline = "middle";
       g.shadowColor = "rgba(90,255,140,0.9)"; g.shadowBlur = (F * 0.06) / c.z; g.fillStyle = "#8dffb0"; g.fillText(txt, c.x, c.y); g.restore();
     }
+    g.restore();
   }
   for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++) {
     const q = k.proyecta(cam, [1.85 + i * 0.22, 0.25 - j * 0.24, z]);
@@ -357,4 +361,145 @@ export function velo(g, al = 0.5) {
   const vg = g.createLinearGradient(0, 230, 0, 620);
   vg.addColorStop(0, `rgba(0,0,0,${al})`); vg.addColorStop(0.6, `rgba(0,0,0,${al * 0.6})`); vg.addColorStop(1, "rgba(0,0,0,0)");
   g.fillStyle = vg; g.fillRect(0, 0, 1080, 640);
+}
+
+// ---------------------------------------------------------------- las microondas: paquetes de onda que rebotan
+// Cada onda es una bola de luz cian con su cola ondulada; sale de la tapa de mica y rebota en las paredes de metal
+// (un chispazo en cada rebote). sale: el segundo en que sale la primera; cada: cuánto tarda la siguiente; n: cuántas.
+// traga: el segundo en que la sopa se las traga todas (o null).
+export const MICA = [W - 0.06, 0.75, -0.35];
+const LIM = [W - 0.08, H - 0.12, D - 0.12], PISO = NIVEL + 0.12;
+const azO = azar(9090);
+const DIRS = Array.from({ length: 40 }, () => {
+  const a = Math.PI + (azO() - 0.5) * 1.6, b = (azO() - 0.5) * 0.7, vel = 3.4 + azO() * 1.2;
+  return [Math.cos(a) * Math.cos(b) * vel, Math.sin(b) * vel * 0.6 - 0.3, Math.sin(a) * Math.cos(b) * vel];
+});
+// pliega un valor que va y viene entre lo y hi (un rebote perfecto)
+const pliega = (u, lo, hi) => { const L = hi - lo, m = (((u - lo) % (2 * L)) + 2 * L) % (2 * L); return lo + (m <= L ? m : 2 * L - m); };
+const rebota = (i, dt) => {
+  const v = DIRS[i % DIRS.length];
+  return [pliega(MICA[0] + v[0] * dt, -LIM[0], LIM[0]), pliega(MICA[1] + v[1] * dt, PISO, LIM[1]), pliega(MICA[2] + v[2] * dt, -LIM[2], LIM[2])];
+};
+// cuánto hace del último rebote (en segundos) en cualquiera de los tres ejes
+const desdeRebote = (i, dt) => {
+  const v = DIRS[i % DIRS.length], p0 = MICA, lo = [-LIM[0], PISO, -LIM[2]], hi = LIM;
+  let m = 9;
+  for (let e = 0; e < 3; e++) {
+    if (Math.abs(v[e]) < 1e-3) continue;
+    const L = hi[e] - lo[e], u = p0[e] + v[e] * dt - lo[e];
+    const fase = ((u % L) + L) % L, d = v[e] > 0 ? fase : L - fase;
+    m = Math.min(m, d / Math.abs(v[e]));
+  }
+  return m;
+};
+export function ondas(g, cam, t, o) {
+  const { sale, cada = 0.3, n = 12, traga = null, al = 1 } = o;
+  if (t < sale || al <= 0) return;
+  const sopa = [0, NIVEL, 0];
+  g.save(); g.globalCompositeOperation = "lighter"; g.lineCap = "round"; g.lineJoin = "round";
+  for (let i = 0; i < n; i++) {
+    const te = sale + i * cada;
+    if (t < te) continue;
+    const va = traga === null ? 0 : su(k.tramo(t, traga - 0.45 + i * 0.012, traga + 0.05));
+    if (va >= 1) continue;
+    const pos = (tt) => { const dt = Math.max(0, tt - te); const p = rebota(i, dt); return va > 0 ? k.mezV(p, sopa, va) : p; };
+    // la cola: los últimos 0,28 s del camino, ondulada
+    const pts = [];
+    for (let j = 0; j <= 32; j++) { const tt = t - (j / 32) * 0.3; if (tt < te) break; const q = k.proyecta(cam, pos(tt)); if (q) pts.push(q); }
+    const cab = pts[0];
+    if (!cab) continue;
+    const r = (F * 0.07) / cab.z * (1 - 0.6 * va);
+    const nace = k.entra(k.tramo(t, te, te + 0.15));
+    for (const [ancho, col] of [[r * 1.6, `rgba(${ONDA},${0.18 * al})`], [r * 0.5, `rgba(${ONDA},${0.7 * al})`], [r * 0.18, `rgba(235,255,255,${0.9 * al})`]]) {
+      g.strokeStyle = col; g.lineWidth = Math.max(1, ancho * nace); g.beginPath();
+      for (let j = 0; j < pts.length; j++) {
+        const a = pts[Math.max(0, j - 1)], b = pts[Math.min(pts.length - 1, j + 1)];
+        let nx = -(b.y - a.y), ny = b.x - a.x; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+        const w = Math.sin(j * 0.75 - t * 22) * r * 0.75 * Math.min(1, j / 4);
+        const x = pts[j].x + nx * w, y = pts[j].y + ny * w;
+        j ? g.lineTo(x, y) : g.moveTo(x, y);
+      }
+      g.stroke();
+    }
+    k.brillo(g, cab.x, cab.y, r * 7 * nace, ONDA, 0.9 * al);
+    // el chispazo del rebote
+    const db = desdeRebote(i, t - te);
+    if (va < 0.3 && t - te > 0.05) { const ch = Math.exp(-db / 0.06); if (ch > 0.02) k.brillo(g, cab.x, cab.y, r * 14, "220,250,255", 0.8 * ch * al); }
+  }
+  g.restore();
+}
+const su = k.suave;
+
+// ---------------------------------------------------------------- el magnetrón
+// El tubo que fabrica las ondas: los imanes (grises), las aletas de aluminio, el cobre por dentro y la antena arriba.
+// En la carcasa, entre la pared derecha de la caja y el costado. enciende (0-1).
+export const MAG = [2.12, 0.0, -0.35];
+export function magnetron(g, cam, t, enciende = 0) {
+  const [mx, my, mz] = MAG;
+  const aro = (y, r) => circulo(cam, [mx, my + y, mz], r, 32);
+  const relleno = (P, tono) => {
+    if (!P) return;
+    const xs = P.map((p) => p.x), cg = g.createLinearGradient(Math.min(...xs), 0, Math.max(...xs), 0);
+    tono.forEach((c, i) => cg.addColorStop(i / (tono.length - 1), c));
+    traza(g, P); g.fillStyle = cg; g.fill();
+  };
+  const GRIS = ["#3d4148", "#9aa1ab", "#d9dde3", "#7a818b", "#30343a"];
+  const ALU = ["#6e747c", "#e9edf2", "#b6bcc4", "#f6f8fa", "#5d636b"];
+  const COBRE = [k.mezColor("#6a3010", "#ff7a2a", enciende), k.mezColor("#d88a4a", "#ffd090", enciende), k.mezColor("#8c4a1e", "#ff9a40", enciende)];
+  // el imán de abajo
+  for (let y = -0.32; y <= -0.06; y += 0.02) relleno(aro(y, 0.3), GRIS);
+  // el cobre del centro y las aletas
+  for (let i = 0; i < 9; i++) {
+    const y = -0.04 + i * 0.065;
+    for (let yy = y; yy < y + 0.065; yy += 0.022) relleno(aro(yy, 0.17), COBRE);
+    relleno(aro(y + 0.03, 0.4), ALU);
+    const P = aro(y + 0.03, 0.4); if (P) { traza(g, P); g.strokeStyle = "rgba(40,44,50,0.6)"; g.lineWidth = 1.5; g.stroke(); }
+  }
+  // el imán de arriba
+  for (let y = 0.56; y <= 0.8; y += 0.02) relleno(aro(y, 0.3), GRIS);
+  // la antena
+  for (let y = 0.8; y <= 0.95; y += 0.015) relleno(aro(y, 0.08 - (y - 0.8) * 0.25), ["#8a8f96", "#f0f2f5", "#70757c"]);
+  const A = k.proyecta(cam, [mx, my + 0.95, mz]);
+  if (A && enciende > 0) {
+    g.save(); g.globalCompositeOperation = "lighter";
+    k.brillo(g, A.x, A.y, (F * 1.3) / A.z, ONDA, 0.95 * enciende);
+    const C = k.proyecta(cam, [mx, my + 0.25, mz]);
+    if (C) k.brillo(g, C.x, C.y, (F * 1.5) / C.z, "255,140,60", 0.6 * enciende);
+    g.restore();
+  }
+}
+// La guía de ondas: el conducto de metal que lleva las ondas de la antena a la tapa de mica.
+export const GUIA = { x0: W, x1: 2.45, y0: 0.95, y1: 1.12, z0: -0.7, z1: 0.0 };
+export function guia(g, cam, al = 1) {
+  const { x0, x1, y0, y1, z0, z1 } = GUIA;
+  const caras = [
+    [[x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]],
+    [[x1, y0, z0], [x1, y1, z0], [x1, y1, z1], [x1, y0, z1]],
+    [[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]],
+  ];
+  g.save();
+  for (const c of caras) { const P = poligono(cam, c); if (P.length < 3) continue; traza(g, P); g.fillStyle = `rgba(150,160,175,${0.35 * al})`; g.fill(); g.strokeStyle = `rgba(220,230,240,${0.7 * al})`; g.lineWidth = 2; g.stroke(); }
+  g.restore();
+}
+
+// ---------------------------------------------------------------- la carcasa del microondas, que se vuelve fantasma
+// Las caras de arriba y de la derecha, y las aristas. opaco (0-1): 1, sólida; 0, solo sus aristas de luz.
+export function carcasa(g, cam, opaco, aristas = 1) {
+  const { x0, x1, y0, y1 } = FUERA, z0 = -D - 0.25, z1 = FUERA.z;
+  const caras = [
+    { p: [[x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]], c: ["#4a4c52", "#2a2b30"] },
+    { p: [[x1, y0, z1], [x1, y1, z1], [x1, y1, z0], [x1, y0, z0]], c: ["#2a2b30", "#151518"] },
+  ];
+  g.save();
+  if (opaco > 0) for (const c of caras) {
+    const P = poligono(cam, c.p); if (P.length < 3) continue;
+    traza(g, P); const ys = P.map((p) => p.y), cg = g.createLinearGradient(0, Math.min(...ys), 0, Math.max(...ys));
+    cg.addColorStop(0, c.c[0]); cg.addColorStop(1, c.c[1]); g.globalAlpha = opaco; g.fillStyle = cg; g.fill();
+  }
+  g.globalAlpha = aristas;
+  const V = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  const E = [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]];
+  g.strokeStyle = `rgba(210,235,255,${0.25 + 0.45 * (1 - opaco)})`; g.lineWidth = 3;
+  for (const [a, b] of E) { const P = poligono(cam, [V[a], V[b], V[b]]); if (P.length >= 2) { g.beginPath(); g.moveTo(P[0].x, P[0].y); g.lineTo(P[1].x, P[1].y); g.stroke(); } }
+  g.restore();
 }

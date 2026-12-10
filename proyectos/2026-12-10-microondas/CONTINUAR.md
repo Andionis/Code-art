@@ -19,8 +19,8 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 3. La voz (una sola vez, con el guion cerrado)
 - [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook), hasta 7,84 s: borrador v1 enseñado
-  - [ ] escena 2 (el magnetrón y las ondas), hasta 19,2 s
+  - [x] escena 1 (el hook), hasta 7,84 s: «Apruebo» (v1)
+  - [ ] escena 2 (el magnetrón y las ondas), hasta 19,3 s: borrador v1 enseñado
   - [ ] escena 3 (el agua que baila), hasta 39,0 s
   - [ ] escena 4 (el plato y el centro frío), hasta 50,6 s
   - [ ] escena 5 (el chocolate y el cierre), hasta el final
