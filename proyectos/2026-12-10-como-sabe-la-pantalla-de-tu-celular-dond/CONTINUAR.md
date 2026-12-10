@@ -26,9 +26,9 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 3 (el dedo se roba la electricidad, hasta 29,9 s): «Sigue con el video»
   - [x] escena 4 (guantes y salchichas, hasta 39,2 s): «Apruebo»
   - [x] escena 5 (remate y cierre, hasta el final): «Apruebo y haz el video en calidad de una vez»
-- [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
+- [x] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
-- [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
+- [x] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
       propuesto
 
 ## Para seguir en un chat nuevo
