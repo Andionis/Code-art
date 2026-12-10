@@ -1,0 +1,49 @@
+{
+  "titulo": "¿Cómo sabe la pantalla de tu celular dónde la tocas?",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "¿Cómo sabe la pantalla de tu celular dónde la tocas?",
+      "clave": "tocas",
+      "hook": true
+    },
+    {
+      "texto": "Porque debajo del vidrio hay una red invisible de cables.",
+      "clave": "red",
+      "hook": true
+    },
+    {
+      "texto": "Unos van de lado a lado, otros de arriba abajo, y en cada cruce hay un poquito de electricidad esperando.",
+      "clave": "cruce"
+    },
+    {
+      "texto": "Y tu cuerpo conduce la electricidad, como el agua.",
+      "clave": "conduce"
+    },
+    {
+      "texto": "Así que, cuando apoyas el dedo, se roba un poquito de esa electricidad justo en los cruces que tocas.",
+      "clave": "roba"
+    },
+    {
+      "texto": "El celular revisa todos los cruces más de cien veces por segundo, y donde falta electricidad... ahí está tu dedo.",
+      "clave": "falta"
+    },
+    {
+      "texto": "Por eso con guantes no funciona: la tela no se roba nada.",
+      "clave": "guantes"
+    },
+    {
+      "texto": "Y por eso en Corea, con el frío, hubo gente que usaba salchichas para escribir en el celular.",
+      "clave": "salchichas"
+    },
+    {
+      "texto": "Así que tu pantalla no siente tu dedo: siente la electricidad que le quitas.",
+      "clave": "quitas"
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
+  ]
+}
