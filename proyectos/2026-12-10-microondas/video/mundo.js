@@ -33,13 +33,13 @@ export const W = 1.7, H = 1.15, D = 1.6; // la caja por dentro: x ±W, y ±H, z 
 export const SUELO = -H;
 const LAMPARA = [-W + 0.05, 0.75, -0.7];
 // La luz de dentro: cálida, más fuerte cerca de la lámpara, más oscura en las esquinas.
-function luzEn(X, frio = 0) {
+function luzEn(X, frio = 0, termica = 0) {
   const d = k.largo(k.res(X, LAMPARA));
   const l = 0.42 + 1.05 * Math.exp(-(d * d) / 5.5);
   const borde = Math.min(1, Math.min(W - Math.abs(X[0]), H - Math.abs(X[1]), D - Math.abs(X[2]) + (X[2] > 0 ? 9 : 0)) / 0.35 + 0.35);
   const s = l * (0.55 + 0.45 * borde);
   const c = k.mezRgb(`${Math.round(Math.min(255, 250 * s))},${Math.round(Math.min(255, 178 * s))},${Math.round(Math.min(255, 100 * s))}`, `${Math.round(130 * s)},${Math.round(190 * s)},${Math.round(250 * s)}`, frio);
-  return c;
+  return termica > 0 ? k.mezRgb(c, `${Math.round(25 * s)},${Math.round(25 * s)},${Math.round(120 * s)}`, termica) : c;
 }
 // Las cinco paredes, partidas en baldosas para que la luz cambie por ellas.
 const PAREDES = [
@@ -59,7 +59,7 @@ export function caja(g, cam, o = {}) {
       const u0 = i / pa.n, u1 = (i + 1) / pa.n, w0 = j / pa.m, w1 = (j + 1) / pa.m;
       const P = poligono(cam, [pa.p(u0, w0), pa.p(u1, w0), pa.p(u1, w1), pa.p(u0, w1)]);
       if (P.length < 3) continue;
-      const c = luzEn(pa.p((u0 + u1) / 2, (w0 + w1) / 2), frio);
+      const c = luzEn(pa.p((u0 + u1) / 2, (w0 + w1) / 2), frio, o.termica || 0);
       traza(g, P); g.fillStyle = `rgb(${c})`; g.fill(); g.strokeStyle = `rgb(${c})`; g.lineWidth = 1.5; g.stroke();
     }
   });
@@ -89,7 +89,7 @@ export function caja(g, cam, o = {}) {
 // ---------------------------------------------------------------- el plato de vidrio que gira y la sopa
 export const giro = (t) => 0.55 * t;
 const PLATO = 1.2, YPL = SUELO + 0.05;
-export function plato(g, cam, t) {
+export function plato(g, cam, t, o = {}) {
   // el aro de las ruedas, debajo
   const A = circulo(cam, [0, SUELO + 0.02, 0], 0.8, 40);
   if (A) { traza(g, A); g.strokeStyle = "rgba(40,25,15,0.35)"; g.lineWidth = 6; g.stroke(); }
@@ -97,7 +97,7 @@ export function plato(g, cam, t) {
   if (!P) return;
   traza(g, P);
   const xs = P.map((p) => p.x), x0 = Math.min(...xs), x1 = Math.max(...xs);
-  g.fillStyle = "rgba(190,235,215,0.22)"; g.fill();
+  g.fillStyle = o.termica ? "rgba(50,110,235,0.85)" : "rgba(190,235,215,0.22)"; g.fill();
   k.vidrio(g, x0, x1, 0.6);
   // el borde levantado del plato: un segundo aro, un poco más adentro
   const B = circulo(cam, [0, YPL + 0.01, 0], PLATO * 0.9, 56);
@@ -395,6 +395,7 @@ export function ondas(g, cam, t, o) {
   if (t < sale || al <= 0) return;
   const sopa = [0, NIVEL, 0];
   g.save(); g.globalCompositeOperation = "lighter"; g.lineCap = "round"; g.lineJoin = "round";
+  const A0 = g.globalAlpha;
   for (let i = 0; i < n; i++) {
     const te = sale + i * cada;
     if (t < te) continue;
@@ -406,7 +407,10 @@ export function ondas(g, cam, t, o) {
     for (let j = 0; j <= 32; j++) { const tt = t - (j / 32) * 0.3; if (tt < te) break; const q = k.proyecta(cam, pos(tt)); if (q) pts.push(q); }
     const cab = pts[0];
     if (!cab) continue;
-    const r = (F * 0.07) / cab.z * (1 - 0.6 * va);
+    const cerca = Math.min(1, Math.max(0, (cab.z - 1.0) / 0.9));
+    if (cerca <= 0) continue;
+    g.globalAlpha = A0 * cerca;
+    const r = Math.min(40, (F * 0.07) / cab.z) * (1 - 0.6 * va);
     const nace = k.entra(k.tramo(t, te, te + 0.15));
     for (const [ancho, col] of [[r * 1.6, `rgba(${ONDA},${0.18 * al})`], [r * 0.5, `rgba(${ONDA},${0.7 * al})`], [r * 0.18, `rgba(235,255,255,${0.9 * al})`]]) {
       g.strokeStyle = col; g.lineWidth = Math.max(1, ancho * nace); g.beginPath();
