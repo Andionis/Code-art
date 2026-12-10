@@ -1,0 +1,1478 @@
+{
+  "firma": "e75ec2e52950",
+  "duracion": 64.24,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Cómo calienta la comida un microondas, si adentro no hay fuego?",
+      "clave": "fuego",
+      "inicio": 0,
+      "fin": 3.8
+    },
+    {
+      "n": 2,
+      "texto": "No la calienta: hace que la comida se caliente sola.",
+      "clave": "sola",
+      "inicio": 4.08,
+      "fin": 7.6
+    },
+    {
+      "n": 3,
+      "texto": "Atrás hay un tubo, el magnetrón, que dispara ondas invisibles, como las de la radio.",
+      "clave": "ondas",
+      "inicio": 7.84,
+      "fin": 13.44
+    },
+    {
+      "n": 4,
+      "texto": "Rebotan en las paredes de metal, como una pelota en una cancha cerrada, hasta que la comida se las traga.",
+      "clave": "rebotan",
+      "inicio": 13.52,
+      "fin": 18.96
+    },
+    {
+      "n": 5,
+      "texto": "Y la comida está llena de agua: millones de moléculas con un lado positivo y otro negativo, como pequeños imanes.",
+      "clave": "imanes",
+      "inicio": 19.36,
+      "fin": 25.92
+    },
+    {
+      "n": 6,
+      "texto": "La onda las jala hacia un lado y hacia el otro, más de dos mil millones de veces por segundo.",
+      "clave": "millones",
+      "inicio": 26.4,
+      "fin": 31.76
+    },
+    {
+      "n": 7,
+      "texto": "Giran, chocan y se frotan entre ellas, como cuando te frotas las manos en invierno.",
+      "clave": "frotan",
+      "inicio": 32.24,
+      "fin": 36.88
+    },
+    {
+      "n": 8,
+      "texto": "Ese roce es el calor.",
+      "clave": "calor",
+      "inicio": 37.12,
+      "fin": 39.04
+    },
+    {
+      "n": 9,
+      "texto": "Por eso el plato de vidrio casi no se calienta: no tiene agua que sacudir.",
+      "clave": "vidrio",
+      "inicio": 39.08,
+      "fin": 43.28
+    },
+    {
+      "n": 10,
+      "texto": "Y por eso el centro queda frío: las ondas solo entran unos centímetros, y el resto se calienta de afuera hacia adentro.",
+      "clave": "centro",
+      "inicio": 43.36,
+      "fin": 50.64
+    },
+    {
+      "n": 11,
+      "texto": "Se descubrió cuando a un ingeniero se le derritió un chocolate en el bolsillo, al lado de un radar.",
+      "clave": "chocolate",
+      "inicio": 50.68,
+      "fin": 55.92
+    },
+    {
+      "n": 12,
+      "texto": "Así que el microondas no cocina: pone a bailar el agua de tu comida hasta que hierve.",
+      "clave": "bailar",
+      "inicio": 56,
+      "fin": 61.2
+    },
+    {
+      "n": 13,
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo",
+      "inicio": 61.32,
+      "fin": 63.44
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "calienta",
+      "inicio": 0.4,
+      "fin": 0.76,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 0.8,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "comida",
+      "inicio": 0.96,
+      "fin": 1.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 1.32,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "microondas,",
+      "inicio": 1.52,
+      "fin": 2.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 2.4,
+      "fin": 2.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "adentro",
+      "inicio": 2.56,
+      "fin": 2.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 2.92,
+      "fin": 2.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 3.04,
+      "fin": 3.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "fuego?",
+      "inicio": 3.16,
+      "fin": 3.8,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "No",
+      "inicio": 4.08,
+      "fin": 4.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 4.24,
+      "fin": 4.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "calienta:",
+      "inicio": 4.4,
+      "fin": 5.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "hace",
+      "inicio": 5.4,
+      "fin": 5.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 5.68,
+      "fin": 5.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 5.8,
+      "fin": 5.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "comida",
+      "inicio": 5.92,
+      "fin": 6.24,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 6.32,
+      "fin": 6.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "caliente",
+      "inicio": 6.48,
+      "fin": 6.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "sola.",
+      "inicio": 7.04,
+      "fin": 7.6,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Atrás",
+      "inicio": 7.84,
+      "fin": 8.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.4,
+      "fin": 8.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 8.56,
+      "fin": 8.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tubo,",
+      "inicio": 8.72,
+      "fin": 9.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 9.24,
+      "fin": 9.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "magnetrón,",
+      "inicio": 9.36,
+      "fin": 10.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 10.28,
+      "fin": 10.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dispara",
+      "inicio": 10.4,
+      "fin": 10.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ondas",
+      "inicio": 10.88,
+      "fin": 11.2,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "invisibles,",
+      "inicio": 11.28,
+      "fin": 12.08,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 12.16,
+      "fin": 12.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 12.32,
+      "fin": 12.4,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 12.44,
+      "fin": 12.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 12.56,
+      "fin": 12.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "radio.",
+      "inicio": 12.64,
+      "fin": 13.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Rebotan",
+      "inicio": 13.52,
+      "fin": 13.84,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 13.92,
+      "fin": 13.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 14,
+      "fin": 14.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "paredes",
+      "inicio": 14.16,
+      "fin": 14.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 14.52,
+      "fin": 14.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "metal,",
+      "inicio": 14.64,
+      "fin": 15.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 15.2,
+      "fin": 15.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 15.36,
+      "fin": 15.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pelota",
+      "inicio": 15.52,
+      "fin": 15.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 15.88,
+      "fin": 15.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 16,
+      "fin": 16.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cancha",
+      "inicio": 16.16,
+      "fin": 16.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cerrada,",
+      "inicio": 16.48,
+      "fin": 17.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 17.24,
+      "fin": 17.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 17.48,
+      "fin": 17.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 17.6,
+      "fin": 17.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "comida",
+      "inicio": 17.68,
+      "fin": 18.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 18.16,
+      "fin": 18.24,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 18.36,
+      "fin": 18.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "traga.",
+      "inicio": 18.56,
+      "fin": 18.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.36,
+      "fin": 19.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 19.48,
+      "fin": 19.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "comida",
+      "inicio": 19.6,
+      "fin": 19.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 20,
+      "fin": 20.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "llena",
+      "inicio": 20.32,
+      "fin": 20.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 20.6,
+      "fin": 20.64,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "agua:",
+      "inicio": 20.72,
+      "fin": 21.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 21.52,
+      "fin": 22,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 22.08,
+      "fin": 22.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "moléculas",
+      "inicio": 22.24,
+      "fin": 22.64,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 22.72,
+      "fin": 22.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 22.88,
+      "fin": 22.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "lado",
+      "inicio": 23.013,
+      "fin": 23.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "positivo",
+      "inicio": 23.2,
+      "fin": 23.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 23.84,
+      "fin": 23.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "otro",
+      "inicio": 24,
+      "fin": 24.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "negativo,",
+      "inicio": 24.24,
+      "fin": 24.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 24.88,
+      "fin": 24.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 25.04,
+      "fin": 25.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "imanes.",
+      "inicio": 25.44,
+      "fin": 25.92,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "La",
+      "inicio": 26.4,
+      "fin": 26.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "onda",
+      "inicio": 26.56,
+      "fin": 26.8,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 26.92,
+      "fin": 27.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "jala",
+      "inicio": 27.08,
+      "fin": 27.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 27.44,
+      "fin": 27.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 27.64,
+      "fin": 27.68,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "lado",
+      "inicio": 27.76,
+      "fin": 28.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 28.16,
+      "fin": 28.2,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 28.24,
+      "fin": 28.4,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 28.48,
+      "fin": 28.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "otro,",
+      "inicio": 28.64,
+      "fin": 29.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 29.16,
+      "fin": 29.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 29.36,
+      "fin": 29.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.6,
+      "fin": 29.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mil",
+      "inicio": 29.92,
+      "fin": 30.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 30.16,
+      "fin": 30.64,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 30.72,
+      "fin": 30.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "veces",
+      "inicio": 30.8,
+      "fin": 31.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 31.12,
+      "fin": 31.2,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 31.28,
+      "fin": 31.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Giran,",
+      "inicio": 32.24,
+      "fin": 32.88,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "chocan",
+      "inicio": 32.92,
+      "fin": 33.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 33.36,
+      "fin": 33.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 33.44,
+      "fin": 33.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "frotan",
+      "inicio": 33.6,
+      "fin": 33.92,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "entre",
+      "inicio": 34,
+      "fin": 34.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ellas,",
+      "inicio": 34.32,
+      "fin": 34.8,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 34.88,
+      "fin": 34.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 35.04,
+      "fin": 35.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 35.28,
+      "fin": 35.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "frotas",
+      "inicio": 35.36,
+      "fin": 35.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 35.72,
+      "fin": 35.76,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "manos",
+      "inicio": 35.84,
+      "fin": 36.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 36.12,
+      "fin": 36.16,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "invierno.",
+      "inicio": 36.24,
+      "fin": 36.88,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Ese",
+      "inicio": 37.12,
+      "fin": 37.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "roce",
+      "inicio": 37.44,
+      "fin": 37.84,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 37.92,
+      "fin": 38.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 38.16,
+      "fin": 38.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "calor.",
+      "inicio": 38.36,
+      "fin": 39.04,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Por",
+      "inicio": 39.08,
+      "fin": 39.12,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 39.2,
+      "fin": 39.36,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 39.44,
+      "fin": 39.52,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "plato",
+      "inicio": 39.56,
+      "fin": 39.76,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 39.84,
+      "fin": 39.88,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "vidrio",
+      "inicio": 39.92,
+      "fin": 40.32,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "casi",
+      "inicio": 40.36,
+      "fin": 40.64,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 40.68,
+      "fin": 40.72,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 40.8,
+      "fin": 40.88,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "calienta:",
+      "inicio": 40.96,
+      "fin": 41.6,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 41.68,
+      "fin": 41.76,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 41.84,
+      "fin": 42,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "agua",
+      "inicio": 42.08,
+      "fin": 42.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 42.32,
+      "fin": 42.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "sacudir.",
+      "inicio": 42.44,
+      "fin": 43.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 43.36,
+      "fin": 43.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 43.52,
+      "fin": 43.6,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 43.72,
+      "fin": 43.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 43.88,
+      "fin": 43.92,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "centro",
+      "inicio": 44,
+      "fin": 44.32,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "queda",
+      "inicio": 44.48,
+      "fin": 44.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "frío:",
+      "inicio": 44.68,
+      "fin": 45.36,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 45.44,
+      "fin": 45.6,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ondas",
+      "inicio": 45.68,
+      "fin": 46,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "solo",
+      "inicio": 46.08,
+      "fin": 46.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "entran",
+      "inicio": 46.32,
+      "fin": 46.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "unos",
+      "inicio": 46.72,
+      "fin": 46.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 46.92,
+      "fin": 47.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 47.707,
+      "fin": 47.733,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 47.76,
+      "fin": 47.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "resto",
+      "inicio": 47.96,
+      "fin": 48.16,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 48.24,
+      "fin": 48.32,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "calienta",
+      "inicio": 48.4,
+      "fin": 48.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 48.8,
+      "fin": 48.88,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "afuera",
+      "inicio": 49,
+      "fin": 49.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 49.48,
+      "fin": 49.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "adentro.",
+      "inicio": 49.76,
+      "fin": 50.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Se",
+      "inicio": 50.68,
+      "fin": 50.72,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 50.8,
+      "fin": 51.28,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 51.36,
+      "fin": 51.6,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 51.64,
+      "fin": 51.68,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 51.72,
+      "fin": 51.76,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "ingeniero",
+      "inicio": 51.92,
+      "fin": 52.32,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 52.36,
+      "fin": 52.4,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 52.44,
+      "fin": 52.48,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "derritió",
+      "inicio": 52.56,
+      "fin": 52.96,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 53,
+      "fin": 53.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 53.12,
+      "fin": 53.52,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 53.56,
+      "fin": 53.6,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 53.68,
+      "fin": 53.72,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "bolsillo,",
+      "inicio": 53.76,
+      "fin": 54.32,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 54.44,
+      "fin": 54.56,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "lado",
+      "inicio": 54.64,
+      "fin": 54.8,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 54.84,
+      "fin": 54.88,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 54.96,
+      "fin": 55.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "radar.",
+      "inicio": 55.16,
+      "fin": 55.92,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 56,
+      "fin": 56.12,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 56.16,
+      "fin": 56.24,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 56.28,
+      "fin": 56.32,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "microondas",
+      "inicio": 56.44,
+      "fin": 57.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 57.08,
+      "fin": 57.12,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "cocina:",
+      "inicio": 57.2,
+      "fin": 58,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "pone",
+      "inicio": 58.12,
+      "fin": 58.24,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 58.28,
+      "fin": 58.32,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "bailar",
+      "inicio": 58.36,
+      "fin": 58.8,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "el",
+      "inicio": 58.88,
+      "fin": 58.96,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "agua",
+      "inicio": 59.08,
+      "fin": 59.2,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 59.24,
+      "fin": 59.28,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 59.36,
+      "fin": 59.44,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "comida",
+      "inicio": 59.52,
+      "fin": 59.84,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 59.88,
+      "fin": 60.08,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 60.16,
+      "fin": 60.24,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "hierve.",
+      "inicio": 60.32,
+      "fin": 61.2,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 61.32,
+      "fin": 61.76,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 61.787,
+      "fin": 61.813,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 61.84,
+      "fin": 61.92,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 62,
+      "fin": 62.16,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 62.24,
+      "fin": 62.32,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 62.36,
+      "fin": 62.4,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "pueda",
+      "inicio": 62.48,
+      "fin": 62.64,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 62.76,
+      "fin": 63.44,
+      "frase": 13,
+      "clave": false
+    }
+  ]
+}

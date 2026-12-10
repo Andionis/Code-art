@@ -5,7 +5,8 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Lo decidido (con las palabras del creador)
 
--
+- Guion: «Apruebo» (13 frases).
+- Voz: Liam (TX3LPaxmHKxFdv7VOQHJ), como en el video de los mocos: el plan gratis de ElevenLabs no deja la voz latina por defecto.
 
 ## Pendiente del creador
 
@@ -13,12 +14,16 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
-- [ ] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
-- [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas
+- [x] 1. La idea y los datos → idea.md
+- [x] 2. El guion → guion.json, **aprobado por el creador**
+- [x] 3. La voz (una sola vez, con el guion cerrado)
+- [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook)
+  - [ ] escena 1 (el hook), hasta 7,84 s: borrador v1 enseñado
+  - [ ] escena 2 (el magnetrón y las ondas), hasta 19,2 s
+  - [ ] escena 3 (el agua que baila), hasta 39,0 s
+  - [ ] escena 4 (el plato y el centro frío), hasta 50,6 s
+  - [ ] escena 5 (el chocolate y el cierre), hasta el final
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,

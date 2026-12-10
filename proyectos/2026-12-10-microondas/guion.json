@@ -2,6 +2,7 @@
   "titulo": "Cómo calienta la comida un microondas",
   "idioma": "es",
   "subtitulos": "arriba",
+  "voz": { "id": "TX3LPaxmHKxFdv7VOQHJ" },
   "frases": [
     { "texto": "¿Cómo calienta la comida un microondas, si adentro no hay fuego?", "clave": "fuego", "hook": true },
     { "texto": "No la calienta: hace que la comida se caliente sola.", "clave": "sola", "hook": true },
