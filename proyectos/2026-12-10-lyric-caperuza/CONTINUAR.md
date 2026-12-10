@@ -33,3 +33,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Fondo: su grabación de pantalla (horizontal). Formato del video: 1080 × 848 (lo pidió): fondo escalado a 1112 × 848 y recortado al centro (fondo/formato.json).
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/Caperuza v1 (borrador).mp4
+- [x] Borrador v2 (pidió): con los signos de interrogación (¿ ?) en la letra (video/planos/01-letra.js ya no los quita).

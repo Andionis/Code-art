@@ -54,7 +54,7 @@ function fondo(g, t) {
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
 const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH * 0.62;
 const fuente = `${TAM}px SofiaXC`;
-const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
+const limpia = (s) => s.replace(/[.,:"¡!]/g, "").toUpperCase();
 
 // los trozos: cada frase, en grupos de 3 palabras como mucho, repartidos por igual
 const trozos = [];
