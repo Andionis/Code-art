@@ -319,32 +319,33 @@ export function puerta(g, cam, t, o = {}) {
 // 104,5°. ang: hacia dónde apuntan los hidrógenos. carga (0-1): cuánto se ven los signos y el brillo de cada lado.
 // calor (0-1): se pone al rojo.
 export function molecula(g, x, y, r, ang, o = {}) {
-  const carga = o.carga || 0, calor = o.calor || 0, al = o.al ?? 1;
+  const carga = o.carga || 0, calor = o.calor || 0, al = o.al ?? 1, mas = o.mas ?? carga, menos = o.menos ?? carga;
   if (al <= 0 || r < 1) return;
   g.save(); g.globalAlpha *= al;
   const ab = 0.912; // la mitad de 104,5° en radianes
-  const hs = [-1, 1].map((s) => [x + Math.cos(ang + s * ab) * r * 0.95, y + Math.sin(ang + s * ab) * r * 0.95]);
+  const hs = [-1, 1].map((s) => [x + Math.cos(ang + s * ab) * r * 1.22, y + Math.sin(ang + s * ab) * r * 1.22]);
   const esfera = (cx, cy, rr, c0, c1, c2) => {
     const rg = g.createRadialGradient(cx - rr * 0.35, cy - rr * 0.4, rr * 0.08, cx, cy, rr);
     rg.addColorStop(0, c0); rg.addColorStop(0.55, c1); rg.addColorStop(1, c2);
     g.fillStyle = rg; g.beginPath(); g.arc(cx, cy, rr, 0, 6.2832); g.fill();
   };
   // los brillos de cada carga, detrás
-  if (carga > 0) {
+  if (mas > 0 || menos > 0) {
     g.save(); g.globalCompositeOperation = "lighter";
-    k.brillo(g, x - Math.cos(ang) * r * 0.5, y - Math.sin(ang) * r * 0.5, r * 3.2, "90,150,255", 0.5 * carga);
-    k.brillo(g, (hs[0][0] + hs[1][0]) / 2, (hs[0][1] + hs[1][1]) / 2, r * 2.6, "255,90,80", 0.5 * carga);
+    k.brillo(g, x - Math.cos(ang) * r * 0.5, y - Math.sin(ang) * r * 0.5, r * 3.2, "90,150,255", 0.55 * menos);
+    k.brillo(g, (hs[0][0] + hs[1][0]) / 2, (hs[0][1] + hs[1][1]) / 2, r * 2.6, "255,90,80", 0.55 * mas);
     g.restore();
   }
-  const caliente = (a, b) => k.mezColor(a, b, calor);
+  const caliente = (a, b) => k.mezColor(a, b, Math.pow(calor, 2.5));
   // los hidrógenos que quedan detrás del oxígeno, primero
   for (const h of hs) esfera(h[0], h[1], r * 0.62, caliente("#ffe1dc", "#fff1c8"), caliente("#ff7a6e", "#ffa03a"), caliente("#a8282a", "#c2380c"));
   esfera(x, y, r, caliente("#cfe2ff", "#ffe6b0"), caliente("#3c7cf0", "#ff6a2a"), caliente("#102a78", "#8a1406"));
   // los signos
-  if (carga > 0) {
-    g.save(); g.globalAlpha *= carga; g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle";
-    g.font = `800 ${r * 0.9}px Figtree`; g.fillText("−", x - Math.cos(ang) * r * 0.15, y - Math.sin(ang) * r * 0.15 + r * 0.04);
-    g.font = `800 ${r * 0.6}px Figtree`; for (const h of hs) g.fillText("+", h[0], h[1] + r * 0.03);
+  if ((mas > 0 || menos > 0) && r > 9) {
+    g.save(); g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle";
+    const a0 = g.globalAlpha;
+    g.globalAlpha = a0 * menos; g.font = `800 ${r * 0.9}px Figtree`; g.fillText("−", x - Math.cos(ang) * r * 0.15, y - Math.sin(ang) * r * 0.15 + r * 0.04);
+    g.globalAlpha = a0 * mas; g.font = `800 ${r * 0.6}px Figtree`; for (const h of hs) g.fillText("+", h[0], h[1] + r * 0.03);
     g.restore();
   }
   if (calor > 0) { g.save(); g.globalCompositeOperation = "lighter"; k.brillo(g, x, y, r * 4, "255,120,40", 0.45 * calor); g.restore(); }
