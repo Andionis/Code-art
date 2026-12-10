@@ -2,6 +2,9 @@
   "titulo": "¿Cómo sabe la pantalla de tu celular dónde la tocas?",
   "idioma": "es",
   "subtitulos": "arriba",
+  "voz": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ"
+  },
   "frases": [
     {
       "texto": "¿Cómo sabe la pantalla de tu celular dónde la tocas?",

@@ -1,0 +1,714 @@
+{
+  "firma": "6ff290a8e97c",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "sabe",
+      "inicio": 0.32,
+      "fin": 0.56
+    },
+    {
+      "texto": "la",
+      "inicio": 0.6,
+      "fin": 0.64
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 0.72,
+      "fin": 1.12
+    },
+    {
+      "texto": "de",
+      "inicio": 1.16,
+      "fin": 1.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.28,
+      "fin": 1.32
+    },
+    {
+      "texto": "celular",
+      "inicio": 1.36,
+      "fin": 1.76
+    },
+    {
+      "texto": "dónde",
+      "inicio": 1.92,
+      "fin": 2.16
+    },
+    {
+      "texto": "la",
+      "inicio": 2.2,
+      "fin": 2.24
+    },
+    {
+      "texto": "tocas?",
+      "inicio": 2.32,
+      "fin": 3.2
+    },
+    {
+      "texto": "Porque",
+      "inicio": 3.28,
+      "fin": 3.44
+    },
+    {
+      "texto": "debajo",
+      "inicio": 3.52,
+      "fin": 3.76
+    },
+    {
+      "texto": "del",
+      "inicio": 3.84,
+      "fin": 3.92
+    },
+    {
+      "texto": "vidrio",
+      "inicio": 4,
+      "fin": 4.4
+    },
+    {
+      "texto": "hay",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "texto": "una",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "texto": "red",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "invisible",
+      "inicio": 5.12,
+      "fin": 5.68
+    },
+    {
+      "texto": "de",
+      "inicio": 5.72,
+      "fin": 5.76
+    },
+    {
+      "texto": "cables.",
+      "inicio": 5.84,
+      "fin": 6.56
+    },
+    {
+      "texto": "Unos",
+      "inicio": 6.8,
+      "fin": 7.04
+    },
+    {
+      "texto": "van",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "de",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "lado",
+      "inicio": 7.4,
+      "fin": 7.6
+    },
+    {
+      "texto": "a",
+      "inicio": 7.627,
+      "fin": 7.653
+    },
+    {
+      "texto": "lado,",
+      "inicio": 7.68,
+      "fin": 8.24
+    },
+    {
+      "texto": "otros",
+      "inicio": 8.44,
+      "fin": 8.64
+    },
+    {
+      "texto": "de",
+      "inicio": 8.68,
+      "fin": 8.72
+    },
+    {
+      "texto": "arriba",
+      "inicio": 8.8,
+      "fin": 9.04
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 9.28,
+      "fin": 9.84
+    },
+    {
+      "texto": "y",
+      "inicio": 9.88,
+      "fin": 9.92
+    },
+    {
+      "texto": "en",
+      "inicio": 10,
+      "fin": 10.16
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.2,
+      "fin": 10.4
+    },
+    {
+      "texto": "cruce",
+      "inicio": 10.48,
+      "fin": 10.88
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.96,
+      "fin": 11.12
+    },
+    {
+      "texto": "un",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "texto": "poquito",
+      "inicio": 11.36,
+      "fin": 11.84
+    },
+    {
+      "texto": "de",
+      "inicio": 11.92,
+      "fin": 12.053
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 12.187,
+      "fin": 12.56
+    },
+    {
+      "texto": "esperando.",
+      "inicio": 12.72,
+      "fin": 13.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.547,
+      "fin": 13.573
+    },
+    {
+      "texto": "tu",
+      "inicio": 13.6,
+      "fin": 13.76
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 13.8,
+      "fin": 14.16
+    },
+    {
+      "texto": "conduce",
+      "inicio": 14.28,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "texto": "electricidad,",
+      "inicio": 15,
+      "fin": 15.68
+    },
+    {
+      "texto": "como",
+      "inicio": 15.76,
+      "fin": 15.84
+    },
+    {
+      "texto": "el",
+      "inicio": 15.88,
+      "fin": 15.92
+    },
+    {
+      "texto": "agua.",
+      "inicio": 16,
+      "fin": 16.64
+    },
+    {
+      "texto": "Así",
+      "inicio": 16.72,
+      "fin": 16.84
+    },
+    {
+      "texto": "que,",
+      "inicio": 16.88,
+      "fin": 17.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 17.24,
+      "fin": 17.44
+    },
+    {
+      "texto": "apoyas",
+      "inicio": 17.52,
+      "fin": 17.84
+    },
+    {
+      "texto": "el",
+      "inicio": 17.88,
+      "fin": 17.92
+    },
+    {
+      "texto": "dedo,",
+      "inicio": 18,
+      "fin": 18.48
+    },
+    {
+      "texto": "se",
+      "inicio": 18.52,
+      "fin": 18.56
+    },
+    {
+      "texto": "roba",
+      "inicio": 18.64,
+      "fin": 18.96
+    },
+    {
+      "texto": "un",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "poquito",
+      "inicio": 19.24,
+      "fin": 19.68
+    },
+    {
+      "texto": "de",
+      "inicio": 19.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "esa",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 20,
+      "fin": 20.64
+    },
+    {
+      "texto": "justo",
+      "inicio": 20.72,
+      "fin": 21.08
+    },
+    {
+      "texto": "en",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "los",
+      "inicio": 21.24,
+      "fin": 21.28
+    },
+    {
+      "texto": "cruces",
+      "inicio": 21.36,
+      "fin": 21.68
+    },
+    {
+      "texto": "que",
+      "inicio": 21.72,
+      "fin": 21.76
+    },
+    {
+      "texto": "tocas.",
+      "inicio": 21.84,
+      "fin": 22.72
+    },
+    {
+      "texto": "El",
+      "inicio": 22.76,
+      "fin": 22.8
+    },
+    {
+      "texto": "celular",
+      "inicio": 22.88,
+      "fin": 23.28
+    },
+    {
+      "texto": "revisa",
+      "inicio": 23.36,
+      "fin": 23.76
+    },
+    {
+      "texto": "todos",
+      "inicio": 23.84,
+      "fin": 24.08
+    },
+    {
+      "texto": "los",
+      "inicio": 24.16,
+      "fin": 24.24
+    },
+    {
+      "texto": "cruces",
+      "inicio": 24.32,
+      "fin": 24.64
+    },
+    {
+      "texto": "más",
+      "inicio": 24.72,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 25,
+      "fin": 25.12
+    },
+    {
+      "texto": "cien",
+      "inicio": 25.16,
+      "fin": 25.36
+    },
+    {
+      "texto": "veces",
+      "inicio": 25.44,
+      "fin": 25.76
+    },
+    {
+      "texto": "por",
+      "inicio": 25.84,
+      "fin": 25.92
+    },
+    {
+      "texto": "segundo,",
+      "inicio": 26,
+      "fin": 26.64
+    },
+    {
+      "texto": "y",
+      "inicio": 26.68,
+      "fin": 26.72
+    },
+    {
+      "texto": "donde",
+      "inicio": 26.8,
+      "fin": 27.04
+    },
+    {
+      "texto": "falta",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "electricidad...",
+      "inicio": 27.48,
+      "fin": 28.4
+    },
+    {
+      "texto": "ahí",
+      "inicio": 28.52,
+      "fin": 28.68
+    },
+    {
+      "texto": "está",
+      "inicio": 28.72,
+      "fin": 28.92
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.96,
+      "fin": 29.04
+    },
+    {
+      "texto": "dedo.",
+      "inicio": 29.12,
+      "fin": 29.84
+    },
+    {
+      "texto": "Por",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "texto": "eso",
+      "inicio": 30.08,
+      "fin": 30.16
+    },
+    {
+      "texto": "con",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "guantes",
+      "inicio": 30.44,
+      "fin": 30.88
+    },
+    {
+      "texto": "no",
+      "inicio": 30.96,
+      "fin": 31.04
+    },
+    {
+      "texto": "funciona:",
+      "inicio": 31.12,
+      "fin": 31.84
+    },
+    {
+      "texto": "la",
+      "inicio": 31.88,
+      "fin": 31.92
+    },
+    {
+      "texto": "tela",
+      "inicio": 32.08,
+      "fin": 32.48
+    },
+    {
+      "texto": "no",
+      "inicio": 32.56,
+      "fin": 32.64
+    },
+    {
+      "texto": "se",
+      "inicio": 32.72,
+      "fin": 32.8
+    },
+    {
+      "texto": "roba",
+      "inicio": 32.88,
+      "fin": 33.12
+    },
+    {
+      "texto": "nada.",
+      "inicio": 33.2,
+      "fin": 33.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.96,
+      "fin": 34
+    },
+    {
+      "texto": "por",
+      "inicio": 34.08,
+      "fin": 34.16
+    },
+    {
+      "texto": "eso",
+      "inicio": 34.24,
+      "fin": 34.32
+    },
+    {
+      "texto": "en",
+      "inicio": 34.4,
+      "fin": 34.48
+    },
+    {
+      "texto": "Corea,",
+      "inicio": 34.64,
+      "fin": 34.96
+    },
+    {
+      "texto": "con",
+      "inicio": 35.04,
+      "fin": 35.12
+    },
+    {
+      "texto": "el",
+      "inicio": 35.16,
+      "fin": 35.2
+    },
+    {
+      "texto": "frío,",
+      "inicio": 35.28,
+      "fin": 35.84
+    },
+    {
+      "texto": "hubo",
+      "inicio": 35.92,
+      "fin": 36.08
+    },
+    {
+      "texto": "gente",
+      "inicio": 36.16,
+      "fin": 36.32
+    },
+    {
+      "texto": "que",
+      "inicio": 36.4,
+      "fin": 36.44
+    },
+    {
+      "texto": "usaba",
+      "inicio": 36.48,
+      "fin": 36.72
+    },
+    {
+      "texto": "salchichas",
+      "inicio": 36.8,
+      "fin": 37.44
+    },
+    {
+      "texto": "para",
+      "inicio": 37.52,
+      "fin": 37.6
+    },
+    {
+      "texto": "escribir",
+      "inicio": 37.68,
+      "fin": 38
+    },
+    {
+      "texto": "en",
+      "inicio": 38.08,
+      "fin": 38.16
+    },
+    {
+      "texto": "el",
+      "inicio": 38.2,
+      "fin": 38.24
+    },
+    {
+      "texto": "celular.",
+      "inicio": 38.32,
+      "fin": 39.2
+    },
+    {
+      "texto": "Así",
+      "inicio": 39.28,
+      "fin": 39.4
+    },
+    {
+      "texto": "que",
+      "inicio": 39.44,
+      "fin": 39.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 39.6,
+      "fin": 39.68
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 39.76,
+      "fin": 40.16
+    },
+    {
+      "texto": "no",
+      "inicio": 40.24,
+      "fin": 40.32
+    },
+    {
+      "texto": "siente",
+      "inicio": 40.48,
+      "fin": 40.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 40.88,
+      "fin": 40.96
+    },
+    {
+      "texto": "dedo:",
+      "inicio": 41.04,
+      "fin": 41.6
+    },
+    {
+      "texto": "siente",
+      "inicio": 41.64,
+      "fin": 41.92
+    },
+    {
+      "texto": "la",
+      "inicio": 42,
+      "fin": 42.04
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 42.08,
+      "fin": 42.8
+    },
+    {
+      "texto": "que",
+      "inicio": 42.84,
+      "fin": 42.88
+    },
+    {
+      "texto": "le",
+      "inicio": 42.96,
+      "fin": 43.04
+    },
+    {
+      "texto": "quitas.",
+      "inicio": 43.12,
+      "fin": 43.92
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 44.04,
+      "fin": 44.4
+    },
+    {
+      "texto": "a",
+      "inicio": 44.44,
+      "fin": 44.48
+    },
+    {
+      "texto": "un",
+      "inicio": 44.52,
+      "fin": 44.56
+    },
+    {
+      "texto": "amigo",
+      "inicio": 44.64,
+      "fin": 44.88
+    },
+    {
+      "texto": "que",
+      "inicio": 44.92,
+      "fin": 44.96
+    },
+    {
+      "texto": "le",
+      "inicio": 45,
+      "fin": 45.04
+    },
+    {
+      "texto": "pueda",
+      "inicio": 45.12,
+      "fin": 45.28
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 45.4,
+      "fin": 46.08
+    }
+  ]
+}
