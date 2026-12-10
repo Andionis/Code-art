@@ -20,8 +20,8 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 3. La voz (una sola vez, con el guion cerrado)
 - [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook, hasta 6,7 s)
-  - [ ] escena 2 (la red, hasta 13,5 s)
+  - [x] escena 1 (el hook, hasta 6,7 s): «Apruebo»
+  - [x] escena 2 (la red, hasta 13,5 s): «Apruebo»
   - [ ] escena 3 (el dedo se roba la electricidad, hasta 29,9 s)
   - [ ] escena 4 (guantes y salchichas, hasta 39,2 s)
   - [ ] escena 5 (remate y cierre, hasta el final)

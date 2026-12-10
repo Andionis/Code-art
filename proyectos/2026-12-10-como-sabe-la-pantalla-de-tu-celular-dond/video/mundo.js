@@ -140,8 +140,8 @@ export function bolita(g, x, y, r, c = 1, oscuro = 0) {
   const vivo = c * (1 - oscuro);
   if (oscuro > 0.01) {
     g.save(); g.globalAlpha *= Math.min(1, oscuro) * c;
-    g.fillStyle = "rgba(4,8,20,0.9)"; g.beginPath(); g.arc(x, y, r * 1.5, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = "rgba(255,214,90,0.35)"; g.lineWidth = 2; g.beginPath(); g.arc(x, y, r * 1.5, 0, Math.PI * 1.98); g.stroke();
+    g.fillStyle = "rgba(4,8,20,0.92)"; g.beginPath(); g.arc(x, y, r * 2.2, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = "rgba(255,214,90,0.4)"; g.lineWidth = 2; g.beginPath(); g.arc(x, y, r * 1.2, 0, Math.PI * 1.98); g.stroke();
     g.restore();
   }
   if (vivo <= 0.01) return;
@@ -200,4 +200,107 @@ export function ondaToque(g, x, y, u, tam = 1, rgb = "160,240,255") {
   }
   g.restore();
   k.brillo(g, x, y, 420 * tam, rgb, 0.9 * Math.exp(-u * 4));
+}
+
+// ------------------------------------------------------------------ el dedo por dentro (translúcido)
+// Un dedo de vidrio rosado: la yema en (x, y); el resto sale hacia ang (0 = hacia abajo, π = hacia arriba). W: ancho.
+// o.nivel: cuánta electricidad lleva dentro (0..1, se llena desde la base hacia la yema; con o.desdeYema, al revés).
+// o.agua: lo que ondula (0..1). o.al: lo que se ve. o.corre: la luz corre hacia la yema (1) o hacia la base (-1).
+// el dedo que apunta (la yema en 0,0 y el resto hacia +y), y si mano, el puño y el pulgar por encima
+const soloDedo = (g, W, L) => {
+  g.moveTo(-W / 2, W / 2);
+  g.arc(0, W / 2, W / 2, Math.PI, 0);
+  g.bezierCurveTo(W * 0.52, L * 0.35, W * 0.6, L * 0.7, W * 0.62, L); g.lineTo(-W * 0.62, L);
+  g.bezierCurveTo(-W * 0.6, L * 0.7, -W * 0.52, L * 0.35, -W / 2, W / 2); g.closePath();
+};
+const puno = (g, W, L) => {
+  k.redondo(g, -W * 0.7, L - W * 0.35, W * 2.35, W * 2.4, W * 0.85);
+};
+const pulgarMano = (g, W, L) => { g.moveTo(-W * 0.62 + W * 0.4, L + W * 0.7); g.ellipse(-W * 0.62, L + W * 0.7, W * 0.4, W * 0.9, -0.3, 0, Math.PI * 2); };
+const formaDedo = (g, W, L, mano = false) => {
+  g.beginPath();
+  if (mano) { puno(g, W, L); pulgarMano(g, W, L); }
+  soloDedo(g, W, L);
+};
+// los bordes sin las líneas de dentro: cada parte se perfila solo por fuera de las otras
+function perfila(g, W, L, mano) {
+  if (!mano) { formaDedo(g, W, L); g.stroke(); return; }
+  const fuera = (dibujaOtras) => { g.save(); g.beginPath(); g.rect(-5000, -5000, 10000, 10000); dibujaOtras(); g.clip("evenodd"); };
+  fuera(() => { puno(g, W, L); pulgarMano(g, W, L); }); g.beginPath(); soloDedo(g, W, L); g.stroke(); g.restore();
+  fuera(() => { soloDedo(g, W, L); pulgarMano(g, W, L); }); g.beginPath(); puno(g, W, L); g.stroke(); g.restore();
+  fuera(() => { soloDedo(g, W, L); }); g.beginPath(); pulgarMano(g, W, L); g.stroke(); g.restore();
+}
+export function dedoDeVidrio(g, x, y, ang, W, L, t, o = {}) {
+  const al = o.al ?? 1; if (al <= 0.01) return;
+  const nivel = o.nivel ?? 0, agua = o.agua ?? 0, corre = o.corre ?? 1;
+  g.save(); g.translate(x, y); g.rotate(ang); g.globalAlpha *= al;
+  // sombra suave detrás
+  g.save(); g.translate(W * 0.08, W * 0.12); g.filter = "blur(30px)"; formaDedo(g, W, L, o.mano); g.fillStyle = "rgba(0,0,0,0.35)"; g.fill(); g.restore();
+  // el cuerpo: piel translúcida, más clara en los bordes
+  formaDedo(g, W, L, o.mano);
+  const piel = g.createLinearGradient(-W * 0.62, 0, W * 0.62, 0);
+  piel.addColorStop(0, "rgba(255,150,140,0.42)"); piel.addColorStop(0.25, "rgba(255,190,175,0.16)"); piel.addColorStop(0.5, "rgba(255,205,190,0.10)");
+  piel.addColorStop(0.75, "rgba(255,190,175,0.16)"); piel.addColorStop(1, "rgba(255,150,140,0.42)");
+  g.fillStyle = piel; g.fill();
+  g.save(); formaDedo(g, W, L, o.mano); g.clip();
+  // la electricidad de dentro, como un líquido de luz con su superficie ondulada
+  if (nivel > 0.001) {
+    g.globalCompositeOperation = "lighter";
+    const base = o.mano ? L + W * 2.1 : L, largo = base + W * 0.1;
+    const borde = o.desdeYema ? nivel * largo : base - nivel * largo;
+    const amp = W * (0.025 + 0.06 * agua);
+    g.beginPath();
+    const y0 = o.desdeYema ? -10 : base + 10;
+    g.moveTo(-2 * W, y0);
+    for (let q = 0; q <= 40; q++) {
+      const xx = -2 * W + (4 * W * q) / 40;
+      g.lineTo(xx, borde + amp * Math.sin(xx / W * 7 + t * 6) + amp * 0.6 * Math.sin(xx / W * 13 - t * 9));
+    }
+    g.lineTo(2 * W, y0); g.closePath();
+    const lg = g.createLinearGradient(0, 0, 0, L);
+    lg.addColorStop(0, "rgba(255,225,120,0.55)"); lg.addColorStop(1, "rgba(255,170,50,0.4)");
+    g.fillStyle = lg; g.fill();
+    // la luz que corre por dentro
+    g.save(); g.clip();
+    g.lineCap = "round";
+    for (let q = 0; q < 9; q++) {
+      const xx = -W * 0.42 + (W * 0.84 * q) / 8;
+      for (let r = 0; r < 3; r++) {
+        const fase = ((t * 1.1 * corre + q * 0.37 + r / 3) % 1 + 1) % 1;
+        const yy = corre > 0 ? L - fase * (L + W) : fase * (L + W) - W * 0.2;
+        g.strokeStyle = `rgba(255,250,210,0.2)`; g.lineWidth = W * 0.022;
+        g.beginPath(); g.moveTo(xx + Math.sin(yy / 90 + q) * W * 0.04, yy); g.lineTo(xx + Math.sin((yy + W * 0.35) / 90 + q) * W * 0.04, yy + W * 0.35 * corre); g.stroke();
+      }
+    }
+    // como el agua: la red de luz de una piscina, en amarillo
+    if (agua > 0.01) {
+      g.globalAlpha *= 0.3 * agua;
+      const tam = W * 2.2, dx = (t * 60) % tam, dy = (t * 40) % tam;
+      for (let a = -2; a < 3; a++) for (let b = -1; b < Math.ceil((L + 2.5 * W) / tam) + 1; b++) g.drawImage(k.causticas, a * tam - dx, b * tam - dy, tam, tam);
+    }
+    g.restore();
+  }
+  g.restore();
+  // el borde de luz y la uña, apenas
+  g.save(); g.globalCompositeOperation = "lighter";
+  g.strokeStyle = "rgba(255,215,200,0.55)"; g.lineWidth = Math.max(3, W * 0.018); perfila(g, W, L, o.mano);
+  g.strokeStyle = "rgba(255,160,150,0.18)"; g.lineWidth = W * 0.08; perfila(g, W, L, o.mano);
+  if (o.mano) {
+    // los nudillos de los dedos doblados
+    g.strokeStyle = "rgba(255,215,200,0.3)"; g.lineWidth = Math.max(2, W * 0.014);
+    for (let q = 0; q < 3; q++) { const xx = W * (0.75 + 0.42 * q); g.beginPath(); g.moveTo(xx - W * 0.17, L + W * 0.05); g.quadraticCurveTo(xx, L - W * 0.12, xx + W * 0.17, L + W * 0.05); g.stroke(); }
+  }
+  g.strokeStyle = "rgba(255,215,200,0.3)"; g.lineWidth = Math.max(2, W * 0.014);
+  for (const yy of [L * 0.42, L * 0.46, L * 0.8, L * 0.84]) { g.beginPath(); g.moveTo(-W * 0.28, yy); g.quadraticCurveTo(0, yy + W * 0.06, W * 0.28, yy); g.stroke(); }
+  k.redondo(g, -W * 0.3, W * 0.1, W * 0.6, W * 0.78, W * 0.26); g.strokeStyle = "rgba(255,235,225,0.35)"; g.lineWidth = Math.max(2, W * 0.012); g.stroke();
+  g.restore();
+  g.restore();
+}
+
+// Un velo oscuro suave detrás del subtítulo, cuando detrás hay algo claro.
+export function veloSub(g, a = 1) {
+  if (a <= 0) return;
+  const vg = g.createLinearGradient(0, 230, 0, 600);
+  vg.addColorStop(0, "rgba(3,6,18,0)"); vg.addColorStop(0.35, `rgba(3,6,18,${0.55 * a})`); vg.addColorStop(0.65, `rgba(3,6,18,${0.55 * a})`); vg.addColorStop(1, "rgba(3,6,18,0)");
+  g.fillStyle = vg; g.fillRect(0, 230, 1080, 370);
 }
