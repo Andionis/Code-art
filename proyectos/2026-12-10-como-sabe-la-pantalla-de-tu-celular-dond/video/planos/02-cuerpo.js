@@ -4,7 +4,6 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { sombraSubtitulos } from "#piezas/subtitulos.js";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { bolita, dedoDeVidrio, veloSub } from "../mundo.js";
 
 const f4 = v.frase(4);
@@ -43,5 +42,4 @@ export function dibuja(g, t) {
 
   veloSub(g, 1);
   sombraSubtitulos(g, t);
-  marcaDeAgua(g, { t });
 }

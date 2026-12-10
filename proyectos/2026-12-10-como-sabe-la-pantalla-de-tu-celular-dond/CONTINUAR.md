@@ -7,6 +7,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - Tema: «¿Cómo sabe la pantalla de tu celular dónde la tocas?» (lo eligió de la lista).
 - Guion: «Apruebo».
+- «La marca de agua no va»: este video sin marca de agua.
 - Voz: Liam (TX3LPaxmHKxFdv7VOQHJ), como en el de los mocos: el plan gratis de ElevenLabs no deja usar Antonio.
 
 ## Pendiente del creador

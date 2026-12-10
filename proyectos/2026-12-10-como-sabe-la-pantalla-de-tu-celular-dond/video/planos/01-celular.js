@@ -6,7 +6,6 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { sombraSubtitulos } from "#piezas/subtitulos.js";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { APP, SW, celular, colX, dedo, encuadre, filaY, fondoNoche, ondaToque, pantallaDeColores, red } from "../mundo.js";
 
 export const desde = 0;
@@ -97,5 +96,4 @@ export function dibuja(g, t) {
     g.fillStyle = vg; g.fillRect(0, 230, 1080, 370);
   }
   sombraSubtitulos(g, t);
-  marcaDeAgua(g, { t });
 }

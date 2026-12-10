@@ -8,7 +8,6 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { sombraSubtitulos } from "#piezas/subtitulos.js";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { APP, NC, NF, SW, SH, bolita, celular, colX, dedo, dedoDeVidrio, encuadre, filaY, fondoNoche, ondaToque, pantallaDeColores, red, veloSub } from "../mundo.js";
 
 const f5 = v.frase(5), f6 = v.frase(6);
@@ -121,5 +120,4 @@ export function dibuja(g, t) {
 
   veloSub(g, 1 - colores);
   sombraSubtitulos(g, t);
-  marcaDeAgua(g, { t });
 }
