@@ -1,0 +1,20 @@
+{
+  "titulo": "Cómo calienta la comida un microondas",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Cómo calienta la comida un microondas, si adentro no hay fuego?", "clave": "fuego", "hook": true },
+    { "texto": "No la calienta: hace que la comida se caliente sola.", "clave": "sola", "hook": true },
+    { "texto": "Atrás hay un tubo, el magnetrón, que dispara ondas invisibles, como las de la radio.", "clave": "ondas" },
+    { "texto": "Rebotan en las paredes de metal, como una pelota en una cancha cerrada, hasta que la comida se las traga.", "clave": "rebotan" },
+    { "texto": "Y la comida está llena de agua: millones de moléculas con un lado positivo y otro negativo, como pequeños imanes.", "clave": "imanes" },
+    { "texto": "La onda las jala hacia un lado y hacia el otro, más de dos mil millones de veces por segundo.", "clave": "millones" },
+    { "texto": "Giran, chocan y se frotan entre ellas, como cuando te frotas las manos en invierno.", "clave": "frotan" },
+    { "texto": "Ese roce es el calor.", "clave": "calor" },
+    { "texto": "Por eso el plato de vidrio casi no se calienta: no tiene agua que sacudir.", "clave": "vidrio" },
+    { "texto": "Y por eso el centro queda frío: las ondas solo entran unos centímetros, y el resto se calienta de afuera hacia adentro.", "clave": "centro" },
+    { "texto": "Se descubrió cuando a un ingeniero se le derritió un chocolate en el bolsillo, al lado de un radar.", "clave": "chocolate" },
+    { "texto": "Así que el microondas no cocina: pone a bailar el agua de tu comida hasta que hierve.", "clave": "bailar" },
+    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+  ]
+}
