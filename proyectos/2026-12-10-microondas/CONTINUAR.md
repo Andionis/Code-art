@@ -6,6 +6,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Lo decidido (con las palabras del creador)
 
 - Guion: «Apruebo» (13 frases).
+- «La marca de agua no va»: este video va sin la marca de agua de 2000 Lyrics.
 - Voz: Liam (TX3LPaxmHKxFdv7VOQHJ), como en el video de los mocos: el plan gratis de ElevenLabs no deja la voz latina por defecto.
 
 ## Pendiente del creador

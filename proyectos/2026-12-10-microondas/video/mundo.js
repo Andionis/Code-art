@@ -2,7 +2,6 @@
 // rejilla y el panel por fuera), el plato de vidrio que gira, el plato hondo de sopa (con su vapor y sus burbujas) y la
 // molécula de agua. Las microondas, siempre en cian (ONDA): no se usa para nada más.
 import * as k from "#kit";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 
 const { azar, mez, F, CX, CY } = k;
 export const ONDA = "120,230,255";
@@ -353,9 +352,7 @@ export function molecula(g, x, y, r, ang, o = {}) {
 }
 
 // ---------------------------------------------------------------- al final de cada plano
-export function remate(g, t) {
-  marcaDeAgua(g, { t });
-}
+export function remate(g, t) {}
 // Un velo oscuro arriba, para que el subtítulo se lea sobre lo claro.
 export function velo(g, al = 0.5) {
   const vg = g.createLinearGradient(0, 230, 0, 620);
