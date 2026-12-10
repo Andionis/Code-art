@@ -34,3 +34,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/Caperuza v1 (borrador).mp4
 - [x] Borrador v2 (pidió): con los signos de interrogación (¿ ?) en la letra (video/planos/01-letra.js ya no los quita).
+- [x] Aprobado v2. Final: salida/2026-12-10-lyric-caperuza/Fuerza Regida - Caperuza (letra).mp4 (1080 × 848, 60 fps)
