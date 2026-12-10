@@ -24,7 +24,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 2 (el magnetrón y las ondas), hasta 19,3 s: «Apruebo» (v2, sin marca de agua)
   - [x] escena 3 (el agua que baila), hasta 39,08 s: «Apruebo» (v1)
   - [x] escena 4 (el plato y el centro frío), hasta 50,68 s: «Apruebo» (v1)
-  - [ ] escena 5 (el chocolate y el cierre), hasta el final: borrador v1 enseñado
+  - [x] escena 5 (el chocolate y el cierre), hasta el final: «Apruebo pero haz el video final de una vez con la calidad»
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
