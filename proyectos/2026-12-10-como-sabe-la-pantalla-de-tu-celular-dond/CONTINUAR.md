@@ -24,7 +24,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
   - [x] escena 1 (el hook, hasta 6,7 s): «Apruebo»
   - [x] escena 2 (la red, hasta 13,5 s): «Apruebo»
   - [x] escena 3 (el dedo se roba la electricidad, hasta 29,9 s): «Sigue con el video»
-  - [ ] escena 4 (guantes y salchichas, hasta 39,2 s)
+  - [x] escena 4 (guantes y salchichas, hasta 39,2 s): «Apruebo»
   - [ ] escena 5 (remate y cierre, hasta el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
