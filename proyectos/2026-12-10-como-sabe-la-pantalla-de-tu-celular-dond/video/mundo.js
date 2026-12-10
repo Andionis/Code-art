@@ -304,3 +304,36 @@ export function veloSub(g, a = 1) {
   vg.addColorStop(0, "rgba(3,6,18,0)"); vg.addColorStop(0.35, `rgba(3,6,18,${0.55 * a})`); vg.addColorStop(0.65, `rgba(3,6,18,${0.55 * a})`); vg.addColorStop(1, "rgba(3,6,18,0)");
   g.fillStyle = vg; g.fillRect(0, 230, 1080, 370);
 }
+
+// ------------------------------------------------------------------ el guante de lana
+// Un dedo con guante de lana roja, como el dedo de verdad: la yema en (x, y), el resto hacia ang. lejos: 0 = tocando.
+// ver: lo que se ve el guante (menos de 1 deja ver lo de debajo, como una radiografía).
+const formaGuante = (g, W, L) => {
+  g.beginPath(); g.moveTo(-W / 2, W / 2);
+  g.arc(0, W / 2, W / 2, Math.PI, 0);
+  g.bezierCurveTo(W * 0.54, L * 0.35, W * 0.64, L * 0.7, W * 0.68, L); g.lineTo(-W * 0.68, L);
+  g.bezierCurveTo(-W * 0.64, L * 0.7, -W * 0.54, L * 0.35, -W / 2, W / 2); g.closePath();
+};
+export function guante(g, x, y, ang = -0.35, lejos = 0, ver = 1, L = 1300) {
+  const W = 172, s = 1 + 1.6 * lejos;
+  g.save(); g.translate(x, y); g.scale(s, s); g.rotate(ang); g.translate(0, -W * 0.3);
+  if (ver >= 0.99) { g.save(); g.translate(18 + 30 * lejos, 26 + 40 * lejos); g.filter = "blur(18px)"; formaGuante(g, W, L); g.fillStyle = "rgba(0,0,0,0.4)"; g.fill(); g.restore(); }
+  g.globalAlpha *= ver;
+  formaGuante(g, W, L);
+  const lana = g.createLinearGradient(-W * 0.68, 0, W * 0.68, 0);
+  lana.addColorStop(0, "#5e0d12"); lana.addColorStop(0.25, "#b3202a"); lana.addColorStop(0.5, "#d93a3f"); lana.addColorStop(0.75, "#a81c25"); lana.addColorStop(1, "#4f0a0f");
+  g.fillStyle = lana; g.fill();
+  // el tejido: filas de puntos en V
+  g.save(); formaGuante(g, W, L); g.clip();
+  g.strokeStyle = "rgba(255,150,150,0.28)"; g.lineWidth = 3.2; g.lineCap = "round";
+  for (let yy = 6; yy < L; yy += 20) for (let xx = -W * 0.7; xx < W * 0.7; xx += 22) {
+    g.beginPath(); g.moveTo(xx - 7, yy - 6); g.lineTo(xx, yy + 5); g.lineTo(xx + 7, yy - 6); g.stroke();
+  }
+  g.strokeStyle = "rgba(60,0,5,0.35)"; g.lineWidth = 2;
+  for (let yy = 16; yy < L; yy += 20) { g.beginPath(); g.moveTo(-W, yy); g.lineTo(W, yy); g.stroke(); }
+  g.globalCompositeOperation = "multiply"; g.globalAlpha *= 0.3; g.drawImage(k.manchas, -W, 0, W * 2, L);
+  g.restore();
+  // la pelusa del borde
+  formaGuante(g, W, L); g.strokeStyle = "rgba(255,170,170,0.35)"; g.lineWidth = 5; g.setLineDash([3, 5]); g.stroke(); g.setLineDash([]);
+  g.restore();
+}

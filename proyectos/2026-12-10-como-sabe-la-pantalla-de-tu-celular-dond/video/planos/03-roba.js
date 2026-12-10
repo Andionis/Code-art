@@ -35,7 +35,7 @@ const vista = (t) => encuadre(px(t), py(t), escala(t), 0, 540, 980);
 const lejos = claves([[f5.inicio, 0.7], [Tapo - 0.1, 0.45], [Tded, 0], [f6.inicio, 0], [Trev + 0.4, 1.5]]);
 const va = (t) => k.sale(tr(t, f6.inicio, Trev + 0.45));
 // el dedo de verdad, al final
-const lejos2 = claves([[Tahi - 0.4, 0.45], [Tahi + 0.15, 0], [Tdedo2 + 0.2, 0], [f6.fin + 0.6, 0.6]]);
+const lejos2 = claves([[Tahi - 0.4, 0.45], [Tahi + 0.15, 0], [f6.fin + 1, 0]]);
 
 // la barra que revisa: cada vez más deprisa (vueltas por segundo)
 const vueltas = (t) => mez(0.9, 7, su(tr(t, Trev, Tcien + 0.4))) * (1 - su(tr(t, Tfal - 0.6, Tfal - 0.4)));
