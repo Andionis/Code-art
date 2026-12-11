@@ -176,7 +176,7 @@ export function dibuja(g, t) {
   // el choque: fogonazo y los trozos que forman el anillo y se juntan en la Luna
   const ix = X + impacto[0] * R * 0.95, iy = Y + impacto[1] * R * 0.95;
   if (t >= Tchoque && t < Tchoque + 1.2) k.fogonazo(g, ix, iy, t - Tchoque, 1500, "255,200,140");
-  if (t >= Tchoque && t < Tjunta + 0.4) k.estallido(g, ix, iy, tr(t, Tchoque, Tchoque + 1.1), "fuego", 1.6);
+  if (t >= Tchoque && t < Tjunta + 0.4) { g.save(); g.globalAlpha *= 1 - su(tr(t, Tjunta - 0.6, Tjunta + 0.35)); k.estallido(g, ix, iy, tr(t, Tchoque, Tchoque + 1.1), "fuego", 1.6); g.restore(); }
   if (t >= Tchoque && t < Tjunta + 0.35) {
     const sal = entra(tr(t, Tchoque, Tchoque + 0.7)), junta = su(tr(t, Tjunta - 0.55, Tjunta + 0.2));
     const am = ang(Tjunta), lunaX = X + Math.cos(am) * 1.55 * R, lunaY = Y + Math.sin(am) * 1.55 * R * 0.24 - Math.cos(am) * 1.55 * R * 0.05;
@@ -187,7 +187,7 @@ export function dibuja(g, t) {
       px = mez(px, lunaX, junta); py = mez(py, lunaY, junta);
       if (Math.sin(aa) < 0 && sal > 0.9 && junta < 0.5 && Math.hypot(px - X, py - Y) < R) continue;
       const cal = 1 - tr(t, Tchoque, Tjunta);
-      k.roca(g, px, py, q.s * (1 - 0.6 * junta), q.e + t, Math.floor(q.e * 10), -1, -0.2, cal * 0.9);
+      k.roca(g, px, py, q.s * (1 - 0.6 * junta) * (1 - su(tr(t, Tjunta - 0.1, Tjunta + 0.33))), q.e + t, Math.floor(q.e * 10), -1, -0.2, cal * 0.9);
     }
   }
   // «ya se está yendo»: la raya entre las dos que se estira

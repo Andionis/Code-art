@@ -6,13 +6,13 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Lo decidido (con las palabras del creador)
 
 - «Quiero un video de entre 60 y 90 segundos», «estilo documental, misterioso, educativo y profesional», «sin inventar datos», «un final sorprendente».
-- Guion: «Apruebo».
+- Guion: «Apruebo». Video completo: «Apruebo».
 - Escena 1 aprobada: «Elimina la marca de agua no me mande el borrador avanza con la siguiente de una vez»: este video va sin marca de agua, y se hacen todas las escenas seguidas, sin borradores por escena; se le enseña el video entero.
 - Voz: su cuenta de ElevenLabs es gratuita (Antonio no se puede por API): «Usa la voz de Liam» (TX3LPaxmHKxFdv7VOQHJ).
 
 ## Pendiente del creador
 
-- Aprobar el borrador completo (revisar/completo v1 (borrador).mp4). Miniatura y descripciones ya listas en salida/2026-12-11-sin-luna/.
+- Nada: entregado.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
@@ -20,15 +20,15 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 2. El guion → guion.json, **aprobado por el creador**
 - [x] 3. La voz (una sola vez, con el guion cerrado)
 - [x] 4. El plan → plan.md, con sus escenas
-- [ ] 5. Escena por escena (cada una, su borrador aprobado):
+- [x] 5. Escena por escena (cada una, su borrador aprobado):
   - [x] escena 1 (el hook, hasta 7,4 s)
   - [x] escena 2 (el mar y la vida, hasta 26,7 s)
   - [x] escena 3 (el eje, hasta 44,8 s)
   - [x] escena 4 (el origen y la Luna que se va, hasta 55,7 s)
   - [x] escena 5 (el final)
-- [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
+- [x] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
-- [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
+- [x] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
       propuesto
 
 ## Para seguir en un chat nuevo
