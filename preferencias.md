@@ -6,6 +6,10 @@
 ## Mi nicho
 - «El nicho que yo te diga»: elige el tema en cada video. Sin ficha fija.
 
+## Voz
+- «Sí, pon a Liam como voz por defecto»: en cada `guion.json`, `"voz": { "id": "TX3LPaxmHKxFdv7VOQHJ" }` (Liam). Su
+  cuenta de ElevenLabs es gratuita y no deja usar por la API la voz latina de siempre (Antonio).
+
 ## Cierre
 - «Envíaselo a un amigo que le pueda interesar».
 
