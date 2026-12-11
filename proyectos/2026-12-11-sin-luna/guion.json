@@ -2,20 +2,67 @@
   "titulo": "Qué pasaría si desapareciera la Luna",
   "idioma": "es",
   "subtitulos": "arriba",
+  "voz": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ"
+  },
   "frases": [
-    { "texto": "¿Qué pasaría si esta noche la Luna desapareciera?", "clave": "desapareciera", "hook": true },
-    { "texto": "La noche se quedaría negra… y eso sería lo de menos.", "clave": "menos", "hook": true },
-    { "texto": "Lo primero que cambiaría es el mar: sin la Luna, solo quedaría la marea del Sol, menos de la mitad de fuerte.", "clave": "mitad" },
-    { "texto": "Y en las costas, cangrejos, caracoles y aves viven de ese vaivén.", "clave": "vaivén" },
-    { "texto": "En la Gran Barrera de Coral, millones de corales sueltan sus huevos a la vez después de la luna llena. Sin ella, perderían su reloj.", "clave": "reloj" },
-    { "texto": "Pero lo más peligroso no se vería: la Luna sujeta el eje de la Tierra, como una mano que sostiene un trompo.", "clave": "trompo" },
-    { "texto": "Por eso nuestra inclinación casi no cambia, y las estaciones son estables.", "clave": "estaciones" },
-    { "texto": "Sin ella, en millones de años, la Tierra podría bambolearse mucho más, y con ella, todo el clima.", "clave": "clima" },
-    { "texto": "Y casi no existió: según la teoría más aceptada, nació de un choque gigante contra la Tierra.", "clave": "choque" },
-    { "texto": "Lo inquietante es que no hace falta imaginarlo: la Luna ya se está yendo.", "clave": "yendo" },
-    { "texto": "Los espejos que dejó el Apolo once lo miden con láser: se aleja casi cuatro centímetros al año, lo que te crecen las uñas.", "clave": "uñas" },
-    { "texto": "Dentro de unos seiscientos millones de años, ya no podrá tapar el Sol: se acabarán los eclipses totales.", "clave": "eclipses" },
-    { "texto": "Así que mírala esta noche: no va a estar ahí para siempre.", "clave": "siempre" },
-    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+    {
+      "texto": "¿Qué pasaría si esta noche la Luna desapareciera?",
+      "clave": "desapareciera",
+      "hook": true
+    },
+    {
+      "texto": "La noche se quedaría negra… y eso sería lo de menos.",
+      "clave": "menos",
+      "hook": true
+    },
+    {
+      "texto": "Lo primero que cambiaría es el mar: sin la Luna, solo quedaría la marea del Sol, menos de la mitad de fuerte.",
+      "clave": "mitad"
+    },
+    {
+      "texto": "Y en las costas, cangrejos, caracoles y aves viven de ese vaivén.",
+      "clave": "vaivén"
+    },
+    {
+      "texto": "En la Gran Barrera de Coral, millones de corales sueltan sus huevos a la vez después de la luna llena. Sin ella, perderían su reloj.",
+      "clave": "reloj"
+    },
+    {
+      "texto": "Pero lo más peligroso no se vería: la Luna sujeta el eje de la Tierra, como una mano que sostiene un trompo.",
+      "clave": "trompo"
+    },
+    {
+      "texto": "Por eso nuestra inclinación casi no cambia, y las estaciones son estables.",
+      "clave": "estaciones"
+    },
+    {
+      "texto": "Sin ella, en millones de años, la Tierra podría bambolearse mucho más, y con ella, todo el clima.",
+      "clave": "clima"
+    },
+    {
+      "texto": "Y casi no existió: según la teoría más aceptada, nació de un choque gigante contra la Tierra.",
+      "clave": "choque"
+    },
+    {
+      "texto": "Lo inquietante es que no hace falta imaginarlo: la Luna ya se está yendo.",
+      "clave": "yendo"
+    },
+    {
+      "texto": "Los espejos que dejó el Apolo once lo miden con láser: se aleja casi cuatro centímetros al año, lo que te crecen las uñas.",
+      "clave": "uñas"
+    },
+    {
+      "texto": "Dentro de unos seiscientos millones de años, ya no podrá tapar el Sol: se acabarán los eclipses totales.",
+      "clave": "eclipses"
+    },
+    {
+      "texto": "Así que mírala esta noche: no va a estar ahí para siempre.",
+      "clave": "siempre"
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
   ]
 }

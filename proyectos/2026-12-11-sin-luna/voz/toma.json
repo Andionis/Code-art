@@ -1,0 +1,1129 @@
+{
+  "firma": "1b3d521172ad",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Qué",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "pasaría",
+      "inicio": 0.24,
+      "fin": 0.72
+    },
+    {
+      "texto": "si",
+      "inicio": 0.8,
+      "fin": 0.96
+    },
+    {
+      "texto": "esta",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "noche",
+      "inicio": 1.28,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.76,
+      "fin": 1.84
+    },
+    {
+      "texto": "Luna",
+      "inicio": 1.92,
+      "fin": 2.16
+    },
+    {
+      "texto": "desapareciera?",
+      "inicio": 2.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "La",
+      "inicio": 3.68,
+      "fin": 3.76
+    },
+    {
+      "texto": "noche",
+      "inicio": 3.84,
+      "fin": 4.08
+    },
+    {
+      "texto": "se",
+      "inicio": 4.12,
+      "fin": 4.16
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 4.24,
+      "fin": 4.64
+    },
+    {
+      "texto": "negra…",
+      "inicio": 4.72,
+      "fin": 5.68
+    },
+    {
+      "texto": "y",
+      "inicio": 5.72,
+      "fin": 5.76
+    },
+    {
+      "texto": "eso",
+      "inicio": 5.84,
+      "fin": 6
+    },
+    {
+      "texto": "sería",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.36,
+      "fin": 6.4
+    },
+    {
+      "texto": "de",
+      "inicio": 6.48,
+      "fin": 6.56
+    },
+    {
+      "texto": "menos.",
+      "inicio": 6.64,
+      "fin": 7.24
+    },
+    {
+      "texto": "Lo",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "texto": "primero",
+      "inicio": 7.72,
+      "fin": 7.92
+    },
+    {
+      "texto": "que",
+      "inicio": 8,
+      "fin": 8.08
+    },
+    {
+      "texto": "cambiaría",
+      "inicio": 8.133,
+      "fin": 8.64
+    },
+    {
+      "texto": "es",
+      "inicio": 8.72,
+      "fin": 8.88
+    },
+    {
+      "texto": "el",
+      "inicio": 8.96,
+      "fin": 9.04
+    },
+    {
+      "texto": "mar:",
+      "inicio": 9.16,
+      "fin": 9.76
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.84,
+      "fin": 9.92
+    },
+    {
+      "texto": "la",
+      "inicio": 9.96,
+      "fin": 10
+    },
+    {
+      "texto": "Luna,",
+      "inicio": 10.08,
+      "fin": 10.56
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.6,
+      "fin": 10.8
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 10.84,
+      "fin": 11.2
+    },
+    {
+      "texto": "la",
+      "inicio": 11.28,
+      "fin": 11.36
+    },
+    {
+      "texto": "marea",
+      "inicio": 11.44,
+      "fin": 11.6
+    },
+    {
+      "texto": "del",
+      "inicio": 11.68,
+      "fin": 11.76
+    },
+    {
+      "texto": "Sol,",
+      "inicio": 11.92,
+      "fin": 12.4
+    },
+    {
+      "texto": "menos",
+      "inicio": 12.56,
+      "fin": 12.8
+    },
+    {
+      "texto": "de",
+      "inicio": 12.88,
+      "fin": 12.92
+    },
+    {
+      "texto": "la",
+      "inicio": 12.96,
+      "fin": 13
+    },
+    {
+      "texto": "mitad",
+      "inicio": 13.04,
+      "fin": 13.28
+    },
+    {
+      "texto": "de",
+      "inicio": 13.36,
+      "fin": 13.44
+    },
+    {
+      "texto": "fuerte.",
+      "inicio": 13.52,
+      "fin": 13.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.32,
+      "fin": 14.36
+    },
+    {
+      "texto": "en",
+      "inicio": 14.4,
+      "fin": 14.44
+    },
+    {
+      "texto": "las",
+      "inicio": 14.48,
+      "fin": 14.56
+    },
+    {
+      "texto": "costas,",
+      "inicio": 14.64,
+      "fin": 15.2
+    },
+    {
+      "texto": "cangrejos,",
+      "inicio": 15.24,
+      "fin": 16.08
+    },
+    {
+      "texto": "caracoles",
+      "inicio": 16.16,
+      "fin": 16.72
+    },
+    {
+      "texto": "y",
+      "inicio": 16.8,
+      "fin": 16.88
+    },
+    {
+      "texto": "aves",
+      "inicio": 16.96,
+      "fin": 17.28
+    },
+    {
+      "texto": "viven",
+      "inicio": 17.44,
+      "fin": 17.76
+    },
+    {
+      "texto": "de",
+      "inicio": 17.8,
+      "fin": 17.84
+    },
+    {
+      "texto": "ese",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "vaivén.",
+      "inicio": 18.12,
+      "fin": 18.8
+    },
+    {
+      "texto": "En",
+      "inicio": 19.04,
+      "fin": 19.12
+    },
+    {
+      "texto": "la",
+      "inicio": 19.16,
+      "fin": 19.2
+    },
+    {
+      "texto": "Gran",
+      "inicio": 19.28,
+      "fin": 19.44
+    },
+    {
+      "texto": "Barrera",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "de",
+      "inicio": 19.88,
+      "fin": 19.92
+    },
+    {
+      "texto": "Coral,",
+      "inicio": 20,
+      "fin": 20.56
+    },
+    {
+      "texto": "millones",
+      "inicio": 20.72,
+      "fin": 21.12
+    },
+    {
+      "texto": "de",
+      "inicio": 21.2,
+      "fin": 21.24
+    },
+    {
+      "texto": "corales",
+      "inicio": 21.28,
+      "fin": 21.68
+    },
+    {
+      "texto": "sueltan",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "texto": "sus",
+      "inicio": 22.16,
+      "fin": 22.24
+    },
+    {
+      "texto": "huevos",
+      "inicio": 22.32,
+      "fin": 22.56
+    },
+    {
+      "texto": "a",
+      "inicio": 22.6,
+      "fin": 22.64
+    },
+    {
+      "texto": "la",
+      "inicio": 22.68,
+      "fin": 22.72
+    },
+    {
+      "texto": "vez",
+      "inicio": 22.8,
+      "fin": 23.04
+    },
+    {
+      "texto": "después",
+      "inicio": 23.16,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "la",
+      "inicio": 23.56,
+      "fin": 23.6
+    },
+    {
+      "texto": "luna",
+      "inicio": 23.68,
+      "fin": 23.84
+    },
+    {
+      "texto": "llena.",
+      "inicio": 23.92,
+      "fin": 24.4
+    },
+    {
+      "texto": "Sin",
+      "inicio": 24.64,
+      "fin": 24.8
+    },
+    {
+      "texto": "ella,",
+      "inicio": 24.88,
+      "fin": 25.28
+    },
+    {
+      "texto": "perderían",
+      "inicio": 25.36,
+      "fin": 25.76
+    },
+    {
+      "texto": "su",
+      "inicio": 25.8,
+      "fin": 25.84
+    },
+    {
+      "texto": "reloj.",
+      "inicio": 25.92,
+      "fin": 26.72
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.76,
+      "fin": 26.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.96,
+      "fin": 27.04
+    },
+    {
+      "texto": "más",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "peligroso",
+      "inicio": 27.36,
+      "fin": 27.92
+    },
+    {
+      "texto": "no",
+      "inicio": 28,
+      "fin": 28.08
+    },
+    {
+      "texto": "se",
+      "inicio": 28.16,
+      "fin": 28.24
+    },
+    {
+      "texto": "vería:",
+      "inicio": 28.32,
+      "fin": 29.12
+    },
+    {
+      "texto": "la",
+      "inicio": 29.2,
+      "fin": 29.28
+    },
+    {
+      "texto": "Luna",
+      "inicio": 29.36,
+      "fin": 29.6
+    },
+    {
+      "texto": "sujeta",
+      "inicio": 29.68,
+      "fin": 30.08
+    },
+    {
+      "texto": "el",
+      "inicio": 30.16,
+      "fin": 30.24
+    },
+    {
+      "texto": "eje",
+      "inicio": 30.4,
+      "fin": 30.64
+    },
+    {
+      "texto": "de",
+      "inicio": 30.68,
+      "fin": 30.72
+    },
+    {
+      "texto": "la",
+      "inicio": 30.8,
+      "fin": 30.88
+    },
+    {
+      "texto": "Tierra,",
+      "inicio": 30.96,
+      "fin": 31.44
+    },
+    {
+      "texto": "como",
+      "inicio": 31.52,
+      "fin": 31.6
+    },
+    {
+      "texto": "una",
+      "inicio": 31.72,
+      "fin": 31.84
+    },
+    {
+      "texto": "mano",
+      "inicio": 31.96,
+      "fin": 32.16
+    },
+    {
+      "texto": "que",
+      "inicio": 32.2,
+      "fin": 32.24
+    },
+    {
+      "texto": "sostiene",
+      "inicio": 32.32,
+      "fin": 32.64
+    },
+    {
+      "texto": "un",
+      "inicio": 32.72,
+      "fin": 32.8
+    },
+    {
+      "texto": "trompo.",
+      "inicio": 32.853,
+      "fin": 33.6
+    },
+    {
+      "texto": "Por",
+      "inicio": 33.64,
+      "fin": 33.68
+    },
+    {
+      "texto": "eso",
+      "inicio": 33.76,
+      "fin": 33.92
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 34,
+      "fin": 34.24
+    },
+    {
+      "texto": "inclinación",
+      "inicio": 34.28,
+      "fin": 34.88
+    },
+    {
+      "texto": "casi",
+      "inicio": 34.92,
+      "fin": 35.2
+    },
+    {
+      "texto": "no",
+      "inicio": 35.28,
+      "fin": 35.36
+    },
+    {
+      "texto": "cambia,",
+      "inicio": 35.4,
+      "fin": 35.92
+    },
+    {
+      "texto": "y",
+      "inicio": 35.947,
+      "fin": 35.973
+    },
+    {
+      "texto": "las",
+      "inicio": 36,
+      "fin": 36.08
+    },
+    {
+      "texto": "estaciones",
+      "inicio": 36.16,
+      "fin": 36.8
+    },
+    {
+      "texto": "son",
+      "inicio": 36.92,
+      "fin": 37.04
+    },
+    {
+      "texto": "estables.",
+      "inicio": 37.16,
+      "fin": 38.08
+    },
+    {
+      "texto": "Sin",
+      "inicio": 38.16,
+      "fin": 38.24
+    },
+    {
+      "texto": "ella,",
+      "inicio": 38.32,
+      "fin": 38.72
+    },
+    {
+      "texto": "en",
+      "inicio": 38.8,
+      "fin": 38.88
+    },
+    {
+      "texto": "millones",
+      "inicio": 38.96,
+      "fin": 39.52
+    },
+    {
+      "texto": "de",
+      "inicio": 39.56,
+      "fin": 39.6
+    },
+    {
+      "texto": "años,",
+      "inicio": 39.68,
+      "fin": 40.16
+    },
+    {
+      "texto": "la",
+      "inicio": 40.2,
+      "fin": 40.24
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 40.32,
+      "fin": 40.56
+    },
+    {
+      "texto": "podría",
+      "inicio": 40.64,
+      "fin": 40.96
+    },
+    {
+      "texto": "bambolearse",
+      "inicio": 41.04,
+      "fin": 41.76
+    },
+    {
+      "texto": "mucho",
+      "inicio": 41.8,
+      "fin": 42.08
+    },
+    {
+      "texto": "más,",
+      "inicio": 42.12,
+      "fin": 42.64
+    },
+    {
+      "texto": "y",
+      "inicio": 42.72,
+      "fin": 42.8
+    },
+    {
+      "texto": "con",
+      "inicio": 42.88,
+      "fin": 42.96
+    },
+    {
+      "texto": "ella,",
+      "inicio": 43.04,
+      "fin": 43.6
+    },
+    {
+      "texto": "todo",
+      "inicio": 43.72,
+      "fin": 43.84
+    },
+    {
+      "texto": "el",
+      "inicio": 43.88,
+      "fin": 43.92
+    },
+    {
+      "texto": "clima.",
+      "inicio": 44,
+      "fin": 44.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 44.88,
+      "fin": 44.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 45,
+      "fin": 45.28
+    },
+    {
+      "texto": "no",
+      "inicio": 45.36,
+      "fin": 45.44
+    },
+    {
+      "texto": "existió:",
+      "inicio": 45.52,
+      "fin": 46.48
+    },
+    {
+      "texto": "según",
+      "inicio": 46.56,
+      "fin": 46.72
+    },
+    {
+      "texto": "la",
+      "inicio": 46.76,
+      "fin": 46.8
+    },
+    {
+      "texto": "teoría",
+      "inicio": 46.88,
+      "fin": 47.28
+    },
+    {
+      "texto": "más",
+      "inicio": 47.36,
+      "fin": 47.52
+    },
+    {
+      "texto": "aceptada,",
+      "inicio": 47.6,
+      "fin": 48.24
+    },
+    {
+      "texto": "nació",
+      "inicio": 48.28,
+      "fin": 48.56
+    },
+    {
+      "texto": "de",
+      "inicio": 48.6,
+      "fin": 48.64
+    },
+    {
+      "texto": "un",
+      "inicio": 48.72,
+      "fin": 48.8
+    },
+    {
+      "texto": "choque",
+      "inicio": 48.88,
+      "fin": 49.12
+    },
+    {
+      "texto": "gigante",
+      "inicio": 49.2,
+      "fin": 49.84
+    },
+    {
+      "texto": "contra",
+      "inicio": 49.96,
+      "fin": 50.08
+    },
+    {
+      "texto": "la",
+      "inicio": 50.16,
+      "fin": 50.2
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 50.24,
+      "fin": 51.04
+    },
+    {
+      "texto": "Lo",
+      "inicio": 51.08,
+      "fin": 51.12
+    },
+    {
+      "texto": "inquietante",
+      "inicio": 51.2,
+      "fin": 51.76
+    },
+    {
+      "texto": "es",
+      "inicio": 51.84,
+      "fin": 51.92
+    },
+    {
+      "texto": "que",
+      "inicio": 52,
+      "fin": 52.08
+    },
+    {
+      "texto": "no",
+      "inicio": 52.12,
+      "fin": 52.16
+    },
+    {
+      "texto": "hace",
+      "inicio": 52.2,
+      "fin": 52.4
+    },
+    {
+      "texto": "falta",
+      "inicio": 52.48,
+      "fin": 52.64
+    },
+    {
+      "texto": "imaginarlo:",
+      "inicio": 52.76,
+      "fin": 53.68
+    },
+    {
+      "texto": "la",
+      "inicio": 53.72,
+      "fin": 53.76
+    },
+    {
+      "texto": "Luna",
+      "inicio": 53.84,
+      "fin": 54.24
+    },
+    {
+      "texto": "ya",
+      "inicio": 54.32,
+      "fin": 54.48
+    },
+    {
+      "texto": "se",
+      "inicio": 54.52,
+      "fin": 54.56
+    },
+    {
+      "texto": "está",
+      "inicio": 54.64,
+      "fin": 54.8
+    },
+    {
+      "texto": "yendo.",
+      "inicio": 54.84,
+      "fin": 55.68
+    },
+    {
+      "texto": "Los",
+      "inicio": 55.72,
+      "fin": 55.76
+    },
+    {
+      "texto": "espejos",
+      "inicio": 55.84,
+      "fin": 56.24
+    },
+    {
+      "texto": "que",
+      "inicio": 56.32,
+      "fin": 56.4
+    },
+    {
+      "texto": "dejó",
+      "inicio": 56.44,
+      "fin": 56.6
+    },
+    {
+      "texto": "el",
+      "inicio": 56.64,
+      "fin": 56.72
+    },
+    {
+      "texto": "Apolo",
+      "inicio": 56.76,
+      "fin": 57.04
+    },
+    {
+      "texto": "once",
+      "inicio": 57.12,
+      "fin": 57.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 57.44,
+      "fin": 57.52
+    },
+    {
+      "texto": "miden",
+      "inicio": 57.56,
+      "fin": 57.76
+    },
+    {
+      "texto": "con",
+      "inicio": 57.84,
+      "fin": 58
+    },
+    {
+      "texto": "láser:",
+      "inicio": 58.12,
+      "fin": 58.72
+    },
+    {
+      "texto": "se",
+      "inicio": 58.8,
+      "fin": 58.88
+    },
+    {
+      "texto": "aleja",
+      "inicio": 58.96,
+      "fin": 59.2
+    },
+    {
+      "texto": "casi",
+      "inicio": 59.307,
+      "fin": 59.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 59.6,
+      "fin": 59.92
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 60.04,
+      "fin": 60.48
+    },
+    {
+      "texto": "al",
+      "inicio": 60.56,
+      "fin": 60.64
+    },
+    {
+      "texto": "año,",
+      "inicio": 60.72,
+      "fin": 61.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 61.16,
+      "fin": 61.2
+    },
+    {
+      "texto": "que",
+      "inicio": 61.28,
+      "fin": 61.36
+    },
+    {
+      "texto": "te",
+      "inicio": 61.4,
+      "fin": 61.44
+    },
+    {
+      "texto": "crecen",
+      "inicio": 61.52,
+      "fin": 61.76
+    },
+    {
+      "texto": "las",
+      "inicio": 61.84,
+      "fin": 61.92
+    },
+    {
+      "texto": "uñas.",
+      "inicio": 62,
+      "fin": 62.56
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 62.8,
+      "fin": 63.04
+    },
+    {
+      "texto": "de",
+      "inicio": 63.12,
+      "fin": 63.16
+    },
+    {
+      "texto": "unos",
+      "inicio": 63.2,
+      "fin": 63.36
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 63.44,
+      "fin": 64.08
+    },
+    {
+      "texto": "millones",
+      "inicio": 64.16,
+      "fin": 64.48
+    },
+    {
+      "texto": "de",
+      "inicio": 64.52,
+      "fin": 64.56
+    },
+    {
+      "texto": "años,",
+      "inicio": 64.72,
+      "fin": 65.2
+    },
+    {
+      "texto": "ya",
+      "inicio": 65.28,
+      "fin": 65.36
+    },
+    {
+      "texto": "no",
+      "inicio": 65.44,
+      "fin": 65.52
+    },
+    {
+      "texto": "podrá",
+      "inicio": 65.6,
+      "fin": 65.76
+    },
+    {
+      "texto": "tapar",
+      "inicio": 65.84,
+      "fin": 66.08
+    },
+    {
+      "texto": "el",
+      "inicio": 66.12,
+      "fin": 66.16
+    },
+    {
+      "texto": "Sol:",
+      "inicio": 66.24,
+      "fin": 66.88
+    },
+    {
+      "texto": "se",
+      "inicio": 66.92,
+      "fin": 66.96
+    },
+    {
+      "texto": "acabarán",
+      "inicio": 67.04,
+      "fin": 67.52
+    },
+    {
+      "texto": "los",
+      "inicio": 67.6,
+      "fin": 67.68
+    },
+    {
+      "texto": "eclipses",
+      "inicio": 67.72,
+      "fin": 68.16
+    },
+    {
+      "texto": "totales.",
+      "inicio": 68.28,
+      "fin": 69.12
+    },
+    {
+      "texto": "Así",
+      "inicio": 69.2,
+      "fin": 69.36
+    },
+    {
+      "texto": "que",
+      "inicio": 69.44,
+      "fin": 69.52
+    },
+    {
+      "texto": "mírala",
+      "inicio": 69.68,
+      "fin": 70.08
+    },
+    {
+      "texto": "esta",
+      "inicio": 70.16,
+      "fin": 70.24
+    },
+    {
+      "texto": "noche:",
+      "inicio": 70.32,
+      "fin": 70.88
+    },
+    {
+      "texto": "no",
+      "inicio": 70.96,
+      "fin": 71.04
+    },
+    {
+      "texto": "va",
+      "inicio": 71.08,
+      "fin": 71.12
+    },
+    {
+      "texto": "a",
+      "inicio": 71.18,
+      "fin": 71.24
+    },
+    {
+      "texto": "estar",
+      "inicio": 71.3,
+      "fin": 71.36
+    },
+    {
+      "texto": "ahí",
+      "inicio": 71.4,
+      "fin": 71.52
+    },
+    {
+      "texto": "para",
+      "inicio": 71.6,
+      "fin": 71.68
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 71.76,
+      "fin": 72.56
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 72.64,
+      "fin": 73.12
+    },
+    {
+      "texto": "a",
+      "inicio": 73.147,
+      "fin": 73.173
+    },
+    {
+      "texto": "un",
+      "inicio": 73.2,
+      "fin": 73.24
+    },
+    {
+      "texto": "amigo",
+      "inicio": 73.28,
+      "fin": 73.52
+    },
+    {
+      "texto": "que",
+      "inicio": 73.6,
+      "fin": 73.68
+    },
+    {
+      "texto": "le",
+      "inicio": 73.72,
+      "fin": 73.76
+    },
+    {
+      "texto": "pueda",
+      "inicio": 73.84,
+      "fin": 73.96
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 74,
+      "fin": 74.72
+    }
+  ]
+}

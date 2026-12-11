@@ -6,19 +6,25 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Lo decidido (con las palabras del creador)
 
 - «Quiero un video de entre 60 y 90 segundos», «estilo documental, misterioso, educativo y profesional», «sin inventar datos», «un final sorprendente».
+- Guion: «Apruebo».
+- Voz: su cuenta de ElevenLabs es gratuita (Antonio no se puede por API): «Usa la voz de Liam» (TX3LPaxmHKxFdv7VOQHJ).
 
 ## Pendiente del creador
 
-- Aprobar el guion (guion.json, ~83 s).
+-
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
 - [x] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
-- [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas
+- [x] 2. El guion → guion.json, **aprobado por el creador**
+- [x] 3. La voz (una sola vez, con el guion cerrado)
+- [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook)
+  - [ ] escena 1 (el hook, hasta 7,4 s)
+  - [ ] escena 2 (el mar y la vida, hasta 26,7 s)
+  - [ ] escena 3 (el eje, hasta 44,8 s)
+  - [ ] escena 4 (el origen y la Luna que se va, hasta 55,7 s)
+  - [ ] escena 5 (el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,

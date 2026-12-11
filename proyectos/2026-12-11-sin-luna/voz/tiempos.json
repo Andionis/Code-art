@@ -1,0 +1,1667 @@
+{
+  "firma": "1b3d521172ad",
+  "duracion": 75.52,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Qué pasaría si esta noche la Luna desapareciera?",
+      "clave": "desapareciera",
+      "inicio": 0,
+      "fin": 3.36
+    },
+    {
+      "n": 2,
+      "texto": "La noche se quedaría negra… y eso sería lo de menos.",
+      "clave": "menos",
+      "inicio": 3.68,
+      "fin": 7.24
+    },
+    {
+      "n": 3,
+      "texto": "Lo primero que cambiaría es el mar: sin la Luna, solo quedaría la marea del Sol, menos de la mitad de fuerte.",
+      "clave": "mitad",
+      "inicio": 7.52,
+      "fin": 13.92
+    },
+    {
+      "n": 4,
+      "texto": "Y en las costas, cangrejos, caracoles y aves viven de ese vaivén.",
+      "clave": "vaivén",
+      "inicio": 14.32,
+      "fin": 18.8
+    },
+    {
+      "n": 5,
+      "texto": "En la Gran Barrera de Coral, millones de corales sueltan sus huevos a la vez después de la luna llena. Sin ella, perderían su reloj.",
+      "clave": "reloj",
+      "inicio": 19.04,
+      "fin": 26.72
+    },
+    {
+      "n": 6,
+      "texto": "Pero lo más peligroso no se vería: la Luna sujeta el eje de la Tierra, como una mano que sostiene un trompo.",
+      "clave": "trompo",
+      "inicio": 26.76,
+      "fin": 33.6
+    },
+    {
+      "n": 7,
+      "texto": "Por eso nuestra inclinación casi no cambia, y las estaciones son estables.",
+      "clave": "estaciones",
+      "inicio": 33.64,
+      "fin": 38.08
+    },
+    {
+      "n": 8,
+      "texto": "Sin ella, en millones de años, la Tierra podría bambolearse mucho más, y con ella, todo el clima.",
+      "clave": "clima",
+      "inicio": 38.16,
+      "fin": 44.8
+    },
+    {
+      "n": 9,
+      "texto": "Y casi no existió: según la teoría más aceptada, nació de un choque gigante contra la Tierra.",
+      "clave": "choque",
+      "inicio": 44.88,
+      "fin": 51.04
+    },
+    {
+      "n": 10,
+      "texto": "Lo inquietante es que no hace falta imaginarlo: la Luna ya se está yendo.",
+      "clave": "yendo",
+      "inicio": 51.08,
+      "fin": 55.68
+    },
+    {
+      "n": 11,
+      "texto": "Los espejos que dejó el Apolo once lo miden con láser: se aleja casi cuatro centímetros al año, lo que te crecen las uñas.",
+      "clave": "uñas",
+      "inicio": 55.72,
+      "fin": 62.56
+    },
+    {
+      "n": 12,
+      "texto": "Dentro de unos seiscientos millones de años, ya no podrá tapar el Sol: se acabarán los eclipses totales.",
+      "clave": "eclipses",
+      "inicio": 62.8,
+      "fin": 69.12
+    },
+    {
+      "n": 13,
+      "texto": "Así que mírala esta noche: no va a estar ahí para siempre.",
+      "clave": "siempre",
+      "inicio": 69.2,
+      "fin": 72.56
+    },
+    {
+      "n": 14,
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo",
+      "inicio": 72.64,
+      "fin": 74.72
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Qué",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pasaría",
+      "inicio": 0.24,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 0.8,
+      "fin": 0.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "esta",
+      "inicio": 1.08,
+      "fin": 1.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "noche",
+      "inicio": 1.28,
+      "fin": 1.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 1.76,
+      "fin": 1.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Luna",
+      "inicio": 1.92,
+      "fin": 2.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "desapareciera?",
+      "inicio": 2.24,
+      "fin": 3.36,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "La",
+      "inicio": 3.68,
+      "fin": 3.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "noche",
+      "inicio": 3.84,
+      "fin": 4.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 4.12,
+      "fin": 4.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 4.24,
+      "fin": 4.64,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "negra…",
+      "inicio": 4.72,
+      "fin": 5.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 5.72,
+      "fin": 5.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 5.84,
+      "fin": 6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "sería",
+      "inicio": 6.08,
+      "fin": 6.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.36,
+      "fin": 6.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 6.48,
+      "fin": 6.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "menos.",
+      "inicio": 6.64,
+      "fin": 7.24,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Lo",
+      "inicio": 7.52,
+      "fin": 7.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "primero",
+      "inicio": 7.72,
+      "fin": 7.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 8,
+      "fin": 8.08,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cambiaría",
+      "inicio": 8.133,
+      "fin": 8.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 8.72,
+      "fin": 8.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 8.96,
+      "fin": 9.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mar:",
+      "inicio": 9.16,
+      "fin": 9.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.84,
+      "fin": 9.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 9.96,
+      "fin": 10,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Luna,",
+      "inicio": 10.08,
+      "fin": 10.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.6,
+      "fin": 10.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 10.84,
+      "fin": 11.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 11.28,
+      "fin": 11.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "marea",
+      "inicio": 11.44,
+      "fin": 11.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "del",
+      "inicio": 11.68,
+      "fin": 11.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Sol,",
+      "inicio": 11.92,
+      "fin": 12.4,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "menos",
+      "inicio": 12.56,
+      "fin": 12.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 12.88,
+      "fin": 12.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 12.96,
+      "fin": 13,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mitad",
+      "inicio": 13.04,
+      "fin": 13.28,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 13.36,
+      "fin": 13.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "fuerte.",
+      "inicio": 13.52,
+      "fin": 13.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.32,
+      "fin": 14.36,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 14.4,
+      "fin": 14.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 14.48,
+      "fin": 14.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "costas,",
+      "inicio": 14.64,
+      "fin": 15.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cangrejos,",
+      "inicio": 15.24,
+      "fin": 16.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "caracoles",
+      "inicio": 16.16,
+      "fin": 16.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 16.8,
+      "fin": 16.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "aves",
+      "inicio": 16.96,
+      "fin": 17.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "viven",
+      "inicio": 17.44,
+      "fin": 17.76,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.8,
+      "fin": 17.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 17.96,
+      "fin": 18.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "vaivén.",
+      "inicio": 18.12,
+      "fin": 18.8,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 19.04,
+      "fin": 19.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 19.16,
+      "fin": 19.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Gran",
+      "inicio": 19.28,
+      "fin": 19.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Barrera",
+      "inicio": 19.52,
+      "fin": 19.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 19.88,
+      "fin": 19.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Coral,",
+      "inicio": 20,
+      "fin": 20.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 20.72,
+      "fin": 21.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 21.2,
+      "fin": 21.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "corales",
+      "inicio": 21.28,
+      "fin": 21.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sueltan",
+      "inicio": 21.76,
+      "fin": 22.08,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 22.16,
+      "fin": 22.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "huevos",
+      "inicio": 22.32,
+      "fin": 22.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 22.6,
+      "fin": 22.64,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 22.68,
+      "fin": 22.72,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "vez",
+      "inicio": 22.8,
+      "fin": 23.04,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "después",
+      "inicio": 23.16,
+      "fin": 23.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 23.48,
+      "fin": 23.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 23.56,
+      "fin": 23.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "luna",
+      "inicio": 23.68,
+      "fin": 23.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "llena.",
+      "inicio": 23.92,
+      "fin": 24.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Sin",
+      "inicio": 24.64,
+      "fin": 24.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ella,",
+      "inicio": 24.88,
+      "fin": 25.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "perderían",
+      "inicio": 25.36,
+      "fin": 25.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 25.8,
+      "fin": 25.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "reloj.",
+      "inicio": 25.92,
+      "fin": 26.72,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.76,
+      "fin": 26.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.96,
+      "fin": 27.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 27.12,
+      "fin": 27.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "peligroso",
+      "inicio": 27.36,
+      "fin": 27.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 28,
+      "fin": 28.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 28.16,
+      "fin": 28.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "vería:",
+      "inicio": 28.32,
+      "fin": 29.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 29.2,
+      "fin": 29.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Luna",
+      "inicio": 29.36,
+      "fin": 29.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sujeta",
+      "inicio": 29.68,
+      "fin": 30.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 30.16,
+      "fin": 30.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "eje",
+      "inicio": 30.4,
+      "fin": 30.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.68,
+      "fin": 30.72,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 30.8,
+      "fin": 30.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Tierra,",
+      "inicio": 30.96,
+      "fin": 31.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 31.52,
+      "fin": 31.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 31.72,
+      "fin": 31.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mano",
+      "inicio": 31.96,
+      "fin": 32.16,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 32.2,
+      "fin": 32.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sostiene",
+      "inicio": 32.32,
+      "fin": 32.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 32.72,
+      "fin": 32.8,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "trompo.",
+      "inicio": 32.853,
+      "fin": 33.6,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Por",
+      "inicio": 33.64,
+      "fin": 33.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 33.76,
+      "fin": 33.92,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 34,
+      "fin": 34.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "inclinación",
+      "inicio": 34.28,
+      "fin": 34.88,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 34.92,
+      "fin": 35.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 35.28,
+      "fin": 35.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cambia,",
+      "inicio": 35.4,
+      "fin": 35.92,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 35.947,
+      "fin": 35.973,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 36,
+      "fin": 36.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "estaciones",
+      "inicio": 36.16,
+      "fin": 36.8,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "son",
+      "inicio": 36.92,
+      "fin": 37.04,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "estables.",
+      "inicio": 37.16,
+      "fin": 38.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Sin",
+      "inicio": 38.16,
+      "fin": 38.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ella,",
+      "inicio": 38.32,
+      "fin": 38.72,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 38.8,
+      "fin": 38.88,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 38.96,
+      "fin": 39.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 39.56,
+      "fin": 39.6,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "años,",
+      "inicio": 39.68,
+      "fin": 40.16,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 40.2,
+      "fin": 40.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 40.32,
+      "fin": 40.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "podría",
+      "inicio": 40.64,
+      "fin": 40.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "bambolearse",
+      "inicio": 41.04,
+      "fin": 41.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mucho",
+      "inicio": 41.8,
+      "fin": 42.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "más,",
+      "inicio": 42.12,
+      "fin": 42.64,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 42.72,
+      "fin": 42.8,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 42.88,
+      "fin": 42.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ella,",
+      "inicio": 43.04,
+      "fin": 43.6,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 43.72,
+      "fin": 43.84,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 43.88,
+      "fin": 43.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "clima.",
+      "inicio": 44,
+      "fin": 44.8,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 44.88,
+      "fin": 44.96,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 45,
+      "fin": 45.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 45.36,
+      "fin": 45.44,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "existió:",
+      "inicio": 45.52,
+      "fin": 46.48,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "según",
+      "inicio": 46.56,
+      "fin": 46.72,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 46.76,
+      "fin": 46.8,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "teoría",
+      "inicio": 46.88,
+      "fin": 47.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 47.36,
+      "fin": 47.52,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "aceptada,",
+      "inicio": 47.6,
+      "fin": 48.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "nació",
+      "inicio": 48.28,
+      "fin": 48.56,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 48.6,
+      "fin": 48.64,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 48.72,
+      "fin": 48.8,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "choque",
+      "inicio": 48.88,
+      "fin": 49.12,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "gigante",
+      "inicio": 49.2,
+      "fin": 49.84,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "contra",
+      "inicio": 49.96,
+      "fin": 50.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 50.16,
+      "fin": 50.2,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 50.24,
+      "fin": 51.04,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Lo",
+      "inicio": 51.08,
+      "fin": 51.12,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "inquietante",
+      "inicio": 51.2,
+      "fin": 51.76,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 51.84,
+      "fin": 51.92,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 52,
+      "fin": 52.08,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 52.12,
+      "fin": 52.16,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "hace",
+      "inicio": 52.2,
+      "fin": 52.4,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "falta",
+      "inicio": 52.48,
+      "fin": 52.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "imaginarlo:",
+      "inicio": 52.76,
+      "fin": 53.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 53.72,
+      "fin": 53.76,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Luna",
+      "inicio": 53.84,
+      "fin": 54.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 54.32,
+      "fin": 54.48,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 54.52,
+      "fin": 54.56,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 54.64,
+      "fin": 54.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "yendo.",
+      "inicio": 54.84,
+      "fin": 55.68,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Los",
+      "inicio": 55.72,
+      "fin": 55.76,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "espejos",
+      "inicio": 55.84,
+      "fin": 56.24,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 56.32,
+      "fin": 56.4,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "dejó",
+      "inicio": 56.44,
+      "fin": 56.6,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 56.64,
+      "fin": 56.72,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Apolo",
+      "inicio": 56.76,
+      "fin": 57.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "once",
+      "inicio": 57.12,
+      "fin": 57.36,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 57.44,
+      "fin": 57.52,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "miden",
+      "inicio": 57.56,
+      "fin": 57.76,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 57.84,
+      "fin": 58,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "láser:",
+      "inicio": 58.12,
+      "fin": 58.72,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 58.8,
+      "fin": 58.88,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "aleja",
+      "inicio": 58.96,
+      "fin": 59.2,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 59.307,
+      "fin": 59.52,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 59.6,
+      "fin": 59.92,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 60.04,
+      "fin": 60.48,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 60.56,
+      "fin": 60.64,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "año,",
+      "inicio": 60.72,
+      "fin": 61.12,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 61.16,
+      "fin": 61.2,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 61.28,
+      "fin": 61.36,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 61.4,
+      "fin": 61.44,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "crecen",
+      "inicio": 61.52,
+      "fin": 61.76,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 61.84,
+      "fin": 61.92,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "uñas.",
+      "inicio": 62,
+      "fin": 62.56,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 62.8,
+      "fin": 63.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 63.12,
+      "fin": 63.16,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "unos",
+      "inicio": 63.2,
+      "fin": 63.36,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 63.44,
+      "fin": 64.08,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 64.16,
+      "fin": 64.48,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 64.52,
+      "fin": 64.56,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "años,",
+      "inicio": 64.72,
+      "fin": 65.2,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 65.28,
+      "fin": 65.36,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 65.44,
+      "fin": 65.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "podrá",
+      "inicio": 65.6,
+      "fin": 65.76,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "tapar",
+      "inicio": 65.84,
+      "fin": 66.08,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 66.12,
+      "fin": 66.16,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Sol:",
+      "inicio": 66.24,
+      "fin": 66.88,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 66.92,
+      "fin": 66.96,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "acabarán",
+      "inicio": 67.04,
+      "fin": 67.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 67.6,
+      "fin": 67.68,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "eclipses",
+      "inicio": 67.72,
+      "fin": 68.16,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "totales.",
+      "inicio": 68.28,
+      "fin": 69.12,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 69.2,
+      "fin": 69.36,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 69.44,
+      "fin": 69.52,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "mírala",
+      "inicio": 69.68,
+      "fin": 70.08,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "esta",
+      "inicio": 70.16,
+      "fin": 70.24,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "noche:",
+      "inicio": 70.32,
+      "fin": 70.88,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 70.96,
+      "fin": 71.04,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 71.08,
+      "fin": 71.12,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 71.18,
+      "fin": 71.24,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "estar",
+      "inicio": 71.3,
+      "fin": 71.36,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "ahí",
+      "inicio": 71.4,
+      "fin": 71.52,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 71.6,
+      "fin": 71.68,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 71.76,
+      "fin": 72.56,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 72.64,
+      "fin": 73.12,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 73.147,
+      "fin": 73.173,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 73.2,
+      "fin": 73.24,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 73.28,
+      "fin": 73.52,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 73.6,
+      "fin": 73.68,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 73.72,
+      "fin": 73.76,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "pueda",
+      "inicio": 73.84,
+      "fin": 73.96,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "interesar.",
+      "inicio": 74,
+      "fin": 74.72,
+      "frase": 14,
+      "clave": false
+    }
+  ]
+}
