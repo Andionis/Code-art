@@ -8,7 +8,7 @@ import { RAIZ, argumentos, ayuda, cargarClaves, escribirJson, fallo, ffmpeg, lee
 
 ayuda(`
 node piezas/lyric/preparar.mjs <proyecto> --cancion cancion.mp3 --desde 20 --hasta 46.6 --letra letra.txt
-                               [--fondo video.mp4] [--x 0.5] [--funde 41.75] [--sin-marca] [--color]
+                               [--fondo video.mp4] [--x 0.5] [--funde 41.75] [--con-marca] [--color]
 node piezas/lyric/preparar.mjs <proyecto> --poner-audio "revisar/tmp.mp4" --salida "revisar/Nombre v1 (borrador).mp4"
 
 <proyecto>   la carpeta (proyectos/...); si no existe, se crea con ese nombre corto (lyric-dios-primero).
@@ -19,7 +19,7 @@ node piezas/lyric/preparar.mjs <proyecto> --poner-audio "revisar/tmp.mp4" --sali
              Sin fondo: un degradado oscuro con el color de cada línea.
 --funde      el segundo de la canción en que empieza el desvanecido (de la música y de la imagen, hasta el final).
              Sin nada: el último segundo y poco.
---sin-marca  sin la marca de agua Michi Lyrics. --color: el fondo a color (por defecto, blanco y negro).
+--con-marca  con la marca de agua (por defecto, sin: el creador la quitó de todos sus videos). --color: el fondo a color (por defecto, blanco y negro).
 --poner-audio  cambia el audio de un render por la canción en estéreo (render.mjs la mezcla en mono).
 `);
 
@@ -159,7 +159,7 @@ if (op.fondo) {
 
 // --- el guion y el plano
 const guion = leerJson(join(dir, "guion.json"));
-Object.assign(guion, { titulo: guion.titulo || basename(dir), subtitulos: "no", frases: fs.map((f) => ({ texto: f.texto, clave: f.clave })), lyric: { bn: !op.color, funde: r3(funde), marca: !op["sin-marca"] } });
+Object.assign(guion, { titulo: guion.titulo || basename(dir), subtitulos: "no", frases: fs.map((f) => ({ texto: f.texto, clave: f.clave })), lyric: { bn: !op.color, funde: r3(funde), marca: !!op["con-marca"] && !op["sin-marca"] } });
 escribirJson(join(dir, "guion.json"), guion);
 for (const f of readdirSync(join(dir, "video", "planos"))) rmSync(join(dir, "video", "planos", f));
 copyFileSync(join(RAIZ, "piezas", "planos", "letra.js"), join(dir, "video", "planos", "01-letra.js"));

@@ -36,7 +36,7 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
   por pantalla (las líneas largas, en pantallas seguidas); la clave enorme, en el color de su línea, con brillo.
 - Final: tras la última palabra, la letra se va en 1 s y la canción sigue sonando sin letra mientras imagen y música
   se desvanecen a negro hasta el final (`--funde` = el segundo de la canción en que acaba la última palabra).
-- Marca de agua 2000 LYRICS (`#piezas/marca-agua.js`), salvo que diga que no para ese video (`--sin-marca`).
+- Sin marca de agua (la pidió quitar en todos sus videos).
 
 ## Lyric video estilo «Ansiedad» (Fuerza Regida)
 
@@ -77,8 +77,7 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
   en cada extremo, **sin tope y sin transparencias ni imagen doble** (sin mezclar fotogramas: el script le quita los
   repetidos y le pone intermedios con minterpolate). Modelo: `proyectos/2026-12-03-lyric-amanece`.
 - Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo.
-- Marca de agua: «2000 LYRICS» en un círculo chiquito que gira, arriba a la derecha (`#piezas/marca-agua.js`; la
-  pidió en Amanece, para todos sus videos).
+- Sin marca de agua (la pidió quitar en todos sus videos; la pieza `#piezas/marca-agua.js` sigue guardada).
 - Letra: Sofia Sans Extra Condensed Black (`letra/`, la más parecida a la foto que mandó: gruesa, estrecha, esquinas
   algo redondeadas), mayúsculas, blanca `#ffffff` (más clara, lo pidió), sin brillo ni color, 60 px. Una sola línea,
   abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre
