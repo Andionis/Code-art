@@ -28,6 +28,13 @@
   Sustituye a la de Michi Lyrics.
 
 ## Mis videos
+- «El mismo proceso de elaboración que existe con este video, hazlo con todos. Cuando yo abro una nueva sección, haz
+  el proceso de elaboración a sí mismo. No me envíe tantos borradores. Solo el video renderizado, el video final
+  completo» (y antes: «no me mande el borrador avanza con la siguiente de una vez»): en los videos explicativos se
+  sigue `METODO.md` igual (el guion se le enseña y lo aprueba antes de la voz), pero **sin borradores**: ni de cada
+  escena ni del video completo. Todas las escenas se hacen y se revisan seguidas, y se le entrega directamente el
+  video final en alta calidad, con su miniatura y sus descripciones. Si pide cambios, se rehace y se entrega otra
+  vez el final.
 - «Guárdame el formato del video para cuando te mande otro del formato que sea lo pongas como ansiedad»: **el estilo
   Ansiedad es su estilo por defecto.** Cuando mande un video (vertical, horizontal o cuadrado) para hacer un lyric, se
   hace estilo Ansiedad (`plantillas.md`) aunque no lo diga, sin preguntar el estilo; el video final queda en el formato
