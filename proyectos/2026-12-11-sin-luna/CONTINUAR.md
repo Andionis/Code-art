@@ -12,7 +12,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pendiente del creador
 
--
+- Aprobar el borrador completo (revisar/completo v1 (borrador).mp4). Miniatura y descripciones ya listas en salida/2026-12-11-sin-luna/.
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
@@ -22,10 +22,10 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
   - [x] escena 1 (el hook, hasta 7,4 s)
-  - [ ] escena 2 (el mar y la vida, hasta 26,7 s)
-  - [ ] escena 3 (el eje, hasta 44,8 s)
-  - [ ] escena 4 (el origen y la Luna que se va, hasta 55,7 s)
-  - [ ] escena 5 (el final)
+  - [x] escena 2 (el mar y la vida, hasta 26,7 s)
+  - [x] escena 3 (el eje, hasta 44,8 s)
+  - [x] escena 4 (el origen y la Luna que se va, hasta 55,7 s)
+  - [x] escena 5 (el final)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
