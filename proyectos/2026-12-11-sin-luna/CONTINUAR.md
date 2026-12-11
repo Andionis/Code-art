@@ -6,13 +6,13 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Lo decidido (con las palabras del creador)
 
 - «Quiero un video de entre 60 y 90 segundos», «estilo documental, misterioso, educativo y profesional», «sin inventar datos», «un final sorprendente».
-- Guion: «Apruebo». Video completo: «Apruebo».
+- Guion: «Apruebo». Video completo: «Apruebo». Luego: «Cámbialo el final por esto ¿Crees que la humanidad podría sobrevivir en una Tierra sin Luna?» (sustituye al cierre de siempre en este video; voz rehecha, 78,9 s; en «sin Luna» la Luna se apaga como en el hook).
 - Escena 1 aprobada: «Elimina la marca de agua no me mande el borrador avanza con la siguiente de una vez»: este video va sin marca de agua, y se hacen todas las escenas seguidas, sin borradores por escena; se le enseña el video entero.
 - Voz: su cuenta de ElevenLabs es gratuita (Antonio no se puede por API): «Usa la voz de Liam» (TX3LPaxmHKxFdv7VOQHJ).
 
 ## Pendiente del creador
 
-- Nada: entregado.
+- Nada: entregado (v2, con el final nuevo).
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 

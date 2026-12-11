@@ -6,7 +6,7 @@
 La noche oscura sería lo de menos: el mar, los corales y hasta el clima dependen de ella. Y lo más inquietante: ya se está yendo, casi 4 cm cada año.
 
 Envíaselo a ese amigo que se queda mirando la Luna.
-¿Qué te sorprendió más: las mareas, el eje de la Tierra o los eclipses?
+¿Crees que la humanidad podría sobrevivir en una Tierra sin Luna?
 
 #luna #espacio #ciencia #astronomia #datoscuriosos
 
@@ -28,4 +28,4 @@ Envíaselo a ese amigo que se queda mirando la Luna.
 
 ## Facebook Reels
 
-¿Qué pasaría si la Luna desapareciera esta noche? Sin ella cambiarían el mar, los animales de la costa y hasta el clima de todo el planeta 🌕 Envíaselo a un amigo que le pueda interesar. ¿Lo sabías? #luna #espacio
+¿Qué pasaría si la Luna desapareciera esta noche? Sin ella cambiarían el mar, los animales de la costa y hasta el clima de todo el planeta 🌕 ¿Crees que la humanidad podría sobrevivir en una Tierra sin Luna? Envíaselo a un amigo que le pueda interesar. #luna #espacio

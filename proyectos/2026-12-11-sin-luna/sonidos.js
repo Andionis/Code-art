@@ -79,5 +79,11 @@ pon("aire", m7.anillo + 1.2, { ancla: "empieza", db: -17, vel: 0.5 });
 pon("aire", v.frase(13).t("mirala") - 0.1, { ancla: "empieza", db: -14, vel: 0.5, que: "sube hacia la Luna" });
 pon("late", m8.late, { db: -11, que: "la Luna late" });
 pon("aire", v.frase(14).inicio, { ancla: "empieza", db: -12, vel: 0.5, que: "se acerca a la Luna" });
+pon("estallido", m8.apaga + 0.55, { reves: true, db: -10, que: "la Luna se apaga otra vez" });
+
+// huecos
+pon("aire", v.frase(9).t("teoria") - 0.3, { ancla: "empieza", db: -15, vel: 0.6, que: "la Tierra joven gira" });
+pon("aire", v.frase(12).t("eclipses"), { ancla: "empieza", db: -17, vel: 0.5, que: "el anillo brilla" });
+pon("aire", v.frase(14).t("humanidad"), { ancla: "empieza", db: -14, vel: 0.5, que: "sigue acercándose" });
 
 export default e;

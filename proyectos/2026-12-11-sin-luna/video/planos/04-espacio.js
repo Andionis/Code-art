@@ -49,7 +49,7 @@ const giro = (() => { const P = []; for (let tt = T0 - 0.1, x = 0; tt < Tfin + 1
 // ---------------------------------------------------------------- la Luna
 // presente hasta «Sin ella» (sale disparada); vuelve a nacer del anillo al final de la frase 9
 const Tjunta = Tf9 - 0.45;
-const ang = (t) => 0.6 + t * 0.85;                         // dónde va en su órbita
+const ang = (t) => 0.6 + (t - (Tyendo - 54.84)) * 0.85;   // dónde va en su órbita (a la izquierda, a la vista, en «yendo»)
 const distL = (t) => {
   if (t < Tsin + 0.1) return 1.55;
   if (t < Tjunta) return 1.55 + 14 * sale(tr(t, Tsin + 0.1, Tsin + 1.4));
