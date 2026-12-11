@@ -15,7 +15,7 @@ const raiz = new URL("../../", import.meta.url);
 const L = JSON.parse(readFileSync(new URL("guion.json", raiz), "utf8")).lyric || {};
 const BN = L.bn !== false;                       // blanco y negro (la letra sigue a color)
 const FUNDE = L.funde ?? v.duracion - 1.2;       // donde empieza el desvanecido (el mismo que el de la música)
-const MARCA = L.marca === true;                  // marca de agua: solo si se pide (el creador la quitó de todos sus videos)
+const MARCA = L.marca !== false;                 // marca de agua 2000 LYRICS (va en los lyric videos)
 
 // el ritmo
 const ritmo = existsSync(new URL("audio/golpes.json", raiz)) ? JSON.parse(readFileSync(new URL("audio/golpes.json", raiz), "utf8")) : { golpes: [] };

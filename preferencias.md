@@ -26,8 +26,10 @@
 - Pocos emojis, sin hashtag fijo.
 
 ## Marca de agua
-- «Quítala en todos los videos»: **ningún video lleva marca de agua** (ni los explicativos ni los lyric). La pieza
-  `#piezas/marca-agua.js` («2000 LYRICS» en círculo) queda guardada por si un día la vuelve a pedir.
+- «Quiero hacer una marca de agua para los video que diga 2000 Lyrics que sea chiquita y un círculo giratorio en la
+  esquinita derecha arriba», «que sean las letras que giren»: `marcaDeAgua(g, { t })` de `#piezas/marca-agua.js`.
+- «Quítala en todos los videos» y luego «Los lyrics si»: **los lyric videos sí llevan la marca de agua**; los videos
+  explicativos (`METODO.md`), **no** (ni en las portadas).
 
 ## Mis videos
 - «El mismo proceso de elaboración que existe con este video, hazlo con todos. Cuando yo abro una nueva sección, haz
@@ -59,4 +61,4 @@
   sin transparencias; `plantillas.md`).
 - «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
   video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
-  doble; sin marca de agua desde que pidió quitarla en todos); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
+  doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
