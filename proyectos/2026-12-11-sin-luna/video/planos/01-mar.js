@@ -7,7 +7,6 @@
 // - «y eso sería lo de menos»: la cámara baja hacia las olas oscuras y se para.
 import * as k from "#kit";
 import { v } from "#voz";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { luna, cieloNoche, mar, viaLactea } from "../mundo.js";
 
 export const desde = 0;
@@ -53,5 +52,4 @@ export function dibuja(g, t) {
     vg.addColorStop(0, `rgba(3,5,12,${velo})`); vg.addColorStop(0.6, `rgba(3,5,12,${velo * 0.7})`); vg.addColorStop(1, "rgba(3,5,12,0)");
     g.fillStyle = vg; g.fillRect(0, 0, 1080, 700);
   }
-  marcaDeAgua(g, { t });
 }

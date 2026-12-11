@@ -7,6 +7,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - «Quiero un video de entre 60 y 90 segundos», «estilo documental, misterioso, educativo y profesional», «sin inventar datos», «un final sorprendente».
 - Guion: «Apruebo».
+- Escena 1 aprobada: «Elimina la marca de agua no me mande el borrador avanza con la siguiente de una vez»: este video va sin marca de agua, y se hacen todas las escenas seguidas, sin borradores por escena; se le enseña el video entero.
 - Voz: su cuenta de ElevenLabs es gratuita (Antonio no se puede por API): «Usa la voz de Liam» (TX3LPaxmHKxFdv7VOQHJ).
 
 ## Pendiente del creador
@@ -20,7 +21,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 3. La voz (una sola vez, con el guion cerrado)
 - [x] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook, hasta 7,4 s)
+  - [x] escena 1 (el hook, hasta 7,4 s)
   - [ ] escena 2 (el mar y la vida, hasta 26,7 s)
   - [ ] escena 3 (el eje, hasta 44,8 s)
   - [ ] escena 4 (el origen y la Luna que se va, hasta 55,7 s)
