@@ -29,3 +29,5 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Para seguir en un chat nuevo
 
 Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el proyecto 2026-12-12-al-capone-parte-2»**.
+- Guion v2 con los cambios históricos del creador; voz Liam 97,4 s aprobada («Apruebo la voz, empieza a animar»).
+- 17 planos hechos y revisados, sonido hecho. Render final en salida/2026-12-12-al-capone-parte-2/ con flyer.jpg (portada 1, «Cayó por no pagar IMPUESTOS») y descripciones.md. Serie terminada.
