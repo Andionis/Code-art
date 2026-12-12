@@ -1,0 +1,24 @@
+{
+  "titulo": "Al Capone: lo atrapó una cuenta de impuestos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Sabías que a Al Capone, el gánster más temido de Estados Unidos, no lo atrapó la policía… sino una cuenta de impuestos?", "clave": "impuestos", "hook": true },
+    { "texto": "Y no fue por falta de crímenes.", "clave": "crímenes", "hook": true },
+    { "texto": "En los años veinte, Estados Unidos prohibió el alcohol.", "clave": "prohibió" },
+    { "texto": "Y Capone se lo vendió a escondidas a todo Chicago.", "clave": "Chicago" },
+    { "texto": "Ganaba millones, pero en sus tarjetas decía que vendía muebles usados.", "clave": "muebles" },
+    { "texto": "Tenía comprados a policías, jueces y políticos.", "clave": "comprados" },
+    { "texto": "El 14 de febrero de 1929, siete hombres de una banda rival aparecieron muertos en un garaje.", "clave": "garaje", "dicho": "El catorce de febrero de mil novecientos veintinueve, siete hombres de una banda rival aparecieron muertos en un garaje." },
+    { "texto": "Todos sospechaban de Capone. Nadie pudo probarlo.", "clave": "probarlo" },
+    { "texto": "Entonces el gobierno cambió de arma: en vez de pistolas, calculadoras.", "clave": "calculadoras" },
+    { "texto": "Desde 1927, la ley era clara: hasta el dinero ilegal paga impuestos.", "clave": "ilegal", "dicho": "Desde mil novecientos veintisiete, la ley era clara: hasta el dinero ilegal paga impuestos." },
+    { "texto": "Y Capone nunca había presentado su declaración.", "clave": "nunca" },
+    { "texto": "Unos contadores siguieron su dinero hasta encontrar un libro de cuentas que lo delataba.", "clave": "libro" },
+    { "texto": "En 1931 lo condenaron a once años de prisión. Terminó en Alcatraz.", "clave": "Alcatraz", "dicho": "En mil novecientos treinta y uno lo condenaron a once años de prisión. Terminó en Alcatraz." },
+    { "texto": "Pero ahí apareció su enemigo más silencioso: la sífilis, que le fue borrando la mente.", "clave": "mente" },
+    { "texto": "Salió libre, pero ya no era el mismo. Murió con solo 48 años.", "clave": "48", "dicho": "Salió libre, pero ya no era el mismo. Murió con solo cuarenta y ocho años." },
+    { "texto": "El hombre que esquivó balas y jueces cayó por un papel que todos llenamos cada año.", "clave": "papel" },
+    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+  ]
+}

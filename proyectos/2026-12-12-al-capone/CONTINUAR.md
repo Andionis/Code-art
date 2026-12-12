@@ -31,3 +31,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 ## Decidido
 - Tema: Al Capone («Sobre Al capone»). Pidió: documental, misterioso, educativo, 60-90 s, español latino, datos reales, final sorprendente.
 - Paso 1 hecho (idea.md). Guion v1 enseñado; esperando su visto bueno.
+- Luego pidió un documental de 2 partes (guion largo en documental-2-partes.md) y «Hazlo del máximo que puede durar los videos»: serie de 2 reels de ~90 s (series/al-capone/serie.md). Este proyecto = Parte 1. Guion Parte 1 enseñado; esperando visto bueno. (El reel anterior de 75 s quedó en guion-reel-75s.json.)
