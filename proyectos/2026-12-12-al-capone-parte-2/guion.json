@@ -1,0 +1,90 @@
+{
+  "titulo": "Al Capone · Parte 2: El imperio y la caída",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "Desde los autos, abrieron fuego con ametralladoras contra el restaurante.",
+      "clave": "ametralladoras",
+      "hook": true
+    },
+    {
+      "texto": "Según los relatos de la época, dispararon cientos de balas. Capone terminó en el suelo… y salió ileso.",
+      "clave": "ileso",
+      "hook": true
+    },
+    {
+      "texto": "Las fuentes culpan a la banda rival de Hymie Weiss. Tres semanas después, Weiss cayó acribillado frente a una catedral.",
+      "clave": "catedral"
+    },
+    {
+      "texto": "Capone vivía su mejor momento: cervecerías, bares y casinos, con políticos a sueldo.",
+      "clave": "casinos"
+    },
+    {
+      "texto": "Hasta el 14 de febrero de 1929.",
+      "dicho": "Hasta el catorce de febrero de mil novecientos veintinueve.",
+      "clave": "febrero"
+    },
+    {
+      "texto": "Falsos policías entraron a un garaje y fusilaron a siete hombres ligados a la banda de Bugs Moran.",
+      "dicho": "Falsos policías entraron a un garaje y fusilaron a siete hombres ligados a la banda de Bags Moran.",
+      "clave": "siete"
+    },
+    {
+      "texto": "Capone estaba en Florida, y nadie pudo probar quién lo ordenó.",
+      "clave": "Florida"
+    },
+    {
+      "texto": "Pero la masacre llenó los periódicos del país: Capone ya era un problema nacional.",
+      "clave": "nacional"
+    },
+    {
+      "texto": "No podían probarle un solo asesinato. Así que fueron por su dinero.",
+      "clave": "dinero"
+    },
+    {
+      "texto": "Desde 1927, la ley decía que el dinero ilegal también paga impuestos. Y Capone nunca había declarado nada.",
+      "dicho": "Desde mil novecientos veintisiete, la ley decía que el dinero ilegal también paga impuestos. Y Capone nunca había declarado nada.",
+      "clave": "impuestos"
+    },
+    {
+      "texto": "Los agentes del Tesoro hallaron los libros de un casino de Cicero: la prueba de que el dinero llegaba a él.",
+      "clave": "prueba"
+    },
+    {
+      "texto": "En octubre de 1931 lo declararon culpable de evasión de impuestos: once años de prisión.",
+      "dicho": "En octubre de mil novecientos treinta y uno lo declararon culpable de evasión de impuestos: once años de prisión.",
+      "clave": "once"
+    },
+    {
+      "texto": "Terminó en Alcatraz, como un preso más.",
+      "clave": "Alcatraz"
+    },
+    {
+      "texto": "Allí, una sífilis mal tratada empezó a dañar su cerebro.",
+      "clave": "cerebro"
+    },
+    {
+      "texto": "Salió libre en 1939, enfermo y confundido. Nunca volvió a mandar.",
+      "dicho": "Salió libre en mil novecientos treinta y nueve, enfermo y confundido. Nunca volvió a mandar.",
+      "clave": "mandar"
+    },
+    {
+      "texto": "Murió en 1947, con apenas 48 años.",
+      "dicho": "Murió en mil novecientos cuarenta y siete, con apenas cuarenta y ocho años.",
+      "clave": "48"
+    },
+    {
+      "texto": "El hombre que dominó Chicago a balazos cayó por no pagar impuestos.",
+      "clave": "impuestos"
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
+  ],
+  "voz": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ"
+  }
+}
