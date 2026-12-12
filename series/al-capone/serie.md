@@ -12,3 +12,5 @@ Identidad: Chicago años 20-30, sepias y tinta con un acento de color por escena
 - Subtítulos grandes y sincronizados; cambios visuales frecuentes; «PARTE 1» / «PARTE 2» al comienzo.
 - «No pongas toda la explicación en pantalla… la animación debe mostrar lo que está sucediendo, no simplemente ilustrar cada palabra.»
 - El ataque del Hawthorne: presentarlo como episodio narrado por fuentes de la época (sin reconstrucción «segura» de detalles).
+- Cierre de esta serie (pedido para estos videos): «Sígueme para descubrir cómo terminó la historia de Al Capone».
+- «La parte 2 debe comenzar directamente con el ataque al restaurante Hawthorne, sin volver a presentar a Al Capone. Así se sentirá como la continuación de una misma película.»

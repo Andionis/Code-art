@@ -33,3 +33,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Paso 1 hecho (idea.md). Guion v1 enseñado; esperando su visto bueno.
 - Luego pidió un documental de 2 partes (guion largo en documental-2-partes.md) y «Hazlo del máximo que puede durar los videos»: serie de 2 reels de ~90 s (series/al-capone/serie.md). Este proyecto = Parte 1. Guion Parte 1 enseñado; esperando visto bueno. (El reel anterior de 75 s quedó en guion-reel-75s.json.)
 - Ajustes del creador aplicados (escuela 6.º grado, Torrio ya en Chicago, Harvard Inn/Galluccio, Ley Seca enero 1920, cierre suyo). Guion Parte 1 v2 enseñado.
+- Guion Parte 1 v3: frases 5, 6 y cierre cambiados por el creador.

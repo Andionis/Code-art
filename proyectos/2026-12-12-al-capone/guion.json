@@ -23,13 +23,13 @@
       "clave": "pandillas"
     },
     {
-      "texto": "Ahí conoció a Johnny Torrio, que manejaba el crimen como una empresa.",
-      "clave": "Torrio"
+      "texto": "Entre sus primeros contactos criminales estuvo Johnny Torrio, un hombre que terminaría convirtiéndose en su mentor.",
+      "clave": "mentor"
     },
     {
-      "texto": "En 1917, según los relatos más conocidos, Capone insultó a una mujer en el Harvard Inn de Coney Island.",
-      "clave": "insultó",
-      "dicho": "En mil novecientos diecisiete, según los relatos más conocidos, Capone insultó a una mujer en el Harvard Inn de Coney Island."
+      "texto": "En 1917, según los relatos más conocidos, Capone hizo un comentario ofensivo a una mujer en el Harvard Inn de Coney Island.",
+      "clave": "ofensivo",
+      "dicho": "En mil novecientos diecisiete, según los relatos más conocidos, Capone hizo un comentario ofensivo a una mujer en el Harvard Inn de Coney Island."
     },
     {
       "texto": "Su hermano, Frank Galluccio, lo atacó con una navaja. Así nació el apodo: Caracortada.",
@@ -85,8 +85,8 @@
       "dicho": "¿Lograron acabar con Al Capone? Descúbrelo en la parte dos."
     },
     {
-      "texto": "Envíaselo a un amigo que le pueda interesar.",
-      "clave": "amigo"
+      "texto": "Sígueme para descubrir cómo terminó la historia de Al Capone.",
+      "clave": "Sígueme"
     }
   ]
 }
