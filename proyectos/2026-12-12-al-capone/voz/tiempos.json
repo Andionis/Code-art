@@ -1,0 +1,1744 @@
+{
+  "firma": "933c0126b9c7",
+  "duracion": 91.68,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Cómo el hijo de un barbero de Brooklyn se convirtió en el criminal más temido de Estados Unidos?",
+      "clave": "temido",
+      "inicio": 0,
+      "fin": 5.44
+    },
+    {
+      "n": 2,
+      "texto": "Se llamaba Al Capone.",
+      "clave": "Capone",
+      "inicio": 5.68,
+      "fin": 7.32
+    },
+    {
+      "n": 3,
+      "texto": "Nació en 1899, en un barrio pobre de inmigrantes italianos.",
+      "clave": "1899",
+      "inicio": 7.52,
+      "fin": 12.04
+    },
+    {
+      "n": 4,
+      "texto": "Dejó los estudios después del sexto grado, hacia los catorce años, y creció entre pandillas.",
+      "clave": "pandillas",
+      "inicio": 12.24,
+      "fin": 17.52
+    },
+    {
+      "n": 5,
+      "texto": "Entre sus primeros contactos criminales estuvo Johnny Torrio, un hombre que terminaría convirtiéndose en su mentor.",
+      "clave": "mentor",
+      "inicio": 17.68,
+      "fin": 23.96
+    },
+    {
+      "n": 6,
+      "texto": "En 1917, según los relatos más conocidos, Capone hizo un comentario ofensivo a una mujer en el Harvard Inn de Coney Island.",
+      "clave": "ofensivo",
+      "inicio": 24.16,
+      "fin": 32.56
+    },
+    {
+      "n": 7,
+      "texto": "Su hermano, Frank Galluccio, lo atacó con una navaja. Así nació el apodo: Caracortada.",
+      "clave": "Caracortada",
+      "inicio": 32.6,
+      "fin": 38.64
+    },
+    {
+      "n": 8,
+      "texto": "Torrio ya vivía en Chicago, y hacia 1920 lo invitó a unirse.",
+      "clave": "Chicago",
+      "inicio": 38.88,
+      "fin": 43.36
+    },
+    {
+      "n": 9,
+      "texto": "Llegaba en el momento justo: en enero de 1920 entró en vigor la Ley Seca.",
+      "clave": "Ley Seca",
+      "inicio": 43.4,
+      "fin": 49.2
+    },
+    {
+      "n": 10,
+      "texto": "Quedó prohibido fabricar, vender y transportar alcohol en todo el país.",
+      "clave": "prohibido",
+      "inicio": 49.24,
+      "fin": 53.84
+    },
+    {
+      "n": 11,
+      "texto": "Pero la demanda siguió, y aparecieron bares clandestinos que ellos abastecían.",
+      "clave": "clandestinos",
+      "inicio": 53.88,
+      "fin": 58.4
+    },
+    {
+      "n": 12,
+      "texto": "Pagaban a policías y jueces, y ganaban elecciones a la fuerza.",
+      "clave": "fuerza",
+      "inicio": 58.44,
+      "fin": 62.4
+    },
+    {
+      "n": 13,
+      "texto": "En 1925, Torrio sobrevivió a un atentado y decidió retirarse.",
+      "clave": "retirarse",
+      "inicio": 62.44,
+      "fin": 67.28
+    },
+    {
+      "n": 14,
+      "texto": "Le entregó el control de la organización a Capone, que tenía apenas 26 años.",
+      "clave": "26",
+      "inicio": 67.32,
+      "fin": 72.16
+    },
+    {
+      "n": 15,
+      "texto": "Pero sus enemigos no pensaban dejarlo gobernar tranquilamente.",
+      "clave": "enemigos",
+      "inicio": 72.2,
+      "fin": 75.64
+    },
+    {
+      "n": 16,
+      "texto": "En Cicero, mientras Capone comía en el restaurante Hawthorne, varios automóviles se detuvieron frente al edificio.",
+      "clave": "automóviles",
+      "inicio": 75.84,
+      "fin": 82.24
+    },
+    {
+      "n": 17,
+      "texto": "Lo que ocurrió después parecía sacado de una película.",
+      "clave": "película",
+      "inicio": 82.28,
+      "fin": 85.4
+    },
+    {
+      "n": 18,
+      "texto": "¿Lograron acabar con Al Capone? Descúbrelo en la segunda parte. ¡Sígueme para no perdértela!",
+      "clave": "segunda parte",
+      "inicio": 85.6,
+      "fin": 90.88
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 0.4,
+      "fin": 0.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "hijo",
+      "inicio": 0.56,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 0.76,
+      "fin": 0.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 0.88,
+      "fin": 0.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "barbero",
+      "inicio": 0.96,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 1.4,
+      "fin": 1.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Brooklyn",
+      "inicio": 1.52,
+      "fin": 1.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 2,
+      "fin": 2.08,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "convirtió",
+      "inicio": 2.16,
+      "fin": 2.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 2.6,
+      "fin": 2.64,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 2.68,
+      "fin": 2.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "criminal",
+      "inicio": 2.8,
+      "fin": 3.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 3.36,
+      "fin": 3.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "temido",
+      "inicio": 3.68,
+      "fin": 4.16,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 4.2,
+      "fin": 4.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Estados",
+      "inicio": 4.36,
+      "fin": 4.64,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Unidos?",
+      "inicio": 4.72,
+      "fin": 5.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Se",
+      "inicio": 5.68,
+      "fin": 5.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "llamaba",
+      "inicio": 5.84,
+      "fin": 6.24,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Al",
+      "inicio": 6.4,
+      "fin": 6.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Capone.",
+      "inicio": 6.64,
+      "fin": 7.32,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Nació",
+      "inicio": 7.52,
+      "fin": 7.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 7.92,
+      "fin": 8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "1899,",
+      "inicio": 8.08,
+      "fin": 9.68,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 9.72,
+      "fin": 9.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 9.84,
+      "fin": 9.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "barrio",
+      "inicio": 9.92,
+      "fin": 10.16,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pobre",
+      "inicio": 10.24,
+      "fin": 10.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 10.6,
+      "fin": 10.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "inmigrantes",
+      "inicio": 10.72,
+      "fin": 11.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "italianos.",
+      "inicio": 11.28,
+      "fin": 12.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Dejó",
+      "inicio": 12.24,
+      "fin": 12.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 12.48,
+      "fin": 12.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "estudios",
+      "inicio": 12.64,
+      "fin": 13.04,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "después",
+      "inicio": 13.12,
+      "fin": 13.36,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "del",
+      "inicio": 13.44,
+      "fin": 13.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "sexto",
+      "inicio": 13.72,
+      "fin": 13.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "grado,",
+      "inicio": 14,
+      "fin": 14.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 14.56,
+      "fin": 14.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 14.8,
+      "fin": 14.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "catorce",
+      "inicio": 14.92,
+      "fin": 15.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "años,",
+      "inicio": 15.36,
+      "fin": 15.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 15.88,
+      "fin": 15.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "creció",
+      "inicio": 16,
+      "fin": 16.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "entre",
+      "inicio": 16.48,
+      "fin": 16.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pandillas.",
+      "inicio": 16.76,
+      "fin": 17.52,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Entre",
+      "inicio": 17.68,
+      "fin": 17.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 18,
+      "fin": 18.08,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "primeros",
+      "inicio": 18.16,
+      "fin": 18.48,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "contactos",
+      "inicio": 18.68,
+      "fin": 18.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "criminales",
+      "inicio": 19,
+      "fin": 19.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 19.6,
+      "fin": 19.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Johnny",
+      "inicio": 20.08,
+      "fin": 20.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Torrio,",
+      "inicio": 20.4,
+      "fin": 21.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 21.2,
+      "fin": 21.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "hombre",
+      "inicio": 21.32,
+      "fin": 21.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 21.6,
+      "fin": 21.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "terminaría",
+      "inicio": 21.8,
+      "fin": 22.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "convirtiéndose",
+      "inicio": 22.24,
+      "fin": 22.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 23.04,
+      "fin": 23.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 23.2,
+      "fin": 23.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "mentor.",
+      "inicio": 23.52,
+      "fin": 23.96,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 24.16,
+      "fin": 24.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "1917,",
+      "inicio": 24.32,
+      "fin": 25.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "según",
+      "inicio": 25.92,
+      "fin": 26.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 26.16,
+      "fin": 26.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "relatos",
+      "inicio": 26.32,
+      "fin": 26.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 26.8,
+      "fin": 26.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "conocidos,",
+      "inicio": 27.04,
+      "fin": 27.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Capone",
+      "inicio": 27.92,
+      "fin": 28.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hizo",
+      "inicio": 28.36,
+      "fin": 28.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 28.56,
+      "fin": 28.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "comentario",
+      "inicio": 28.72,
+      "fin": 29.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ofensivo",
+      "inicio": 29.2,
+      "fin": 29.76,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 29.8,
+      "fin": 29.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 29.92,
+      "fin": 30,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mujer",
+      "inicio": 30.08,
+      "fin": 30.4,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 30.44,
+      "fin": 30.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 30.52,
+      "fin": 30.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Harvard",
+      "inicio": 30.72,
+      "fin": 31.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Inn",
+      "inicio": 31.12,
+      "fin": 31.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 31.36,
+      "fin": 31.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Coney",
+      "inicio": 31.48,
+      "fin": 31.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Island.",
+      "inicio": 31.84,
+      "fin": 32.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Su",
+      "inicio": 32.6,
+      "fin": 32.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "hermano,",
+      "inicio": 32.72,
+      "fin": 33.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Frank",
+      "inicio": 33.4,
+      "fin": 33.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Galluccio,",
+      "inicio": 33.56,
+      "fin": 34.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.28,
+      "fin": 34.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "atacó",
+      "inicio": 34.4,
+      "fin": 34.8,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 34.88,
+      "fin": 34.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 35.04,
+      "fin": 35.12,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "navaja.",
+      "inicio": 35.2,
+      "fin": 36.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 36.2,
+      "fin": 36.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "nació",
+      "inicio": 36.44,
+      "fin": 36.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 36.76,
+      "fin": 36.8,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "apodo:",
+      "inicio": 36.88,
+      "fin": 37.4,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Caracortada.",
+      "inicio": 37.6,
+      "fin": 38.64,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Torrio",
+      "inicio": 38.88,
+      "fin": 39.28,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 39.36,
+      "fin": 39.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vivía",
+      "inicio": 39.52,
+      "fin": 39.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 39.8,
+      "fin": 39.84,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Chicago,",
+      "inicio": 39.92,
+      "fin": 40.56,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 40.587,
+      "fin": 40.613,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 40.64,
+      "fin": 40.88,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "1920",
+      "inicio": 40.96,
+      "fin": 41.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 42.08,
+      "fin": 42.16,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "invitó",
+      "inicio": 42.24,
+      "fin": 42.48,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 42.507,
+      "fin": 42.533,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "unirse.",
+      "inicio": 42.56,
+      "fin": 43.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Llegaba",
+      "inicio": 43.4,
+      "fin": 43.84,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 43.88,
+      "fin": 43.92,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 44,
+      "fin": 44.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "momento",
+      "inicio": 44.16,
+      "fin": 44.72,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "justo:",
+      "inicio": 44.92,
+      "fin": 45.52,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 45.6,
+      "fin": 45.68,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "enero",
+      "inicio": 45.8,
+      "fin": 46,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 46.04,
+      "fin": 46.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "1920",
+      "inicio": 46.16,
+      "fin": 47.2,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "entró",
+      "inicio": 47.36,
+      "fin": 47.6,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 47.64,
+      "fin": 47.68,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "vigor",
+      "inicio": 47.72,
+      "fin": 48,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 48.08,
+      "fin": 48.16,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Ley",
+      "inicio": 48.24,
+      "fin": 48.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Seca.",
+      "inicio": 48.56,
+      "fin": 49.2,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Quedó",
+      "inicio": 49.24,
+      "fin": 49.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "prohibido",
+      "inicio": 49.52,
+      "fin": 49.84,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "fabricar,",
+      "inicio": 49.92,
+      "fin": 50.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "vender",
+      "inicio": 50.76,
+      "fin": 51.2,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 51.28,
+      "fin": 51.32,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "transportar",
+      "inicio": 51.36,
+      "fin": 51.96,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "alcohol",
+      "inicio": 52,
+      "fin": 52.4,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 52.48,
+      "fin": 52.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 52.8,
+      "fin": 52.96,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 53.04,
+      "fin": 53.12,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "país.",
+      "inicio": 53.16,
+      "fin": 53.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 53.88,
+      "fin": 54,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 54.08,
+      "fin": 54.16,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "demanda",
+      "inicio": 54.24,
+      "fin": 54.56,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "siguió,",
+      "inicio": 54.64,
+      "fin": 55.2,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 55.24,
+      "fin": 55.28,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "aparecieron",
+      "inicio": 55.36,
+      "fin": 55.84,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "bares",
+      "inicio": 55.92,
+      "fin": 56.16,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "clandestinos",
+      "inicio": 56.2,
+      "fin": 56.88,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 56.96,
+      "fin": 57.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "ellos",
+      "inicio": 57.12,
+      "fin": 57.36,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "abastecían.",
+      "inicio": 57.4,
+      "fin": 58.4,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Pagaban",
+      "inicio": 58.44,
+      "fin": 58.72,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 58.76,
+      "fin": 58.8,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "policías",
+      "inicio": 58.88,
+      "fin": 59.44,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 59.48,
+      "fin": 59.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "jueces,",
+      "inicio": 59.6,
+      "fin": 60.16,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 60.2,
+      "fin": 60.24,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "ganaban",
+      "inicio": 60.32,
+      "fin": 60.56,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "elecciones",
+      "inicio": 60.64,
+      "fin": 61.2,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 61.28,
+      "fin": 61.36,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 61.4,
+      "fin": 61.44,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "fuerza.",
+      "inicio": 61.6,
+      "fin": 62.4,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 62.44,
+      "fin": 62.48,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "1925,",
+      "inicio": 62.56,
+      "fin": 64.08,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "Torrio",
+      "inicio": 64.16,
+      "fin": 64.4,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "sobrevivió",
+      "inicio": 64.48,
+      "fin": 64.96,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 65,
+      "fin": 65.04,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 65.08,
+      "fin": 65.12,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "atentado",
+      "inicio": 65.2,
+      "fin": 65.76,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 65.84,
+      "fin": 65.92,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "decidió",
+      "inicio": 66,
+      "fin": 66.32,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "retirarse.",
+      "inicio": 66.4,
+      "fin": 67.28,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "Le",
+      "inicio": 67.32,
+      "fin": 67.36,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "entregó",
+      "inicio": 67.44,
+      "fin": 67.68,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 67.72,
+      "fin": 67.76,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "control",
+      "inicio": 67.92,
+      "fin": 68.08,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 68.12,
+      "fin": 68.16,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 68.2,
+      "fin": 68.24,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "organización",
+      "inicio": 68.36,
+      "fin": 68.88,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 68.92,
+      "fin": 68.96,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Capone,",
+      "inicio": 69.08,
+      "fin": 69.6,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 69.64,
+      "fin": 69.68,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "tenía",
+      "inicio": 69.76,
+      "fin": 70.08,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "apenas",
+      "inicio": 70.2,
+      "fin": 70.56,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "26",
+      "inicio": 70.64,
+      "fin": 71.36,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "años.",
+      "inicio": 71.44,
+      "fin": 72.16,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 72.2,
+      "fin": 72.32,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 72.4,
+      "fin": 72.48,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "enemigos",
+      "inicio": 72.56,
+      "fin": 73.04,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "no",
+      "inicio": 73.2,
+      "fin": 73.28,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "pensaban",
+      "inicio": 73.36,
+      "fin": 73.76,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "dejarlo",
+      "inicio": 73.84,
+      "fin": 74.16,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "gobernar",
+      "inicio": 74.2,
+      "fin": 74.64,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "tranquilamente.",
+      "inicio": 74.76,
+      "fin": 75.64,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "En",
+      "inicio": 75.84,
+      "fin": 75.92,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "Cicero,",
+      "inicio": 76,
+      "fin": 76.64,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "mientras",
+      "inicio": 76.747,
+      "fin": 76.96,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "Capone",
+      "inicio": 77.08,
+      "fin": 77.36,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "comía",
+      "inicio": 77.44,
+      "fin": 77.68,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 77.72,
+      "fin": 77.76,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 77.8,
+      "fin": 77.84,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "restaurante",
+      "inicio": 77.96,
+      "fin": 78.4,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "Hawthorne,",
+      "inicio": 78.48,
+      "fin": 79.28,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "varios",
+      "inicio": 79.36,
+      "fin": 79.6,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "automóviles",
+      "inicio": 79.68,
+      "fin": 80.24,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "se",
+      "inicio": 80.28,
+      "fin": 80.32,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "detuvieron",
+      "inicio": 80.4,
+      "fin": 80.96,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "frente",
+      "inicio": 81,
+      "fin": 81.2,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 81.24,
+      "fin": 81.28,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "edificio.",
+      "inicio": 81.36,
+      "fin": 82.24,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "Lo",
+      "inicio": 82.28,
+      "fin": 82.32,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 82.36,
+      "fin": 82.4,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "ocurrió",
+      "inicio": 82.48,
+      "fin": 82.8,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "después",
+      "inicio": 82.92,
+      "fin": 83.28,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "parecía",
+      "inicio": 83.36,
+      "fin": 83.76,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "sacado",
+      "inicio": 83.84,
+      "fin": 84.4,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 84.44,
+      "fin": 84.48,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 84.56,
+      "fin": 84.64,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "película.",
+      "inicio": 84.72,
+      "fin": 85.4,
+      "frase": 17,
+      "clave": true
+    },
+    {
+      "texto": "¿Lograron",
+      "inicio": 85.6,
+      "fin": 86,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "acabar",
+      "inicio": 86.08,
+      "fin": 86.4,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 86.48,
+      "fin": 86.56,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "Al",
+      "inicio": 86.6,
+      "fin": 86.64,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "Capone?",
+      "inicio": 86.72,
+      "fin": 87.52,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "Descúbrelo",
+      "inicio": 87.64,
+      "fin": 88.08,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 88.12,
+      "fin": 88.16,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 88.2,
+      "fin": 88.24,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "segunda",
+      "inicio": 88.32,
+      "fin": 88.64,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "parte.",
+      "inicio": 88.72,
+      "fin": 89.36,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "¡Sígueme",
+      "inicio": 89.4,
+      "fin": 89.76,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 89.84,
+      "fin": 89.92,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 90,
+      "fin": 90.08,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "perdértela!",
+      "inicio": 90.16,
+      "fin": 90.88,
+      "frase": 18,
+      "clave": false
+    }
+  ]
+}

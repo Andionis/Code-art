@@ -42,7 +42,7 @@
     },
     {
       "texto": "Llegaba en el momento justo: en enero de 1920 entró en vigor la Ley Seca.",
-      "clave": "Ley Seca",
+      "clave": "Seca",
       "dicho": "Llegaba en el momento justo: en enero de mil novecientos veinte entró en vigor la Ley Seca."
     },
     {
@@ -81,7 +81,10 @@
     },
     {
       "texto": "¿Lograron acabar con Al Capone? Descúbrelo en la segunda parte. ¡Sígueme para no perdértela!",
-      "clave": "segunda parte"
+      "clave": "segunda"
     }
-  ]
+  ],
+  "voz": {
+    "id": "TX3LPaxmHKxFdv7VOQHJ"
+  }
 }

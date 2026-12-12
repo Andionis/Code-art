@@ -35,3 +35,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Ajustes del creador aplicados (escuela 6.º grado, Torrio ya en Chicago, Harvard Inn/Galluccio, Ley Seca enero 1920, cierre suyo). Guion Parte 1 v2 enseñado.
 - Guion Parte 1 v3: frases 5, 6 y cierre cambiados por el creador.
 - Guion v4 cerrado (18+19 unidas). Voz bloqueada: cuenta ElevenLabs gratuita no permite Antonio por API (402) y quedan ~2.170 caracteres; esperando: plan Starter o voz Brian.
+- Voz hecha con Liam (TX3LPaxmHKxFdv7VOQHJ), 91,7 s. Esperando que la escuche.
