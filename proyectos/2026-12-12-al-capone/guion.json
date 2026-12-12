@@ -80,13 +80,8 @@
       "clave": "película"
     },
     {
-      "texto": "¿Lograron acabar con Al Capone? Descúbrelo en la parte 2.",
-      "clave": "parte 2",
-      "dicho": "¿Lograron acabar con Al Capone? Descúbrelo en la parte dos."
-    },
-    {
-      "texto": "Sígueme para descubrir cómo terminó la historia de Al Capone.",
-      "clave": "Sígueme"
+      "texto": "¿Lograron acabar con Al Capone? Descúbrelo en la segunda parte. ¡Sígueme para no perdértela!",
+      "clave": "segunda parte"
     }
   ]
 }
