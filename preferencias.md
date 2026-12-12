@@ -51,3 +51,7 @@
 - «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
   video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
   doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
+
+## Cómo me enseñas los videos
+- «Ya no me mande borradores solo el final completo»: no se le mandan borradores de escenas; se revisa todo por
+  dentro y se le enseña solo el video final completo.

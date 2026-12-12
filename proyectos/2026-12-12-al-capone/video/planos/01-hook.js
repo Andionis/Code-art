@@ -6,7 +6,6 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { calle, capone, lluvia, acabado, rotuloParte } from "../mundo.js";
-import { marcaDeAgua } from "#piezas/marca-agua.js";
 
 export const desde = 0;
 const f1 = v.frase(1), f2 = v.frase(2);
@@ -61,5 +60,4 @@ export function dibuja(g, t) {
   if (rayo > 0.01) { g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(200,215,255,${0.35 * rayo})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   acabado(g, t);
   rotuloParte(g, t, -0.4, Tcri - 0.15, "PARTE 1");
-  marcaDeAgua(g, { t });
 }

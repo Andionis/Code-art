@@ -3,7 +3,7 @@
 Datos y fuentes: proyectos/2026-12-12-al-capone/idea.md y documental-2-partes.md.
 Identidad: Chicago años 20-30, sepias y tinta con un acento de color por escena; rótulo «PARTE N» en el primer segundo.
 
-1. **El ascenso** — de Brooklyn a jefe de Chicago con 26 años. Gancho: la fila de autos frente al hotel Hawthorne (1926). Proyecto: proyectos/2026-12-12-al-capone/
+1. **El ascenso** — de Brooklyn a jefe de Chicago con 26 años. Gancho: la fila de autos frente al hotel Hawthorne (1926). Proyecto: proyectos/2026-12-12-al-capone/ ✓ hecho (salida/2026-12-12-al-capone/)
 2. **El imperio y la caída** — la lluvia de balas, San Valentín, los contadores, el juicio por impuestos, Alcatraz, la sífilis y su muerte con 48 años.
 
 ## Lo que pidió para los dos reels (sus palabras, resumidas)
@@ -14,3 +14,4 @@ Identidad: Chicago años 20-30, sepias y tinta con un acento de color por escena
 - El ataque del Hawthorne: presentarlo como episodio narrado por fuentes de la época (sin reconstrucción «segura» de detalles).
 - Cierre de esta serie (pedido para estos videos): «Sígueme para descubrir cómo terminó la historia de Al Capone».
 - «La parte 2 debe comenzar directamente con el ataque al restaurante Hawthorne, sin volver a presentar a Al Capone. Así se sentirá como la continuación de una misma película.»
+- «Sin marca de agua» (Al Capone): sin la marca 2000 LYRICS en los dos reels.

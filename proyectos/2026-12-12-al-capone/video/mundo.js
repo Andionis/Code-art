@@ -330,6 +330,8 @@ export function autoLado(g, x, y, s, op = {}) {
 // Dibujado en unidades de 1/1000 m: el sombrero llega a -1820.
 export function capone(g, x, y, s, op = {}) {
   const giro = op.giro || 0, luz = op.luz ?? 0.6, sil = op.silueta || 0, cic = op.cicatriz ?? 0.5, rim = op.rim || "255,200,140";
+  const ropa = { sombrero: ["#4c4a48", "#a7a29a", "#55524e"], traje: ["#0e0e12", "#2c2b33", "#121116"], corbata: "#7a1a1e", cinta: "#0c0b0b", ...(op.ropa || {}) };
+  const cicVis = op.cicatrices ?? 1;
   g.save(); g.translate(x, y); g.scale(s / 1000, s / 1000);
   const osc = (c, u) => k.mezColor(c, "#050403", u);
   // ---- el abrigo largo y las piernas
@@ -346,7 +348,7 @@ export function capone(g, x, y, s, op = {}) {
   };
   abrigo();
   const ag = g.createLinearGradient(-330, 0, 330, 0);
-  ag.addColorStop(0, osc("#0e0e12", sil)); ag.addColorStop(0.55, osc("#2c2b33", sil)); ag.addColorStop(1, osc("#121116", sil));
+  ag.addColorStop(0, osc(ropa.traje[0], sil)); ag.addColorStop(0.55, osc(ropa.traje[1], sil)); ag.addColorStop(1, osc(ropa.traje[2], sil));
   g.fillStyle = ag; g.fill();
   // raya diplomática
   g.save(); abrigo(); g.clip();
@@ -360,7 +362,7 @@ export function capone(g, x, y, s, op = {}) {
   // camisa y corbata
   g.fillStyle = osc("#e9e2d4", Math.max(sil, 0.25 - luz * 0.25));
   g.beginPath(); g.moveTo(-95, -1430); g.lineTo(0, -1180); g.lineTo(95, -1430); g.closePath(); g.fill();
-  g.fillStyle = osc("#7a1a1e", sil);
+  g.fillStyle = osc(ropa.corbata, sil);
   g.beginPath(); g.moveTo(-26, -1420); g.lineTo(26, -1420); g.lineTo(16, -1380); g.lineTo(34, -1200); g.lineTo(0, -1165); g.lineTo(-34, -1200); g.lineTo(-16, -1380); g.closePath(); g.fill();
   // solapas anchas
   g.fillStyle = osc("#0b0b0e", sil);
@@ -406,12 +408,13 @@ export function capone(g, x, y, s, op = {}) {
   g.fillStyle = "rgba(30,16,10,0.18)"; g.beginPath(); g.ellipse(hx, -1458, 60, 10, 0, 0, 6.283); g.fill();
   // las tres cicatrices, en su mejilla izquierda (a la derecha de quien mira)
   const cx0 = hx * 1.2 + 52;
+  g.globalAlpha *= cicVis;
   g.strokeStyle = `rgba(${k.mezRgb("150,80,70", "255,225,200", cic)},${0.55 + 0.45 * cic})`;
   for (const [a, b, c, d, w] of [[cx0, -1585, cx0 + 40, -1520, 6], [cx0 + 18, -1560, cx0 + 48, -1505, 5], [cx0 - 6, -1535, cx0 + 22, -1490, 4]]) {
     g.lineWidth = w; g.beginPath(); g.moveTo(a, b); g.quadraticCurveTo((a + c) / 2 + 8, (b + d) / 2, c, d); g.stroke();
   }
   g.restore();
-  if (cic > 0.05) k.brillo(g, cx0 + 22, -1540, 220 * cic, "255,210,180", 0.35 * cic);
+  if (cic > 0.05 && cicVis > 0.05) k.brillo(g, cx0 + 22, -1540, 220 * cic, "255,210,180", 0.35 * cic * cicVis);
   // orejas
   g.fillStyle = osc("#7a523c", Math.max(sil, 1 - lz * 0.8));
   for (const sx of [-1, 1]) { g.beginPath(); g.ellipse(hx + sx * 118, -1580, 18, 34, 0, 0, 6.283); g.fill(); }
@@ -419,10 +422,10 @@ export function capone(g, x, y, s, op = {}) {
   const ala = () => { g.beginPath(); g.moveTo(hx - 250, -1655); g.quadraticCurveTo(hx - 200, -1700, hx, -1708); g.quadraticCurveTo(hx + 200, -1700, hx + 250, -1655); g.quadraticCurveTo(hx + 200, -1640, hx, -1648); g.quadraticCurveTo(hx - 200, -1640, hx - 250, -1655); g.closePath(); };
   const copa = () => { g.beginPath(); g.moveTo(hx - 140, -1690); g.quadraticCurveTo(hx - 150, -1790, hx - 100, -1815); g.quadraticCurveTo(hx - 40, -1790, hx, -1800); g.quadraticCurveTo(hx + 40, -1790, hx + 100, -1815); g.quadraticCurveTo(hx + 150, -1790, hx + 140, -1690); g.closePath(); };
   const hg = g.createLinearGradient(hx - 250, 0, hx + 250, 0);
-  hg.addColorStop(0, osc("#4c4a48", sil)); hg.addColorStop(0.5, osc("#a7a29a", sil * 0.9 + (1 - luz) * 0.3)); hg.addColorStop(1, osc("#55524e", sil));
+  hg.addColorStop(0, osc(ropa.sombrero[0], sil)); hg.addColorStop(0.5, osc(ropa.sombrero[1], sil * 0.9 + (1 - luz) * 0.3)); hg.addColorStop(1, osc(ropa.sombrero[2], sil));
   copa(); g.fillStyle = hg; g.fill();
   g.strokeStyle = `rgba(0,0,0,0.45)`; g.lineWidth = 5; g.beginPath(); g.moveTo(hx, -1800); g.quadraticCurveTo(hx + 6, -1750, hx, -1712); g.stroke();
-  g.fillStyle = osc("#0c0b0b", sil); g.fillRect(hx - 141, -1712, 282, 30);
+  g.fillStyle = osc(ropa.cinta, sil); g.fillRect(hx - 141, -1712, 282, 30);
   ala(); g.fillStyle = hg; g.fill();
   g.save(); ala(); g.clip(); g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.12; g.drawImage(k.manchas, hx - 260, -1830, 520, 200); g.restore();
   g.restore();
@@ -449,5 +452,75 @@ export function rotuloParte(g, t, t0, t1, texto = "PARTE 1") {
   g.fillStyle = "#f3e9d6"; g.fillText(texto, 0, 0);
   g.shadowBlur = 0;
   g.fillStyle = "#c8282e"; g.fillRect(-250, 105, 500, 12);
+  g.restore();
+}
+
+// ---------------------------------------------------------------- un chico de la calle (gorra plana, chaqueta)
+// De pie en (x, y = los pies), s px por metro (mide 1,45 m). op: { color, agachado (0..1), brazo (0..1, extiende la mano), luz }
+export function chico(g, x, y, s, op = {}) {
+  const ag = op.agachado || 0, luz = op.luz ?? 0.5, col = op.color || "#3b2f27", br = op.brazo || 0;
+  g.save(); g.translate(x, y); g.scale(s / 1000, s / 1000);
+  const h = mez(1450, 980, ag);
+  g.fillStyle = "rgba(0,0,0,0.45)"; g.beginPath(); g.ellipse(0, 0, 230, 40, 0, 0, 6.283); g.fill();
+  // piernas
+  g.fillStyle = "#1f1a17";
+  if (ag > 0.5) { g.beginPath(); g.moveTo(-140, 0); g.lineTo(-90, -330); g.lineTo(60, -330); g.lineTo(140, 0); g.lineTo(60, 0); g.lineTo(0, -220); g.lineTo(-60, 0); g.fill(); }
+  else { g.fillRect(-95, -h * 0.47, 75, h * 0.47); g.fillRect(20, -h * 0.47, 75, h * 0.47); }
+  g.fillStyle = "#0c0a09"; g.beginPath(); g.ellipse(-60, -12, 70, 24, 0, 0, 6.283); g.ellipse(60, -12, 70, 24, 0, 0, 6.283); g.fill();
+  // chaqueta
+  const top = -h + 250, cg = g.createLinearGradient(-200, 0, 200, 0);
+  cg.addColorStop(0, k.mezColor(col, "#000000", 0.6)); cg.addColorStop(0.6, k.mezColor(col, "#ffffff", 0.08 * luz)); cg.addColorStop(1, k.mezColor(col, "#000000", 0.5));
+  g.fillStyle = cg;
+  g.beginPath(); g.moveTo(-175, top + 60); g.quadraticCurveTo(-190, top + 10, -120, top); g.lineTo(120, top); g.quadraticCurveTo(190, top + 10, 175, top + 60);
+  g.lineTo(165, -h * 0.45); g.lineTo(-165, -h * 0.45); g.closePath(); g.fill();
+  // brazo derecho que se extiende
+  g.save(); g.translate(150, top + 60); g.rotate(mez(0.15, -1.25, br));
+  g.fillStyle = k.mezColor(col, "#000000", 0.3); k.redondo(g, -35, 0, 70, 330, 30); g.fill();
+  g.fillStyle = "#b98a68"; g.beginPath(); g.arc(0, 345, 34, 0, 6.283); g.fill();
+  g.restore();
+  // cabeza y gorra plana
+  const hy = top - 120;
+  g.fillStyle = "#6b4a36"; g.fillRect(-35, top - 40, 70, 50);
+  const pg = g.createLinearGradient(-90, 0, 90, 0); pg.addColorStop(0, "#7d5640"); pg.addColorStop(0.55, k.mezColor("#d3a07c", "#7d5640", 1 - luz)); pg.addColorStop(1, "#8a5f45");
+  g.fillStyle = pg; g.beginPath(); g.ellipse(0, hy, 88, 112, 0, 0, 6.283); g.fill();
+  const sb = g.createLinearGradient(0, hy - 110, 0, hy - 10); sb.addColorStop(0, "rgba(5,4,3,0.85)"); sb.addColorStop(1, "rgba(5,4,3,0)");
+  g.fillStyle = sb; g.fillRect(-90, hy - 110, 180, 100);
+  g.fillStyle = "#2a2420"; g.beginPath(); g.ellipse(0, hy - 78, 112, 50, 0, Math.PI, 0); g.fill();
+  g.beginPath(); g.ellipse(40, hy - 72, 105, 20, -0.08, 0, 6.283); g.fill();
+  g.restore();
+}
+
+// ---------------------------------------------------------------- el periódico de 1920
+// Centro (x, y), ancho w, girado ang. titular: en grande; sub: debajo.
+export function periodico(g, x, y, w, ang, titular, sub, al = 1) {
+  fuente();
+  const h = w * 1.3;
+  g.save(); g.globalAlpha *= al; g.translate(x, y); g.rotate(ang);
+  g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 50; g.shadowOffsetY = 25;
+  g.fillStyle = "#e4d8bf"; g.fillRect(-w / 2, -h / 2, w, h); g.shadowColor = "rgba(0,0,0,0)";
+  g.globalCompositeOperation = "multiply"; g.globalAlpha *= 0.35; g.drawImage(k.manchas, -w / 2, -h / 2, w, h); g.globalAlpha /= 0.35; g.globalCompositeOperation = "source-over";
+  g.fillStyle = "#1b1712"; g.textAlign = "center"; g.textBaseline = "middle";
+  g.font = `${w * 0.075}px SofiaXC`; g.fillText("CHICAGO DAILY", 0, -h / 2 + w * 0.08);
+  g.fillRect(-w * 0.44, -h / 2 + w * 0.13, w * 0.88, w * 0.008); g.fillRect(-w * 0.44, -h / 2 + w * 0.145, w * 0.88, w * 0.004);
+  g.font = `${w * 0.24}px SofiaXC`; g.fillText(titular, 0, -h / 2 + w * 0.32);
+  g.font = `${w * 0.075}px SofiaXC`; g.fillText(sub, 0, -h / 2 + w * 0.5);
+  // columnas de texto: rayitas grises
+  const az = azar(5);
+  g.fillStyle = "rgba(40,34,28,0.55)";
+  for (let c = 0; c < 3; c++) for (let r = 0; r < 26; r++) {
+    const cx = -w * 0.44 + c * w * 0.3, cy = -h / 2 + w * 0.6 + r * w * 0.025;
+    if (cy > h / 2 - w * 0.05) break;
+    g.fillRect(cx, cy, w * (0.24 + az() * 0.03), w * 0.009);
+  }
+  g.restore();
+}
+
+// Un fondo de papel / pared oscura con luz cálida desde (lx, ly). tinte: "r,g,b".
+export function fondoCalido(g, lx = 540, ly = 700, tinte = "200,130,70", base = "#0d0907", al = 0.55) {
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+  g.fillStyle = base; g.fillRect(0, 0, 1080, 1920);
+  const gr = g.createRadialGradient(lx, ly, 50, lx, ly, 1300); gr.addColorStop(0, `rgba(${tinte},${al})`); gr.addColorStop(1, "rgba(0,0,0,0)");
+  g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+  g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.35; g.drawImage(k.manchas, -200, -200, 1500, 2400);
   g.restore();
 }

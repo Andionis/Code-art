@@ -37,3 +37,5 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Guion v4 cerrado (18+19 unidas). Voz bloqueada: cuenta ElevenLabs gratuita no permite Antonio por API (402) y quedan ~2.170 caracteres; esperando: plan Starter o voz Brian.
 - Voz hecha con Liam (TX3LPaxmHKxFdv7VOQHJ), 91,7 s. Esperando que la escuche.
 - Plan hecho (plan.md, 6 escenas). Escena 1 (hook) v1 enseñada.
+- Creador: «Sin marca de agua y ya no me mande borradores solo el final completo». Escena 1 hecha (sin marca). Seguir con escenas 2-6 sin enseñar borradores; al final, render completo + flyer + descripciones.
+- Escenas 1-6 hechas, sonido hecho. Render final en salida/2026-12-12-al-capone/ con flyer.jpg (portada 2, el espejo) y descripciones.md. Siguiente: Parte 2 (proyecto nuevo, empieza en el Hawthorne; reutiliza capone() y calle() de video/mundo.js). Ojo: quedan pocos caracteres de voz en ElevenLabs este mes (~640).
