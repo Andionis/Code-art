@@ -4,17 +4,17 @@
   "subtitulos": "arriba",
   "frases": [
     {
-      "texto": "Desde los autos, abrieron fuego con ametralladoras contra el restaurante.",
-      "clave": "ametralladoras",
+      "texto": "Desde varios automóviles abrieron fuego contra el restaurante.",
+      "clave": "fuego",
       "hook": true
     },
     {
-      "texto": "Según los relatos de la época, dispararon cientos de balas. Capone terminó en el suelo… y salió ileso.",
+      "texto": "Según los relatos de la época, dispararon cientos de veces. Capone estaba dentro… y salió ileso.",
       "clave": "ileso",
       "hook": true
     },
     {
-      "texto": "Las fuentes culpan a la banda rival de Hymie Weiss. Tres semanas después, Weiss cayó acribillado frente a una catedral.",
+      "texto": "Las fuentes culpan a la banda rival de Hymie Weiss. Tres semanas después, Weiss fue asesinado a tiros frente a una catedral.",
       "clave": "catedral"
     },
     {
@@ -40,17 +40,17 @@
       "clave": "nacional"
     },
     {
-      "texto": "No podían probarle un solo asesinato. Así que fueron por su dinero.",
-      "clave": "dinero"
-    },
-    {
-      "texto": "Desde 1927, la ley decía que el dinero ilegal también paga impuestos. Y Capone nunca había declarado nada.",
-      "dicho": "Desde mil novecientos veintisiete, la ley decía que el dinero ilegal también paga impuestos. Y Capone nunca había declarado nada.",
+      "texto": "Nunca lograron condenarlo por asesinato. Así que fueron por sus impuestos.",
       "clave": "impuestos"
     },
     {
-      "texto": "Los agentes del Tesoro hallaron los libros de un casino de Cicero: la prueba de que el dinero llegaba a él.",
-      "clave": "prueba"
+      "texto": "Desde 1927, la justicia podía exigir impuestos incluso por ingresos ilegales.",
+      "dicho": "Desde mil novecientos veintisiete, la justicia podía exigir impuestos incluso por ingresos ilegales.",
+      "clave": "ilegales"
+    },
+    {
+      "texto": "Los agentes del Tesoro reconstruyeron las ganancias de sus negocios de juego en Cicero y reunieron pruebas que lo vinculaban con ellas.",
+      "clave": "pruebas"
     },
     {
       "texto": "En octubre de 1931 lo declararon culpable de evasión de impuestos: once años de prisión.",
@@ -58,12 +58,12 @@
       "clave": "once"
     },
     {
-      "texto": "Terminó en Alcatraz, como un preso más.",
+      "texto": "Terminó en Alcatraz, después de pasar por otras prisiones.",
       "clave": "Alcatraz"
     },
     {
-      "texto": "Allí, una sífilis mal tratada empezó a dañar su cerebro.",
-      "clave": "cerebro"
+      "texto": "La sífilis que llevaba años sin tratar avanzó y comenzó a destruir sus capacidades mentales.",
+      "clave": "mentales"
     },
     {
       "texto": "Salió libre en 1939, enfermo y confundido. Nunca volvió a mandar.",
