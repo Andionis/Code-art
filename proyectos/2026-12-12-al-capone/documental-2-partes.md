@@ -42,7 +42,7 @@ Una barbería con su poste de rayas. A lo lejos, grúas del puerto y chimeneas.
 
 ### Escena 4 — La calle · 0:50-1:15
 **Narración:**
-«Alphonse dejó la escuela muy joven, alrededor de los catorce años. La versión más repetida dice que lo expulsaron tras golpear a una maestra, pero no hay un documento que lo confirme. Lo que sí sabemos es que creció en la calle, cerca de pandillas del barrio.»
+«Alphonse dejó los estudios después del sexto grado, hacia los catorce años. La versión más repetida dice que lo expulsaron tras golpear a una maestra, pero no hay un documento que lo confirme. Lo que sí sabemos es que creció en la calle, cerca de pandillas del barrio.»
 
 **Visual:** Un pupitre vacío y una ventana de escuela. Fuera, un callejón donde un grupo de adolescentes con gorras
 juega a los dados contra una pared. Un chico (Alphonse, de espaldas, sin rostro definido) los mira y se acerca.
@@ -61,7 +61,7 @@ billetes se transforman en un organigrama dibujado con tinta que se extiende por
 
 ### Escena 6 — La cicatriz · 1:45-2:15
 **Narración:**
-«Torrio se fue a Chicago, y Capone siguió en Brooklyn bajo la protección de otro mafioso, Frankie Yale. Trabajó como cantinero y portero en su local de Coney Island, el Harvard Inn. Allí, en 1917, le dijo algo ofensivo a una mujer. El hermano de ella lo atacó con una navaja y le dejó tres cicatrices en el lado izquierdo de la cara. Así nació un apodo que, según quienes lo conocieron, detestaba: Scarface.»
+«Torrio se fue a Chicago, y Capone siguió en Brooklyn bajo la protección de otro mafioso, Frankie Yale. Trabajó como cantinero y portero en su local de Coney Island, el Harvard Inn. Allí, en 1917, según los relatos más conocidos, insultó a una mujer. Su hermano, Frank Galluccio, lo atacó con una navaja y le dejó tres cicatrices en el lado izquierdo de la cara. Así nació un apodo que, según quienes lo conocieron, detestaba: Scarface.»
 **[Comprobado]:** las cicatrices, el Harvard Inn, 1917. **[Versión discutida]:** los detalles de la pelea.
 
 **Visual:** El Harvard Inn de noche: luces de colores de Coney Island al fondo, banda de jazz, humo. La pelea se cuenta

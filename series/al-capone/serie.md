@@ -5,3 +5,10 @@ Identidad: Chicago años 20-30, sepias y tinta con un acento de color por escena
 
 1. **El ascenso** — de Brooklyn a jefe de Chicago con 26 años. Gancho: la fila de autos frente al hotel Hawthorne (1926). Proyecto: proyectos/2026-12-12-al-capone/
 2. **El imperio y la caída** — la lluvia de balas, San Valentín, los contadores, el juicio por impuestos, Alcatraz, la sífilis y su muerte con 48 años.
+
+## Lo que pidió para los dos reels (sus palabras, resumidas)
+- Vertical 9:16, animación 2D sin fotografías reales.
+- «El mismo diseño de Al Capone, con su rostro, cicatrices, sombrero y vestimenta consistentes» en los dos (un solo dibujo de Capone en video/mundo.js, reutilizado en la Parte 2).
+- Subtítulos grandes y sincronizados; cambios visuales frecuentes; «PARTE 1» / «PARTE 2» al comienzo.
+- «No pongas toda la explicación en pantalla… la animación debe mostrar lo que está sucediendo, no simplemente ilustrar cada palabra.»
+- El ataque del Hawthorne: presentarlo como episodio narrado por fuentes de la época (sin reconstrucción «segura» de detalles).

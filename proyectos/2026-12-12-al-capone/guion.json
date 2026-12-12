@@ -3,23 +3,90 @@
   "idioma": "es",
   "subtitulos": "arriba",
   "frases": [
-    { "texto": "¿Cómo el hijo de un barbero de Brooklyn se convirtió en el criminal más temido de Estados Unidos?", "clave": "temido", "hook": true },
-    { "texto": "Se llamaba Al Capone. Y todo empezó en la calle.", "clave": "calle", "hook": true },
-    { "texto": "Nació en 1899, en un barrio pobre de inmigrantes italianos.", "clave": "1899", "dicho": "Nació en mil ochocientos noventa y nueve, en un barrio pobre de inmigrantes italianos." },
-    { "texto": "Dejó la escuela hacia los catorce años y empezó a hacerle encargos a un mafioso: Johnny Torrio.", "clave": "Torrio" },
-    { "texto": "Torrio le enseñó algo peligroso: que el crimen se podía manejar como una empresa.", "clave": "empresa" },
-    { "texto": "A los dieciocho, trabajando en un bar, un hombre lo atacó con una navaja.", "clave": "navaja" },
-    { "texto": "Le dejó tres cicatrices en la cara. Desde entonces lo llamaron Caracortada.", "clave": "Caracortada" },
-    { "texto": "Poco después, Torrio lo llamó a Chicago.", "clave": "Chicago" },
-    { "texto": "Y en 1920, Estados Unidos prohibió el alcohol.", "clave": "prohibió", "dicho": "Y en mil novecientos veinte, Estados Unidos prohibió el alcohol." },
-    { "texto": "Pero la gente no dejó de beber: solo empezó a hacerlo a escondidas.", "clave": "escondidas" },
-    { "texto": "Miles de bares secretos necesitaban cerveza y whisky… y ellos se la vendían.", "clave": "bares" },
-    { "texto": "Pagaban a policías y jueces, y ganaban elecciones a la fuerza.", "clave": "fuerza" },
-    { "texto": "Las bandas rivales respondieron a balazos.", "clave": "balazos" },
-    { "texto": "En 1925, Torrio sobrevivió de milagro a un ataque y decidió retirarse.", "clave": "retirarse", "dicho": "En mil novecientos veinticinco, Torrio sobrevivió de milagro a un ataque y decidió retirarse." },
-    { "texto": "Le dejó todo a su alumno. Al Capone tenía veintiséis años.", "clave": "veintiséis" },
-    { "texto": "Y sus enemigos ya estaban planeando cómo matarlo.", "clave": "matarlo" },
-    { "texto": "Un día, una fila de autos frenó frente al hotel donde él comía. ¿Sobrevivió? Eso, en la parte 2.", "clave": "parte 2", "dicho": "Un día, una fila de autos frenó frente al hotel donde él comía. ¿Sobrevivió? Eso, en la parte dos." },
-    { "texto": "Envíaselo a un amigo que le pueda interesar.", "clave": "amigo" }
+    {
+      "texto": "¿Cómo el hijo de un barbero de Brooklyn se convirtió en el criminal más temido de Estados Unidos?",
+      "clave": "temido",
+      "hook": true
+    },
+    {
+      "texto": "Se llamaba Al Capone.",
+      "clave": "Capone",
+      "hook": true
+    },
+    {
+      "texto": "Nació en 1899, en un barrio pobre de inmigrantes italianos.",
+      "clave": "1899",
+      "dicho": "Nació en mil ochocientos noventa y nueve, en un barrio pobre de inmigrantes italianos."
+    },
+    {
+      "texto": "Dejó los estudios después del sexto grado, hacia los catorce años, y creció entre pandillas.",
+      "clave": "pandillas"
+    },
+    {
+      "texto": "Ahí conoció a Johnny Torrio, que manejaba el crimen como una empresa.",
+      "clave": "Torrio"
+    },
+    {
+      "texto": "En 1917, según los relatos más conocidos, Capone insultó a una mujer en el Harvard Inn de Coney Island.",
+      "clave": "insultó",
+      "dicho": "En mil novecientos diecisiete, según los relatos más conocidos, Capone insultó a una mujer en el Harvard Inn de Coney Island."
+    },
+    {
+      "texto": "Su hermano, Frank Galluccio, lo atacó con una navaja. Así nació el apodo: Caracortada.",
+      "clave": "Caracortada"
+    },
+    {
+      "texto": "Torrio ya vivía en Chicago, y hacia 1920 lo invitó a unirse.",
+      "clave": "Chicago",
+      "dicho": "Torrio ya vivía en Chicago, y hacia mil novecientos veinte lo invitó a unirse."
+    },
+    {
+      "texto": "Llegaba en el momento justo: en enero de 1920 entró en vigor la Ley Seca.",
+      "clave": "Ley Seca",
+      "dicho": "Llegaba en el momento justo: en enero de mil novecientos veinte entró en vigor la Ley Seca."
+    },
+    {
+      "texto": "Quedó prohibido fabricar, vender y transportar alcohol en todo el país.",
+      "clave": "prohibido"
+    },
+    {
+      "texto": "Pero la demanda siguió, y aparecieron bares clandestinos que ellos abastecían.",
+      "clave": "clandestinos"
+    },
+    {
+      "texto": "Pagaban a policías y jueces, y ganaban elecciones a la fuerza.",
+      "clave": "fuerza"
+    },
+    {
+      "texto": "En 1925, Torrio sobrevivió a un atentado y decidió retirarse.",
+      "clave": "retirarse",
+      "dicho": "En mil novecientos veinticinco, Torrio sobrevivió a un atentado y decidió retirarse."
+    },
+    {
+      "texto": "Le entregó el control de la organización a Capone, que tenía apenas 26 años.",
+      "clave": "26",
+      "dicho": "Le entregó el control de la organización a Capone, que tenía apenas veintiséis años."
+    },
+    {
+      "texto": "Pero sus enemigos no pensaban dejarlo gobernar tranquilamente.",
+      "clave": "enemigos"
+    },
+    {
+      "texto": "En Cicero, mientras Capone comía en el restaurante Hawthorne, varios automóviles se detuvieron frente al edificio.",
+      "clave": "automóviles"
+    },
+    {
+      "texto": "Lo que ocurrió después parecía sacado de una película.",
+      "clave": "película"
+    },
+    {
+      "texto": "¿Lograron acabar con Al Capone? Descúbrelo en la parte 2.",
+      "clave": "parte 2",
+      "dicho": "¿Lograron acabar con Al Capone? Descúbrelo en la parte dos."
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
   ]
 }
