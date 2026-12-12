@@ -279,7 +279,7 @@ pone; la imagen pasa a la Chicago de 1926 bajo la lluvia, con los faros de la pr
 **Cámara:** Grúa que se eleva desde el sombrero, por encima de las palmeras, hasta el cielo; fundido encadenado a Chicago.
 **Música y sonido:** Olas suaves. El tema principal, en solo de piano, termina en una sola nota.
 
-**Narración de la Parte 2:** ≈ 660 palabras.
+**Narración de la Parte 2:** ≈ 690 palabras.
 
 ---
 
