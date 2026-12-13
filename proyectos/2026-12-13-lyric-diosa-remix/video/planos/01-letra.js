@@ -10,7 +10,7 @@
 // - Al final, la letra se va y la música sigue mientras todo se funde a negro ("funde" en guion.json → "lyric").
 import * as k from "#kit";
 import { v } from "#voz";
-import { loadImage, GlobalFonts } from "@napi-rs/canvas";
+import { loadImage, GlobalFonts, createCanvas } from "@napi-rs/canvas";
 import { marcaDeAgua } from "#piezas/marca-agua.js";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
@@ -47,7 +47,7 @@ function fondo(g, t) {
 // --- la letra: gruesa y estrecha, esquinas algo redondeadas (un trazo fino), blanca, sin brillo;
 // una sola línea de 3 palabras como mucho, y cada palabra sale cuando se canta, centrada.
 GlobalFonts.registerFromPath(new URL("../../../../letra/SofiaSansExtraCondensed-Black.ttf", import.meta.url).pathname, "SofiaXC");
-const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 60, ESP = 2, Y = FY + FH * 0.62;
+const GRIS = "#ffffff" /* blanca (lo pidió) */, TAM = 84, ESP = 3, Y = FY + FH * 0.62;
 const fuente = `${TAM}px SofiaXC`;
 const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 
@@ -66,6 +66,7 @@ function escribe(g, s, x, y) {
   for (const ch of s) { g.fillText(ch, x, y); g.strokeText(ch, x, y); x += g.measureText(ch).width + ESP; }
 }
 let colocado = false;
+const capa = (() => { const cv = createCanvas(1080, 1920); return { cv, ctx: cv.getContext("2d") }; })();
 function coloca(g) {
   g.font = fuente;
   const hueco = g.measureText(" ").width + ESP * 2;
@@ -84,7 +85,7 @@ function coloca(g) {
 function letra(g, t) {
   if (!colocado) coloca(g);
   g.font = fuente; g.textAlign = "left"; g.textBaseline = "middle";
-  g.fillStyle = GRIS; g.strokeStyle = GRIS; g.lineWidth = 1.6; g.lineJoin = "round";
+  g.fillStyle = GRIS; g.strokeStyle = GRIS; g.lineWidth = 2.2; g.lineJoin = "round";
   trozos.forEach((tr, i) => {
     const sig = trozos[i + 1];
     // una palabra cada vez: se queda hasta que se canta la siguiente (o 0,8 s si hay pausa) y se cambia en seco
@@ -97,10 +98,18 @@ function letra(g, t) {
     let W = 0;
     tr.ps.forEach((p, j) => { W += ents[j] * (p.ancho + (j ? tr.hueco : 0)); });
     const x0 = CX - W / 2;
+    // la letra con transparencia (lo pidió en Diosa Remix): se dibuja entera en una capa aparte y se pone al 70 %,
+    // para que dentro de cada letra se vea un poco el video
     tr.ps.forEach((p, j) => {
       if (t < p.w.inicio - 0.06) return;
-      g.globalAlpha = ents[j] * sal;
-      escribe(g, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
+      capa.ctx.clearRect(0, 0, 1080, 1920);
+      const c = capa.ctx;
+      c.font = fuente; c.textAlign = "left"; c.textBaseline = "middle";
+      c.fillStyle = GRIS; c.strokeStyle = GRIS; c.lineWidth = 2.2; c.lineJoin = "round";
+      c.setTransform(g.getTransform());
+      escribe(c, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
+      c.resetTransform();
+      g.save(); g.resetTransform(); g.globalAlpha = 0.7 * ents[j] * sal; g.drawImage(capa.cv, 0, 0); g.restore();
     });
     g.restore();
     g.globalAlpha = 1;
