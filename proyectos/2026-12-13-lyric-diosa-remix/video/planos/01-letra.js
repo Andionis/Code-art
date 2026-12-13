@@ -55,7 +55,7 @@ const limpia = (s) => s.replace(/[.,:"¡!¿?]/g, "").toUpperCase();
 const trozos = [];
 for (const f of v.frases) {
   const ws = v.palabras.filter((w) => w.frase === f.n);
-  const n = Math.max(1, Math.ceil(ws.length / 3)); // como mucho 3 palabras por línea
+  const n = ws.length; // prueba Diosa Remix: una sola palabra cada vez
   for (let j = 0, i0 = 0; j < n; j++) {
     const c = Math.ceil((ws.length - i0) / (n - j));
     trozos.push({ ps: ws.slice(i0, i0 + c).map((w) => ({ w, texto: limpia(w.texto) })) }); i0 += c;
@@ -87,12 +87,13 @@ function letra(g, t) {
   g.fillStyle = GRIS; g.strokeStyle = GRIS; g.lineWidth = 1.6; g.lineJoin = "round";
   trozos.forEach((tr, i) => {
     const sig = trozos[i + 1];
-    const z = sig ? Math.min(sig.inicio - 0.1, Math.max(tr.fin + 0.8, tr.inicio + 0.8)) : FUNDE + 0.4;
-    if (t < tr.inicio - 0.08 || t > z + 0.15) return;
-    const sal = 1 - k.suave(k.tramo(t, z, z + 0.15));
+    // una palabra cada vez: se queda hasta que se canta la siguiente (o 0,8 s si hay pausa) y se cambia en seco
+    const z = sig ? Math.max(tr.inicio + 0.06, Math.min(sig.inicio - 0.06, Math.max(tr.fin + 0.8, tr.inicio + 0.8))) : FUNDE + 0.4;
+    if (t < tr.inicio - 0.06 || t > z + 0.06) return;
+    const sal = 1 - k.suave(k.tramo(t, z, z + 0.06));
     g.save(); g.translate(CX, Y); g.scale(tr.esc, tr.esc); g.translate(-CX, -Y);
     // centrada siempre en lo que ya ha salido: una palabra sola va en el medio, y la línea se recoloca suave
-    const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio + 0.12)));
+    const ents = tr.ps.map((p) => k.suave(k.tramo(t, p.w.inicio - 0.06, p.w.inicio)));
     let W = 0;
     tr.ps.forEach((p, j) => { W += ents[j] * (p.ancho + (j ? tr.hueco : 0)); });
     const x0 = CX - W / 2;

@@ -35,3 +35,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Corregido a mano: «Mitad» empezaba en 0; puesto en 1,56 (voz/tiempos.json). Audio rehecho (audio/cancion-estereo.wav y voz/voz.wav): fundido de 21,72 a 22,0 y silencio, para que no se cuele «La cama».
 - [x] Borrador v1: revisar/Diosa Remix v1 (borrador).mp4
 - [x] Borrador v2 (pidió «el video déjalo tal cual… no lo ponga lento ni le baje el brillo, que se vea claro»): fondo a su velocidad real, de principio a fin (fondo/f a 24 fps sin quitar ni añadir fotogramas), sin brightness/saturate; sombra de abajo más suave (0,35). Hecho en video/planos/01-letra.js.
+- [x] Borrador v3 (prueba, pidió «las letras, por una palabra, una sola, cada vez que lo mencionen»): una palabra cada vez, centrada; se queda hasta la siguiente (o 0,8 s en pausa) y cambia en seco. Tiempos: «si» 4,50 y 8,39 (iban pegadas a «Y»).
