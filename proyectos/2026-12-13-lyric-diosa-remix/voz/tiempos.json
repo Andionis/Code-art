@@ -1,0 +1,519 @@
+{
+  "firma": "cancion",
+  "duracion": 23.3,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Mitad ángel y diabólica",
+      "clave": "diabolica",
+      "inicio": 1.56,
+      "fin": 3.56
+    },
+    {
+      "n": 2,
+      "texto": "Y si te mueres, subo al cielo y te traigo pa'trá'",
+      "clave": "mueres",
+      "inicio": 4.4,
+      "fin": 8.12
+    },
+    {
+      "n": 3,
+      "texto": "Y si Dios no te acepta, me voy detrá' de ti",
+      "clave": "acepta",
+      "inicio": 8.34,
+      "fin": 11.26
+    },
+    {
+      "n": 4,
+      "texto": "Contigo yo sentí",
+      "clave": "contigo",
+      "inicio": 11.34,
+      "fin": 12.68
+    },
+    {
+      "n": 5,
+      "texto": "Lo que e' el amor, que nunca entendí",
+      "clave": "entendi",
+      "inicio": 13,
+      "fin": 14.96
+    },
+    {
+      "n": 6,
+      "texto": "Tu cuerpo e' un misterio en el que me perdí",
+      "clave": "misterio",
+      "inicio": 15.16,
+      "fin": 17.26
+    },
+    {
+      "n": 7,
+      "texto": "Oré por un milagro y ahora estamo' aquí",
+      "clave": "milagro",
+      "inicio": 17.52,
+      "fin": 19.56
+    },
+    {
+      "n": 8,
+      "texto": "Tú en cuatro y yo dándote con vista al mar",
+      "clave": "dandote",
+      "inicio": 19.613,
+      "fin": 21.84
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Mitad",
+      "inicio": 1.56,
+      "fin": 1.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ángel",
+      "inicio": 2.08,
+      "fin": 2.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 2.48,
+      "fin": 2.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "diabólica",
+      "inicio": 2.62,
+      "fin": 3.56,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.4,
+      "fin": 4.48,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 4.42,
+      "fin": 4.74,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 4.84,
+      "fin": 5.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mueres,",
+      "inicio": 5.32,
+      "fin": 6.14,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "subo",
+      "inicio": 6.18,
+      "fin": 6.34,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 6.38,
+      "fin": 6.5,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cielo",
+      "inicio": 6.6,
+      "fin": 6.86,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 6.88,
+      "fin": 6.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 6.98,
+      "fin": 7.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "traigo",
+      "inicio": 7.14,
+      "fin": 7.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "pa'trá'",
+      "inicio": 7.62,
+      "fin": 8.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 8.34,
+      "fin": 8.42,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 8.34,
+      "fin": 8.42,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Dios",
+      "inicio": 8.46,
+      "fin": 8.68,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 8.68,
+      "fin": 8.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 8.84,
+      "fin": 8.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "acepta,",
+      "inicio": 8.94,
+      "fin": 9.38,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "me",
+      "inicio": 9.46,
+      "fin": 9.58,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "voy",
+      "inicio": 9.62,
+      "fin": 9.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "detrá'",
+      "inicio": 9.92,
+      "fin": 10.553,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 10.76,
+      "fin": 10.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ti",
+      "inicio": 11.04,
+      "fin": 11.26,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Contigo",
+      "inicio": 11.34,
+      "fin": 11.84,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "yo",
+      "inicio": 11.9,
+      "fin": 12.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "sentí",
+      "inicio": 12.18,
+      "fin": 12.68,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Lo",
+      "inicio": 13,
+      "fin": 13.1,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 13.12,
+      "fin": 13.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "e'",
+      "inicio": 13.28,
+      "fin": 13.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 13.34,
+      "fin": 13.42,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "amor,",
+      "inicio": 13.5,
+      "fin": 13.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 13.82,
+      "fin": 13.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 14,
+      "fin": 14.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "entendí",
+      "inicio": 14.32,
+      "fin": 14.96,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Tu",
+      "inicio": 15.16,
+      "fin": 15.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 15.28,
+      "fin": 15.5,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "e'",
+      "inicio": 15.54,
+      "fin": 15.62,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 15.62,
+      "fin": 15.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "misterio",
+      "inicio": 15.7,
+      "fin": 16.04,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 16.08,
+      "fin": 16.16,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 16.18,
+      "fin": 16.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 16.3,
+      "fin": 16.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 16.52,
+      "fin": 16.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "perdí",
+      "inicio": 16.78,
+      "fin": 17.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Oré",
+      "inicio": 17.52,
+      "fin": 17.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 17.74,
+      "fin": 17.84,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 17.88,
+      "fin": 17.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "milagro",
+      "inicio": 17.98,
+      "fin": 18.3,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 18.36,
+      "fin": 18.44,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ahora",
+      "inicio": 18.44,
+      "fin": 18.6,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "estamo'",
+      "inicio": 18.64,
+      "fin": 19.069,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "aquí",
+      "inicio": 19.2,
+      "fin": 19.56,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Tú",
+      "inicio": 19.613,
+      "fin": 19.742,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 19.72,
+      "fin": 19.8,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 19.84,
+      "fin": 20.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 20.16,
+      "fin": 20.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 20.3,
+      "fin": 20.38,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "dándote",
+      "inicio": 20.4,
+      "fin": 20.8,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 20.86,
+      "fin": 21,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vista",
+      "inicio": 21.06,
+      "fin": 21.38,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 21.44,
+      "fin": 21.54,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mar",
+      "inicio": 21.62,
+      "fin": 21.84,
+      "frase": 8,
+      "clave": false
+    }
+  ]
+}

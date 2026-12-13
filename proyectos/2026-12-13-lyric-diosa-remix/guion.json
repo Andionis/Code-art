@@ -1,0 +1,45 @@
+{
+  "titulo": "Lyric video lyric-diosa-remix",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Mitad ángel y diabólica",
+      "clave": "diabolica"
+    },
+    {
+      "texto": "Y si te mueres, subo al cielo y te traigo pa'trá'",
+      "clave": "mueres"
+    },
+    {
+      "texto": "Y si Dios no te acepta, me voy detrá' de ti",
+      "clave": "acepta"
+    },
+    {
+      "texto": "Contigo yo sentí",
+      "clave": "contigo"
+    },
+    {
+      "texto": "Lo que e' el amor, que nunca entendí",
+      "clave": "entendi"
+    },
+    {
+      "texto": "Tu cuerpo e' un misterio en el que me perdí",
+      "clave": "misterio"
+    },
+    {
+      "texto": "Oré por un milagro y ahora estamo' aquí",
+      "clave": "milagro"
+    },
+    {
+      "texto": "Tú en cuatro y yo dándote con vista al mar",
+      "clave": "dandote"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 21.8,
+    "marca": false,
+    "velocidad": 0.28
+  }
+}
