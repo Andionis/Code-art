@@ -35,7 +35,7 @@ function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
   // tal cual (lo pidió en Diosa Remix): a su velocidad real, de principio a fin, sin bajarle el brillo ni el color
-  const q0 = Math.min(cuadros.length - 1, Math.floor(t * FPS_FONDO));
+  const q0 = Math.min(cuadros.length - 1, Math.round(t * FPS_FONDO));
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
