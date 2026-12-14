@@ -56,3 +56,8 @@
   «un poco más grande» y con transparencia («que se vea un poco dentro de cada letra el video de fondo»). Sustituye a
   lo de 3 palabras por línea, el fondo lento y más oscuro de Amanece. Ya está en `plantillas.md` y en
   `piezas/planos/letra-ansiedad.js`.
+- «Guárdalo para todos mis lyrics» (Dile): el fondo «más lento, fluido, y que no tenga reverso sino que se repita
+  sin pantalla negra» (a la mitad de velocidad, en bucle siempre hacia delante), «un poco azulejo y un poco oscuro»
+  (y luego «un poco más»), y las letras «normal sin opacidad» (blancas, sólidas). Sustituye a lo de Diosa Remix del
+  fondo tal cual y la letra con transparencia. Ya está en `plantillas.md`, `piezas/planos/letra-ansiedad.js` y
+  `piezas/lyric/estilo-ansiedad.mjs`.

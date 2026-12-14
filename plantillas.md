@@ -43,8 +43,8 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
 Es su estilo **por defecto**: cuando diga «estilo Ansiedad» o similar, y también cuando mande un video de fondo
 (del formato que sea) o pida un lyric sin decir el estilo (`preferencias.md`). Solo lyric videos: los explicativos
 no cambian (`METODO.md`). Hazlo directamente: no preguntes
-el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-12-13-lyric-diosa-remix`
-(final en `salida/2026-12-13-lyric-diosa-remix/`; antes, Amanece y `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`). No lleva guion, voz ni cierre: la canción es la voz.
+el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-12-14-lyric-dile`
+(final en `salida/2026-12-14-lyric-dile/`; antes, Diosa Remix, Amanece y `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`). No lleva guion, voz ni cierre: la canción es la voz.
 
 **Lo que se le pide** (en un solo mensaje, solo lo que falte; si ya lo mandó, no se pide):
 1. el video de fondo (si manda varios, se unen en el orden en que los subió, con un fundido corto de 0,3 s, al
@@ -70,16 +70,16 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
 5. Aprobado: `node piezas/lyric/estilo-ansiedad.mjs <proyecto> --final --salida "<Artista> - <Canción> (letra).mp4"`.
    Sin miniatura ni descripciones, salvo que las pida.
 
-**El look aprobado** (en `piezas/planos/letra-ansiedad.js`; el de Diosa Remix: «guarda este look para todos los
-lyrics»; no se cambia salvo que lo pida):
-- Fondo **tal cual**: a color, en su formato original, sin recortar (el video final queda en ese formato), **a su
-  velocidad real y claro**: sin ponerlo lento ni bajarle el brillo («no lo ponga lento ni le baje el brillo, que se vea
-  claro»). Si la canción dura más que el video, sigue en ida y vuelta a la misma velocidad. Solo una sombra muy suave
-  abajo (35 %) para leer la letra. Los fotogramas del video, sin quitar ni repetir (30 fps como mucho).
+**El look aprobado** (en `piezas/planos/letra-ansiedad.js` y `estilo-ansiedad.mjs`; el de Dile, 2026-12-14:
+«guárdalo para todos mis lyrics»; no se cambia salvo que lo pida):
+- Fondo a color, en su formato original, sin recortar (el video final queda en ese formato), **más lento y fluido**: a
+  la mitad de velocidad, interpolado a 30 fps (los fotogramas repetidos de una grabación de pantalla se quitan antes).
+  **En bucle siempre hacia delante**: sin ida y vuelta ni pantalla negra; el final se funde 0,6 s con el principio.
+  **Un poco azulado y un poco más oscuro**: un velo `#9fb3e0` en multiply. Una sombra muy suave abajo (35 %).
 - Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo.
 - Marca de agua: «2000 LYRICS» en un círculo chiquito que gira, arriba a la derecha (`#piezas/marca-agua.js`).
-- Letra: Sofia Sans Extra Condensed Black (`letra/`), mayúsculas, blanca, **84 px**, **con transparencia (70 %)**: dentro
-  de cada letra se ve un poco el video. **Una sola palabra cada vez**, en el centro, cuando se canta; se queda hasta que
+- Letra: Sofia Sans Extra Condensed Black (`letra/`), mayúsculas, blanca, **84 px**, **sólida** (sin transparencia: «las
+  letras ponlas normal sin opacidad»). **Una sola palabra cada vez**, en el centro, cuando se canta; se queda hasta que
   se canta la siguiente (o 0,8 s si hay pausa) y cambia en seco. Sin ad-libs.
 - Los tiempos de cada palabra (`voz/tiempos.json`): mira que ninguna empiece después de la siguiente; si una sale tarde,
   la anterior se queda pegada en pantalla (en Diosa Remix pasó con «pa'trá'»).

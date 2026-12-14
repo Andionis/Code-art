@@ -1,7 +1,7 @@
 // Lyric video «estilo Ansiedad» (plantillas.md), de principio a fin: prepara el proyecto (canción, letra
 // sincronizada, fondo a color en su formato, sin destellos) y hace el borrador o el final ya recortados al formato
 // del fondo y con la canción en estéreo.
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { RAIZ, argumentos, ayuda, escribirJson, fallo, ffmpeg, leerJson } from "../../motor/lib/comun.mjs";
@@ -18,8 +18,8 @@ node piezas/lyric/estilo-ansiedad.mjs <proyecto> --final --salida "Fuerza Regida
 --cancion   un mp3 o un video (se usa su audio). --desde/--hasta: el tramo, en segundos de la canción (--desde: donde
             el creador diga que empiece; --hasta: antes de lo que no se quiere, como el cierre de TikTok).
 --letra     un .txt, una línea por frase tal cual la escribió; lo que va entre paréntesis (ad-libs) no sale.
---fondo     el video de fondo: a color, en su formato, sin recortar, tal cual (a su velocidad, claro); si es más corto
-            que el tramo, en ida y vuelta.
+--fondo     el video de fondo: a color, en su formato, sin recortar; lento y fluido (0,5x), en bucle hacia delante
+            sin costura; el plano le pone un velo azul suave.
 --funde     el segundo de la canción en que acaba la última palabra (ahí la letra se va y todo se funde a negro).
 `);
 
@@ -91,12 +91,23 @@ const w = a >= 1080 / 1920 ? 1080 : par(1920 * a), h = a >= 1080 / 1920 ? par(10
 const R = { x: par((1080 - w) / 2), y: par((1920 - h) / 2), w, h };
 const cf = join(dir, "fondo", "f");
 rmSync(cf, { recursive: true, force: true }); mkdirSync(cf, { recursive: true });
-// tal cual: los fotogramas del video, a su velocidad (sin quitar ni añadir; como mucho 30 por segundo), y solo lo que
-// dura el tramo de la canción (si el video es más corto, el plano lo pone en ida y vuelta)
 const [fn, fd] = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", op.fondo], { encoding: "utf8" }).trim().split("/").map(Number);
-const FPSF = Math.min(30, Math.round(fn / (fd || 1)) || 30);
-ffmpeg(["-i", op.fondo, "-t", String(Number(op.hasta) - Number(op.desde) + 0.5), "-vf", `scale=${w}:${h},fps=${FPSF}`, "-q:v", "2", join(cf, "f%04d.jpg")]);
-writeFileSync(join(dir, "fondo", "formato.json"), JSON.stringify({ ...R, fps: FPSF }) + "\n");
+// los fotogramas distintos por segundo (una grabación de pantalla repite fotogramas: se quitan antes de ralentizar)
+const durF = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", op.fondo], { encoding: "utf8" }).trim()) || 1;
+const unicos = spawnSync("ffmpeg", ["-hide_banner", "-i", op.fondo, "-vf", "mpdecimate", "-f", "null", "-"], { encoding: "utf8", maxBuffer: 1 << 26 }).stderr || "";
+const nU = Number([...unicos.matchAll(/frame=\s*(\d+)/g)].pop()?.[1] || 0);
+const FPSF = Math.max(12, Math.min(60, Math.round(nU / durF) || Math.round(fn / (fd || 1)) || 30));
+// Dile («guárdalo para todos mis lyrics»): lento y fluido (0,5x, interpolado a 30 fps) y en bucle hacia delante sin
+// costura: el final se funde 0,6 s con el principio (sin reversa ni negro). Solo lo que haga falta del video.
+const lento = join(dir, "fondo", "lento.mp4"), bucle = join(dir, "fondo", "bucle.mp4");
+const dura = Math.min(Number(op.hasta) - Number(op.desde) + 1, 300);
+ffmpeg(["-i", op.fondo, "-t", String(dura / 2 + 0.5), "-vf", `mpdecimate,setpts=N/${FPSF}/TB,fps=${FPSF},setpts=2*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale=${w}:${h}`, "-an", "-c:v", "libx264", "-crf", "12", lento]);
+const L = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", lento], { encoding: "utf8" }).trim());
+const XF = Math.min(0.6, L / 4);
+ffmpeg(["-i", lento, "-filter_complex", `[0]trim=start=${XF},setpts=PTS-STARTPTS[a];[0]trim=end=${XF},setpts=PTS-STARTPTS[b];[a][b]xfade=transition=fade:duration=${XF}:offset=${(L - 2 * XF).toFixed(3)},fps=30`, "-c:v", "libx264", "-crf", "12", bucle]);
+ffmpeg(["-i", bucle, "-q:v", "2", join(cf, "f%04d.jpg")]);
+rmSync(lento); rmSync(bucle);
+writeFileSync(join(dir, "fondo", "formato.json"), JSON.stringify({ ...R, fps: 30 }) + "\n");
 
 // sin destellos: los fotogramas casi blancos que trae el video (un corte con flash) se cambian por el de antes
 const est = execFileSync("ffmpeg", ["-hide_banner", "-i", join(cf, "f%04d.jpg"), "-vf", "signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] });

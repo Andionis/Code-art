@@ -1,12 +1,13 @@
 // PLANTILLA: lyric video «estilo Ansiedad» (plantillas.md). La copia y prepara piezas/lyric/estilo-ansiedad.mjs.
 // - El fondo, a color y en su formato, sin recortar: ocupa en el lienzo el rectángulo de fondo/formato.json
 //   ({ x, y, w, h }), y el render se recorta luego a ese rectángulo (el video final queda en el formato del fondo).
-// - Tal cual (Diosa Remix, «guarda este look para todos los lyrics»): a su velocidad real, claro, sin bajarle el
-//   brillo ni el color; si la canción dura más que el video, sigue en ida y vuelta, también a su velocidad.
+// - El fondo (Dile, «guárdalo para todos mis lyrics»): lento y fluido (fondo/f ya viene a 0,5x e interpolado a 30 fps
+//   de estilo-ansiedad.mjs) y en bucle siempre hacia delante, sin reversa ni negro (fundido del final al principio);
+//   un velo azul (#9fb3e0, multiply): un poco azulado y un poco más oscuro.
 // - La marca de agua del creador (#piezas/marca-agua.js: «2000 LYRICS» en círculo, girando, arriba a la derecha),
 //   salvo "marcaDeAgua": false en guion.json → "lyric". Sin destellos, sin latidos; solo una sombra suave abajo para que se lea la letra.
-// - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, blanca, 84 px, al 70 % (dentro de cada letra se
-//   ve un poco el video); una sola palabra cada vez, en el centro, cuando se canta, hasta que se canta la siguiente.
+// - La letra: Sofia Sans Extra Condensed Black (letra/), mayúsculas, blanca, 84 px, sólida (sin transparencia, Dile);
+// una sola palabra cada vez, en el centro, cuando se canta, hasta que se canta la siguiente.
 // - Al final, la letra se va y la música sigue mientras todo se funde a negro ("funde" en guion.json → "lyric").
 import * as k from "#kit";
 import { v } from "#voz";
@@ -34,9 +35,11 @@ function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
   // tal cual: a su velocidad real; si se acaba antes que la canción, ida y vuelta a la misma velocidad
-  const M = Math.max(1, cuadros.length - 1), pos = Math.round(t * FPS_FONDO) % (2 * M);
-  const q0 = pos <= M ? pos : 2 * M - pos;
+  // bucle sin costura, siempre hacia delante (fondo/f ya lo trae así)
+  const q0 = Math.round(t * FPS_FONDO) % cuadros.length;
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
+  // «un poco azulejo y un poco oscuro» (Dile): un velo azul multiplicado sobre el fondo
+  g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = "#9fb3e0"; g.fillRect(FX, FY, FW, FH); g.restore();
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
@@ -109,7 +112,7 @@ function letra(g, t) {
       c.setTransform(g.getTransform());
       escribe(c, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
       c.resetTransform();
-      g.save(); g.resetTransform(); g.globalAlpha = 0.7 * ents[j] * sal; g.drawImage(capa.cv, 0, 0); g.restore();
+      g.save(); g.resetTransform(); g.globalAlpha = ents[j] * sal; g.drawImage(capa.cv, 0, 0); g.restore();
     });
     g.restore();
     g.globalAlpha = 1;
