@@ -34,8 +34,9 @@ function fondo(g, t) {
   g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
   if (!cuadros.length) return;
   // tal cual: a su velocidad real; si se acaba antes que la canción, ida y vuelta a la misma velocidad
-  const M = Math.max(1, cuadros.length - 1), pos = Math.round(t * FPS_FONDO) % (2 * M);
-  const q0 = pos <= M ? pos : 2 * M - pos;
+  // Dile: «más lento, fluido, que no tenga reverso sino que se repita»: fondo/f ya va lento (0,5x, interpolado) y
+  // es un bucle sin costura (fundido de 0,6 s del final al principio): se repite siempre hacia delante.
+  const q0 = Math.round(t * FPS_FONDO) % cuadros.length;
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
