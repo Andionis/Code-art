@@ -15,7 +15,7 @@ function tablas(g, desl = 0) {
   g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
   g.strokeStyle = "rgba(0,0,0,0.5)"; g.lineWidth = 3;
   for (let x = -64; x < 1144; x += 64) { g.beginPath(); g.moveTo(x - desl % 64, 0); g.lineTo(x - desl % 64, 1920); g.stroke(); }
-  g.save(); g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.55; g.drawImage(k.red, -desl % 300 - 300, 0, 1800, 1920); g.restore();
+  g.save(); g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.55; g.drawImage(k.red, -300, 0, 1800, 1920); g.restore();
   // clavos
   g.fillStyle = "rgba(20,15,10,0.8)"; for (let x = 0; x < 1144; x += 64) for (let y = 120; y < 1920; y += 380) g.fillRect(x + 28 - desl % 64, y, 6, 6);
 }

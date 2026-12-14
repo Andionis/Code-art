@@ -42,6 +42,7 @@ export function dibuja(g, t) {
     g.strokeStyle = "#07090b"; g.lineWidth = 14; g.beginPath(); g.moveTo(200, 1560); g.lineTo(900, 1180); g.stroke();
     g.lineWidth = 3; for (const [a, b] of [[[900, 1180], [-40, 300]], [[700, 1290], [-40, 700]], [[880, 1190], [1100, 1700]]]) { g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); }
     g.restore();
+    if (abre > 0) { g.fillStyle = `rgba(2,3,4,${abre})`; g.fillRect(0, 0, 1080, 1920); }
   }
   if (abre > 0) {
     const R = k.mez(60, 470, abre), cx = 540 + temb * Math.sin(t * 60), cy = 1010 + temb * Math.cos(t * 47);
