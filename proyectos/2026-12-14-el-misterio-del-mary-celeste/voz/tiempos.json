@@ -1,0 +1,2227 @@
+{
+ "firma": "6e49faa8e28b",
+ "duracion": 120,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El Mary Celeste apareció navegando solo en medio del océano, con las velas puestas… y nadie a bordo.",
+   "clave": "nadie",
+   "inicio": 0,
+   "fin": 7.04
+  },
+  {
+   "n": 2,
+   "texto": "Diez personas se esfumaron. Y hasta hoy, nadie sabe por qué.",
+   "clave": "esfumaron",
+   "inicio": 7.36,
+   "fin": 11.96
+  },
+  {
+   "n": 3,
+   "texto": "Noviembre de 1872. El Mary Celeste zarpa de Nueva York rumbo a Italia.",
+   "clave": "1872",
+   "inicio": 12.4,
+   "fin": 18.32
+  },
+  {
+   "n": 4,
+   "texto": "En su bodega lleva 1.701 barriles de alcohol.",
+   "clave": "alcohol",
+   "inicio": 18.8,
+   "fin": 22.24
+  },
+  {
+   "n": 5,
+   "texto": "A bordo van diez personas: siete marineros, el capitán Benjamin Briggs, su esposa… y su hija de dos años.",
+   "clave": "hija",
+   "inicio": 22.8,
+   "fin": 30.48
+  },
+  {
+   "n": 6,
+   "texto": "Un mes después, otro barco, el Dei Gratia, lo ve cerca de las islas Azores.",
+   "clave": "Gratia",
+   "inicio": 31.12,
+   "fin": 36.48
+  },
+  {
+   "n": 7,
+   "texto": "Avanza dando bandazos. Le gritan. Nadie contesta.",
+   "clave": "contesta",
+   "inicio": 36.72,
+   "fin": 40.8
+  },
+  {
+   "n": 8,
+   "texto": "Tres marineros suben a bordo.",
+   "clave": "bordo",
+   "inicio": 41.28,
+   "fin": 42.88
+  },
+  {
+   "n": 9,
+   "texto": "No hay nadie. Ni en la cubierta, ni en los camarotes.",
+   "clave": "camarotes",
+   "inicio": 43.28,
+   "fin": 46.56
+  },
+  {
+   "n": 10,
+   "texto": "Y lo inquietante: comida y agua para seis meses. Las cosas de todos… intactas.",
+   "clave": "intactas",
+   "inicio": 47.04,
+   "fin": 53.12
+  },
+  {
+   "n": 11,
+   "texto": "Pero falta el bote salvavidas, el sextante y los papeles del barco.",
+   "clave": "bote",
+   "inicio": 53.52,
+   "fin": 57.68
+  },
+  {
+   "n": 12,
+   "texto": "Se fueron con prisa… pero a propósito.",
+   "clave": "propósito",
+   "inicio": 58.16,
+   "fin": 60.72
+  },
+  {
+   "n": 13,
+   "texto": "La última nota del diario es del 25 de noviembre.",
+   "clave": "diario",
+   "inicio": 61.2,
+   "fin": 64.32
+  },
+  {
+   "n": 14,
+   "texto": "Después, el barco navegó diez días sin nadie al timón.",
+   "clave": "timón",
+   "inicio": 64.72,
+   "fin": 68.68
+  },
+  {
+   "n": 15,
+   "texto": "En Gibraltar, un fiscal se convenció de que fue un crimen.",
+   "clave": "crimen",
+   "inicio": 68.96,
+   "fin": 72.56
+  },
+  {
+   "n": 16,
+   "texto": "¿Un motín? ¿Un asesinato? ¿O los del Dei Gratia, para cobrar la recompensa?",
+   "clave": "motín",
+   "inicio": 72.8,
+   "fin": 78.08
+  },
+  {
+   "n": 17,
+   "texto": "Pero no había sangre, ni pelea, ni faltaba nada de valor.",
+   "clave": "sangre",
+   "inicio": 78.72,
+   "fin": 82.56
+  },
+  {
+   "n": 18,
+   "texto": "La teoría más aceptada: el alcohol. Algunos barriles llegaron vacíos.",
+   "clave": "vacíos",
+   "inicio": 83.12,
+   "fin": 87.92
+  },
+  {
+   "n": 19,
+   "texto": "Si se salía, sus vapores podían explotar.",
+   "clave": "explotar",
+   "inicio": 88.4,
+   "fin": 91.4
+  },
+  {
+   "n": 20,
+   "texto": "El capitán habría subido a todos al bote, atado al barco con una cuerda… y la cuerda se rompió.",
+   "clave": "cuerda",
+   "inicio": 91.68,
+   "fin": 97.84
+  },
+  {
+   "n": 21,
+   "texto": "Otros creen que una bomba rota le hizo pensar que se hundían.",
+   "clave": "hundían",
+   "inicio": 98.48,
+   "fin": 101.84
+  },
+  {
+   "n": 22,
+   "texto": "O que una tromba marina los sorprendió.",
+   "clave": "tromba",
+   "inicio": 102.08,
+   "fin": 104.16
+  },
+  {
+   "n": 23,
+   "texto": "Pero el Mary Celeste seguía a flote. Y de los diez, nunca se encontró ni uno.",
+   "clave": "nunca",
+   "inicio": 104.72,
+   "fin": 109.92
+  },
+  {
+   "n": 24,
+   "texto": "¿Qué vio el capitán para cambiar un barco entero por un bote diminuto… con su hija en brazos?",
+   "clave": "vio",
+   "inicio": 110.56,
+   "fin": 115.92
+  },
+  {
+   "n": 25,
+   "texto": "Envíaselo a un amigo que le pueda interesar.",
+   "clave": "amigo",
+   "inicio": 116.48,
+   "fin": 118.96
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0,
+   "fin": 0.16,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "Mary",
+   "inicio": 0.28,
+   "fin": 0.4,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "Celeste",
+   "inicio": 0.56,
+   "fin": 1.04,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "apareció",
+   "inicio": 1.2,
+   "fin": 1.68,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "navegando",
+   "inicio": 1.72,
+   "fin": 2.32,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 2.4,
+   "fin": 2.64,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.72,
+   "fin": 2.8,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "medio",
+   "inicio": 2.88,
+   "fin": 3.04,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "del",
+   "inicio": 3.12,
+   "fin": 3.2,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "océano,",
+   "inicio": 3.28,
+   "fin": 4.08,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "con",
+   "inicio": 4.16,
+   "fin": 4.24,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "las",
+   "inicio": 4.32,
+   "fin": 4.4,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "velas",
+   "inicio": 4.48,
+   "fin": 4.64,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "puestas…",
+   "inicio": 4.72,
+   "fin": 5.68,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.72,
+   "fin": 5.76,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 5.92,
+   "fin": 6.24,
+   "frase": 1,
+   "clave": true
+  },
+  {
+   "texto": "a",
+   "inicio": 6.28,
+   "fin": 6.32,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "bordo.",
+   "inicio": 6.36,
+   "fin": 7.04,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "Diez",
+   "inicio": 7.36,
+   "fin": 7.68,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 7.76,
+   "fin": 8.16,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "se",
+   "inicio": 8.24,
+   "fin": 8.32,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "esfumaron.",
+   "inicio": 8.36,
+   "fin": 8.96,
+   "frase": 2,
+   "clave": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.36,
+   "fin": 9.44,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 9.48,
+   "fin": 9.76,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "hoy,",
+   "inicio": 9.84,
+   "fin": 10.08,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 10.48,
+   "fin": 10.8,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "sabe",
+   "inicio": 10.88,
+   "fin": 11.12,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "por",
+   "inicio": 11.2,
+   "fin": 11.28,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "qué.",
+   "inicio": 11.36,
+   "fin": 11.96,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "Noviembre",
+   "inicio": 12.4,
+   "fin": 12.88,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.96,
+   "fin": 13.04,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "1872.",
+   "inicio": 13.12,
+   "fin": 15.2,
+   "frase": 3,
+   "clave": true
+  },
+  {
+   "texto": "El",
+   "inicio": 15.28,
+   "fin": 15.36,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "Mary",
+   "inicio": 15.44,
+   "fin": 15.68,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "Celeste",
+   "inicio": 15.84,
+   "fin": 16.24,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "zarpa",
+   "inicio": 16.32,
+   "fin": 16.64,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.68,
+   "fin": 16.72,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 16.8,
+   "fin": 16.96,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "York",
+   "inicio": 17.04,
+   "fin": 17.28,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "rumbo",
+   "inicio": 17.52,
+   "fin": 17.76,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.787,
+   "fin": 17.813,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "Italia.",
+   "inicio": 17.84,
+   "fin": 18.32,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "En",
+   "inicio": 18.8,
+   "fin": 18.88,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "su",
+   "inicio": 18.96,
+   "fin": 19.04,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "bodega",
+   "inicio": 19.12,
+   "fin": 19.52,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "lleva",
+   "inicio": 19.6,
+   "fin": 19.84,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "1.701",
+   "inicio": 20,
+   "fin": 21.2,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "barriles",
+   "inicio": 21.28,
+   "fin": 21.68,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.72,
+   "fin": 21.76,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "alcohol.",
+   "inicio": 21.84,
+   "fin": 22.24,
+   "frase": 4,
+   "clave": true
+  },
+  {
+   "texto": "A",
+   "inicio": 22.8,
+   "fin": 22.88,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "bordo",
+   "inicio": 22.92,
+   "fin": 23.2,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "van",
+   "inicio": 23.32,
+   "fin": 23.44,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "diez",
+   "inicio": 23.52,
+   "fin": 23.68,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "personas:",
+   "inicio": 23.76,
+   "fin": 24.8,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "siete",
+   "inicio": 24.84,
+   "fin": 25.04,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "marineros,",
+   "inicio": 25.12,
+   "fin": 26.08,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.12,
+   "fin": 26.16,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "capitán",
+   "inicio": 26.24,
+   "fin": 26.64,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "Benjamin",
+   "inicio": 26.8,
+   "fin": 27.2,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "Briggs,",
+   "inicio": 27.28,
+   "fin": 28,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "su",
+   "inicio": 28.04,
+   "fin": 28.08,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "esposa…",
+   "inicio": 28.16,
+   "fin": 29.12,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.2,
+   "fin": 29.24,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "su",
+   "inicio": 29.28,
+   "fin": 29.44,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "hija",
+   "inicio": 29.52,
+   "fin": 29.68,
+   "frase": 5,
+   "clave": true
+  },
+  {
+   "texto": "de",
+   "inicio": 29.76,
+   "fin": 29.84,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 29.92,
+   "fin": 30,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 30.08,
+   "fin": 30.48,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "Un",
+   "inicio": 31.12,
+   "fin": 31.2,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "mes",
+   "inicio": 31.28,
+   "fin": 31.36,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 31.44,
+   "fin": 32.24,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 32.32,
+   "fin": 32.48,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "barco,",
+   "inicio": 32.56,
+   "fin": 33.12,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.2,
+   "fin": 33.28,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "Dei",
+   "inicio": 33.36,
+   "fin": 33.52,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "Gratia,",
+   "inicio": 33.6,
+   "fin": 34.4,
+   "frase": 6,
+   "clave": true
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.48,
+   "fin": 34.56,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "ve",
+   "inicio": 34.64,
+   "fin": 34.72,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "cerca",
+   "inicio": 34.8,
+   "fin": 35.04,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.12,
+   "fin": 35.2,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.28,
+   "fin": 35.36,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "islas",
+   "inicio": 35.44,
+   "fin": 35.68,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "Azores.",
+   "inicio": 35.76,
+   "fin": 36.48,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "Avanza",
+   "inicio": 36.72,
+   "fin": 37.28,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "dando",
+   "inicio": 37.32,
+   "fin": 37.6,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "bandazos.",
+   "inicio": 37.72,
+   "fin": 38.44,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "Le",
+   "inicio": 38.64,
+   "fin": 38.8,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "gritan.",
+   "inicio": 38.84,
+   "fin": 39.36,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "Nadie",
+   "inicio": 39.84,
+   "fin": 40.08,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "contesta.",
+   "inicio": 40.16,
+   "fin": 40.8,
+   "frase": 7,
+   "clave": true
+  },
+  {
+   "texto": "Tres",
+   "inicio": 41.28,
+   "fin": 41.52,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "marineros",
+   "inicio": 41.6,
+   "fin": 42.08,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "suben",
+   "inicio": 42.16,
+   "fin": 42.4,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 42.44,
+   "fin": 42.48,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "bordo.",
+   "inicio": 42.52,
+   "fin": 42.88,
+   "frase": 8,
+   "clave": true
+  },
+  {
+   "texto": "No",
+   "inicio": 43.28,
+   "fin": 43.36,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 43.44,
+   "fin": 43.52,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "nadie.",
+   "inicio": 43.6,
+   "fin": 44,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "Ni",
+   "inicio": 44.4,
+   "fin": 44.48,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "en",
+   "inicio": 44.52,
+   "fin": 44.56,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.64,
+   "fin": 44.68,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "cubierta,",
+   "inicio": 44.72,
+   "fin": 45.52,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 45.6,
+   "fin": 45.64,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "en",
+   "inicio": 45.68,
+   "fin": 45.72,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "los",
+   "inicio": 45.76,
+   "fin": 45.84,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "camarotes.",
+   "inicio": 45.92,
+   "fin": 46.56,
+   "frase": 9,
+   "clave": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 47.04,
+   "fin": 47.12,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 47.16,
+   "fin": 47.2,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "inquietante:",
+   "inicio": 47.28,
+   "fin": 48,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "comida",
+   "inicio": 48.4,
+   "fin": 48.88,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "y",
+   "inicio": 48.92,
+   "fin": 48.96,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "agua",
+   "inicio": 49.04,
+   "fin": 49.28,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "para",
+   "inicio": 49.36,
+   "fin": 49.52,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "seis",
+   "inicio": 49.6,
+   "fin": 49.76,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "meses.",
+   "inicio": 49.92,
+   "fin": 50.4,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "Las",
+   "inicio": 50.8,
+   "fin": 50.96,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 51.04,
+   "fin": 51.28,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.36,
+   "fin": 51.44,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "todos…",
+   "inicio": 51.52,
+   "fin": 52.24,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "intactas.",
+   "inicio": 52.32,
+   "fin": 53.12,
+   "frase": 10,
+   "clave": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 53.52,
+   "fin": 53.76,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "falta",
+   "inicio": 53.84,
+   "fin": 54.08,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 54.12,
+   "fin": 54.16,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "bote",
+   "inicio": 54.24,
+   "fin": 54.48,
+   "frase": 11,
+   "clave": true
+  },
+  {
+   "texto": "salvavidas,",
+   "inicio": 54.56,
+   "fin": 55.44,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 55.52,
+   "fin": 55.6,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "sextante",
+   "inicio": 55.68,
+   "fin": 56.32,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "y",
+   "inicio": 56.48,
+   "fin": 56.56,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "los",
+   "inicio": 56.64,
+   "fin": 56.72,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "papeles",
+   "inicio": 56.8,
+   "fin": 57.12,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "del",
+   "inicio": 57.16,
+   "fin": 57.2,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "barco.",
+   "inicio": 57.28,
+   "fin": 57.68,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "Se",
+   "inicio": 58.16,
+   "fin": 58.32,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "fueron",
+   "inicio": 58.4,
+   "fin": 58.64,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "con",
+   "inicio": 58.72,
+   "fin": 58.88,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "prisa…",
+   "inicio": 58.92,
+   "fin": 59.76,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 59.8,
+   "fin": 59.92,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 59.947,
+   "fin": 59.973,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "propósito.",
+   "inicio": 60,
+   "fin": 60.72,
+   "frase": 12,
+   "clave": true
+  },
+  {
+   "texto": "La",
+   "inicio": 61.2,
+   "fin": 61.36,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "última",
+   "inicio": 61.44,
+   "fin": 61.76,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "nota",
+   "inicio": 61.84,
+   "fin": 62,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "del",
+   "inicio": 62.08,
+   "fin": 62.16,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "diario",
+   "inicio": 62.24,
+   "fin": 62.64,
+   "frase": 13,
+   "clave": true
+  },
+  {
+   "texto": "es",
+   "inicio": 62.72,
+   "fin": 62.8,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "del",
+   "inicio": 62.88,
+   "fin": 62.96,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "25",
+   "inicio": 63.04,
+   "fin": 63.52,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 63.68,
+   "fin": 63.72,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "noviembre.",
+   "inicio": 63.76,
+   "fin": 64.32,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "Después,",
+   "inicio": 64.72,
+   "fin": 65.6,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 65.68,
+   "fin": 65.76,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "barco",
+   "inicio": 65.84,
+   "fin": 66.08,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "navegó",
+   "inicio": 66.16,
+   "fin": 66.56,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "diez",
+   "inicio": 66.64,
+   "fin": 66.96,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "días",
+   "inicio": 67.04,
+   "fin": 67.36,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 67.48,
+   "fin": 67.6,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 67.72,
+   "fin": 67.88,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "al",
+   "inicio": 67.92,
+   "fin": 67.96,
+   "frase": 14,
+   "clave": false
+  },
+  {
+   "texto": "timón.",
+   "inicio": 68,
+   "fin": 68.68,
+   "frase": 14,
+   "clave": true
+  },
+  {
+   "texto": "En",
+   "inicio": 68.96,
+   "fin": 69.12,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "Gibraltar,",
+   "inicio": 69.16,
+   "fin": 70.08,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "un",
+   "inicio": 70.12,
+   "fin": 70.16,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "fiscal",
+   "inicio": 70.24,
+   "fin": 70.64,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "se",
+   "inicio": 70.72,
+   "fin": 70.8,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "convenció",
+   "inicio": 70.88,
+   "fin": 71.36,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 71.44,
+   "fin": 71.52,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "que",
+   "inicio": 71.56,
+   "fin": 71.6,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 71.68,
+   "fin": 71.76,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "un",
+   "inicio": 71.84,
+   "fin": 71.88,
+   "frase": 15,
+   "clave": false
+  },
+  {
+   "texto": "crimen.",
+   "inicio": 71.92,
+   "fin": 72.56,
+   "frase": 15,
+   "clave": true
+  },
+  {
+   "texto": "¿Un",
+   "inicio": 72.8,
+   "fin": 72.96,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "motín?",
+   "inicio": 73.08,
+   "fin": 73.92,
+   "frase": 16,
+   "clave": true
+  },
+  {
+   "texto": "¿Un",
+   "inicio": 73.947,
+   "fin": 74,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "asesinato?",
+   "inicio": 74.08,
+   "fin": 74.8,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "¿O",
+   "inicio": 75.36,
+   "fin": 75.44,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "los",
+   "inicio": 75.52,
+   "fin": 75.6,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "del",
+   "inicio": 75.68,
+   "fin": 75.84,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "Dei",
+   "inicio": 75.92,
+   "fin": 76.04,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "Gratia,",
+   "inicio": 76.08,
+   "fin": 76.72,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "para",
+   "inicio": 76.8,
+   "fin": 76.88,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "cobrar",
+   "inicio": 76.96,
+   "fin": 77.2,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "la",
+   "inicio": 77.28,
+   "fin": 77.36,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "recompensa?",
+   "inicio": 77.44,
+   "fin": 78.08,
+   "frase": 16,
+   "clave": false
+  },
+  {
+   "texto": "Pero",
+   "inicio": 78.72,
+   "fin": 78.88,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "no",
+   "inicio": 78.96,
+   "fin": 79.04,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "había",
+   "inicio": 79.08,
+   "fin": 79.36,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "sangre,",
+   "inicio": 79.44,
+   "fin": 80.08,
+   "frase": 17,
+   "clave": true
+  },
+  {
+   "texto": "ni",
+   "inicio": 80.12,
+   "fin": 80.16,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "pelea,",
+   "inicio": 80.24,
+   "fin": 81.04,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 81.08,
+   "fin": 81.12,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "faltaba",
+   "inicio": 81.2,
+   "fin": 81.6,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "nada",
+   "inicio": 81.76,
+   "fin": 82,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 82.04,
+   "fin": 82.08,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "valor.",
+   "inicio": 82.16,
+   "fin": 82.56,
+   "frase": 17,
+   "clave": false
+  },
+  {
+   "texto": "La",
+   "inicio": 83.12,
+   "fin": 83.2,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "teoría",
+   "inicio": 83.28,
+   "fin": 83.6,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "más",
+   "inicio": 83.68,
+   "fin": 83.84,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "aceptada:",
+   "inicio": 83.92,
+   "fin": 84.88,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 84.96,
+   "fin": 85.04,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "alcohol.",
+   "inicio": 85.12,
+   "fin": 85.8,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 86.08,
+   "fin": 86.48,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "barriles",
+   "inicio": 86.56,
+   "fin": 86.96,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 87,
+   "fin": 87.28,
+   "frase": 18,
+   "clave": false
+  },
+  {
+   "texto": "vacíos.",
+   "inicio": 87.36,
+   "fin": 87.92,
+   "frase": 18,
+   "clave": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 88.4,
+   "fin": 88.48,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "se",
+   "inicio": 88.56,
+   "fin": 88.64,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "salía,",
+   "inicio": 88.72,
+   "fin": 89.44,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 89.52,
+   "fin": 89.68,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "vapores",
+   "inicio": 89.76,
+   "fin": 90.16,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "podían",
+   "inicio": 90.24,
+   "fin": 90.56,
+   "frase": 19,
+   "clave": false
+  },
+  {
+   "texto": "explotar.",
+   "inicio": 90.64,
+   "fin": 91.4,
+   "frase": 19,
+   "clave": true
+  },
+  {
+   "texto": "El",
+   "inicio": 91.68,
+   "fin": 91.84,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "capitán",
+   "inicio": 91.92,
+   "fin": 92.32,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "habría",
+   "inicio": 92.4,
+   "fin": 92.64,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "subido",
+   "inicio": 92.72,
+   "fin": 93.04,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 93.12,
+   "fin": 93.2,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 93.36,
+   "fin": 93.52,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "al",
+   "inicio": 93.6,
+   "fin": 93.68,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "bote,",
+   "inicio": 93.84,
+   "fin": 94.4,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "atado",
+   "inicio": 94.48,
+   "fin": 94.8,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "al",
+   "inicio": 94.88,
+   "fin": 94.96,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "barco",
+   "inicio": 95.04,
+   "fin": 95.28,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "con",
+   "inicio": 95.36,
+   "fin": 95.44,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "una",
+   "inicio": 95.52,
+   "fin": 95.6,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "cuerda…",
+   "inicio": 95.68,
+   "fin": 96.56,
+   "frase": 20,
+   "clave": true
+  },
+  {
+   "texto": "y",
+   "inicio": 96.6,
+   "fin": 96.64,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "la",
+   "inicio": 96.72,
+   "fin": 96.8,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "cuerda",
+   "inicio": 96.88,
+   "fin": 97.2,
+   "frase": 20,
+   "clave": true
+  },
+  {
+   "texto": "se",
+   "inicio": 97.28,
+   "fin": 97.36,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "rompió.",
+   "inicio": 97.44,
+   "fin": 97.84,
+   "frase": 20,
+   "clave": false
+  },
+  {
+   "texto": "Otros",
+   "inicio": 98.48,
+   "fin": 98.8,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "creen",
+   "inicio": 98.88,
+   "fin": 99.12,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "que",
+   "inicio": 99.2,
+   "fin": 99.24,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "una",
+   "inicio": 99.28,
+   "fin": 99.44,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "bomba",
+   "inicio": 99.48,
+   "fin": 99.76,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "rota",
+   "inicio": 99.84,
+   "fin": 100.16,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "le",
+   "inicio": 100.24,
+   "fin": 100.32,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 100.4,
+   "fin": 100.56,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "pensar",
+   "inicio": 100.64,
+   "fin": 100.88,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "que",
+   "inicio": 100.96,
+   "fin": 101,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "se",
+   "inicio": 101.04,
+   "fin": 101.12,
+   "frase": 21,
+   "clave": false
+  },
+  {
+   "texto": "hundían.",
+   "inicio": 101.173,
+   "fin": 101.84,
+   "frase": 21,
+   "clave": true
+  },
+  {
+   "texto": "O",
+   "inicio": 102.08,
+   "fin": 102.16,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "que",
+   "inicio": 102.24,
+   "fin": 102.32,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "una",
+   "inicio": 102.4,
+   "fin": 102.48,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "tromba",
+   "inicio": 102.64,
+   "fin": 102.88,
+   "frase": 22,
+   "clave": true
+  },
+  {
+   "texto": "marina",
+   "inicio": 102.96,
+   "fin": 103.36,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "los",
+   "inicio": 103.44,
+   "fin": 103.52,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "sorprendió.",
+   "inicio": 103.56,
+   "fin": 104.16,
+   "frase": 22,
+   "clave": false
+  },
+  {
+   "texto": "Pero",
+   "inicio": 104.72,
+   "fin": 104.88,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "el",
+   "inicio": 104.96,
+   "fin": 105.04,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "Mary",
+   "inicio": 105.12,
+   "fin": 105.36,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "Celeste",
+   "inicio": 105.52,
+   "fin": 105.92,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "seguía",
+   "inicio": 106,
+   "fin": 106.4,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 106.44,
+   "fin": 106.48,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "flote.",
+   "inicio": 106.56,
+   "fin": 106.96,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "Y",
+   "inicio": 107.36,
+   "fin": 107.44,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "de",
+   "inicio": 107.48,
+   "fin": 107.52,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "los",
+   "inicio": 107.6,
+   "fin": 107.76,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "diez,",
+   "inicio": 107.84,
+   "fin": 108.48,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 108.56,
+   "fin": 108.88,
+   "frase": 23,
+   "clave": true
+  },
+  {
+   "texto": "se",
+   "inicio": 108.96,
+   "fin": 109,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "encontró",
+   "inicio": 109.04,
+   "fin": 109.44,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 109.52,
+   "fin": 109.6,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "uno.",
+   "inicio": 109.68,
+   "fin": 109.92,
+   "frase": 23,
+   "clave": false
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 110.56,
+   "fin": 110.64,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 110.72,
+   "fin": 110.88,
+   "frase": 24,
+   "clave": true
+  },
+  {
+   "texto": "el",
+   "inicio": 110.92,
+   "fin": 110.96,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "capitán",
+   "inicio": 111.04,
+   "fin": 111.52,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "para",
+   "inicio": 111.6,
+   "fin": 111.68,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 111.76,
+   "fin": 112.08,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "un",
+   "inicio": 112.16,
+   "fin": 112.24,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "barco",
+   "inicio": 112.32,
+   "fin": 112.56,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "entero",
+   "inicio": 112.76,
+   "fin": 113.04,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "por",
+   "inicio": 113.12,
+   "fin": 113.2,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "un",
+   "inicio": 113.28,
+   "fin": 113.36,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "bote",
+   "inicio": 113.44,
+   "fin": 113.6,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "diminuto…",
+   "inicio": 113.68,
+   "fin": 114.64,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "con",
+   "inicio": 114.72,
+   "fin": 114.8,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "su",
+   "inicio": 114.88,
+   "fin": 115.04,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "hija",
+   "inicio": 115.08,
+   "fin": 115.28,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "en",
+   "inicio": 115.32,
+   "fin": 115.36,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "brazos?",
+   "inicio": 115.4,
+   "fin": 115.92,
+   "frase": 24,
+   "clave": false
+  },
+  {
+   "texto": "Envíaselo",
+   "inicio": 116.48,
+   "fin": 117.12,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "a",
+   "inicio": 117.16,
+   "fin": 117.2,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "un",
+   "inicio": 117.24,
+   "fin": 117.28,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "amigo",
+   "inicio": 117.36,
+   "fin": 117.68,
+   "frase": 25,
+   "clave": true
+  },
+  {
+   "texto": "que",
+   "inicio": 117.72,
+   "fin": 117.76,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "le",
+   "inicio": 117.84,
+   "fin": 117.92,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "pueda",
+   "inicio": 118,
+   "fin": 118.12,
+   "frase": 25,
+   "clave": false
+  },
+  {
+   "texto": "interesar.",
+   "inicio": 118.16,
+   "fin": 118.96,
+   "frase": 25,
+   "clave": false
+  }
+ ]
+}

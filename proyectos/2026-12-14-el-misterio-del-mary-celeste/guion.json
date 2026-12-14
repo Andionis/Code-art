@@ -1,0 +1,122 @@
+{
+  "titulo": "El misterio del Mary Celeste",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "nPczCjzI2devNBz1zQrb",
+    "estabilidad": 0.45,
+    "similitud": 0.75,
+    "estilo": 0.2
+  },
+  "frases": [
+    {
+      "texto": "El Mary Celeste apareció navegando solo en medio del océano, con las velas puestas… y nadie a bordo.",
+      "clave": "nadie",
+      "hook": true,
+      "dicho": "El Mary Seleste apareció navegando solo en medio del océano, con las velas puestas… y nadie a bordo."
+    },
+    {
+      "texto": "Diez personas se esfumaron. Y hasta hoy, nadie sabe por qué.",
+      "clave": "esfumaron",
+      "hook": true
+    },
+    {
+      "texto": "Noviembre de 1872. El Mary Celeste zarpa de Nueva York rumbo a Italia.",
+      "clave": "1872",
+      "dicho": "Noviembre de mil ochocientos setenta y dos. El Mary Seleste zarpa de Nueva York rumbo a Italia."
+    },
+    {
+      "texto": "En su bodega lleva 1.701 barriles de alcohol.",
+      "clave": "alcohol",
+      "dicho": "En su bodega lleva mil setecientos un barriles de alcohol."
+    },
+    {
+      "texto": "A bordo van diez personas: siete marineros, el capitán Benjamin Briggs, su esposa… y su hija de dos años.",
+      "clave": "hija"
+    },
+    {
+      "texto": "Un mes después, otro barco, el Dei Gratia, lo ve cerca de las islas Azores.",
+      "clave": "Gratia",
+      "dicho": "Un mes después, otro barco, el Dei Gracia, lo ve cerca de las islas Azores."
+    },
+    {
+      "texto": "Avanza dando bandazos. Le gritan. Nadie contesta.",
+      "clave": "contesta"
+    },
+    {
+      "texto": "Tres marineros suben a bordo.",
+      "clave": "bordo"
+    },
+    {
+      "texto": "No hay nadie. Ni en la cubierta, ni en los camarotes.",
+      "clave": "camarotes"
+    },
+    {
+      "texto": "Y lo inquietante: comida y agua para seis meses. Las cosas de todos… intactas.",
+      "clave": "intactas"
+    },
+    {
+      "texto": "Pero falta el bote salvavidas, el sextante y los papeles del barco.",
+      "clave": "bote"
+    },
+    {
+      "texto": "Se fueron con prisa… pero a propósito.",
+      "clave": "propósito"
+    },
+    {
+      "texto": "La última nota del diario es del 25 de noviembre.",
+      "clave": "diario",
+      "dicho": "La última nota del diario es del veinticinco de noviembre."
+    },
+    {
+      "texto": "Después, el barco navegó diez días sin nadie al timón.",
+      "clave": "timón"
+    },
+    {
+      "texto": "En Gibraltar, un fiscal se convenció de que fue un crimen.",
+      "clave": "crimen"
+    },
+    {
+      "texto": "¿Un motín? ¿Un asesinato? ¿O los del Dei Gratia, para cobrar la recompensa?",
+      "clave": "motín",
+      "dicho": "¿Un motín? ¿Un asesinato? ¿O los del Dei Gracia, para cobrar la recompensa?"
+    },
+    {
+      "texto": "Pero no había sangre, ni pelea, ni faltaba nada de valor.",
+      "clave": "sangre"
+    },
+    {
+      "texto": "La teoría más aceptada: el alcohol. Algunos barriles llegaron vacíos.",
+      "clave": "vacíos"
+    },
+    {
+      "texto": "Si se salía, sus vapores podían explotar.",
+      "clave": "explotar"
+    },
+    {
+      "texto": "El capitán habría subido a todos al bote, atado al barco con una cuerda… y la cuerda se rompió.",
+      "clave": "cuerda"
+    },
+    {
+      "texto": "Otros creen que una bomba rota le hizo pensar que se hundían.",
+      "clave": "hundían"
+    },
+    {
+      "texto": "O que una tromba marina los sorprendió.",
+      "clave": "tromba"
+    },
+    {
+      "texto": "Pero el Mary Celeste seguía a flote. Y de los diez, nunca se encontró ni uno.",
+      "clave": "nunca",
+      "dicho": "Pero el Mary Seleste seguía a flote. Y de los diez, nunca se encontró ni uno."
+    },
+    {
+      "texto": "¿Qué vio el capitán para cambiar un barco entero por un bote diminuto… con su hija en brazos?",
+      "clave": "vio"
+    },
+    {
+      "texto": "Envíaselo a un amigo que le pueda interesar.",
+      "clave": "amigo"
+    }
+  ]
+}
