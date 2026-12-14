@@ -37,3 +37,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v2 (pidió «el fondo ponlo más lento fluido y que no tenga reverso sino que se repita sin pantalla negra»): fondo/f a la mitad de velocidad, interpolado a 30 fps (fluido), en bucle siempre hacia delante con un fundido de 0,6 s del final al principio. Plano: video/planos/01-letra.js. Los fotogramas de antes, en fondo/f-vuelta.
 - [x] Borrador v3 (pidió «las letras ponlas normal sin opacidad»): letra blanca sólida (sin el 70 %), en video/planos/01-letra.js.
 - [x] Borrador v4 (pidió «el fondo un poco azulejo y un poco oscuro, solo un poco»): velo #b9c9e8 en multiply sobre el fondo, en video/planos/01-letra.js.
+- [x] Borrador v5 («un poco más»): velo más azul y oscuro, #9fb3e0.

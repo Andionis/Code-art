@@ -39,7 +39,7 @@ function fondo(g, t) {
   const q0 = Math.round(t * FPS_FONDO) % cuadros.length;
   g.drawImage(cuadros[q0], FX, FY, FW, FH);
   // Dile: «un poco azulejo y un poco oscuro, solo un poco»: un velo azul multiplicado sobre el fondo
-  g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = "#b9c9e8"; g.fillRect(FX, FY, FW, FH); g.restore();
+  g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = "#9fb3e0"; g.fillRect(FX, FY, FW, FH); g.restore();
   g.filter = "none";
   // una sombra suave abajo, para que la letra se lea
   const s = g.createLinearGradient(0, FY + FH * 0.55, 0, FY + FH);
