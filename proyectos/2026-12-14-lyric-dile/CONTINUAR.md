@@ -35,3 +35,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Corregido a mano en voz/tiempos.json: «hago» acaba en 35,94; «Trabadita» empieza en 36,62; «4» de 43,94 a 45,10.
 - [x] Borrador v1: revisar/Dile v1 (borrador).mp4
 - [x] Borrador v2 (pidió «el fondo ponlo más lento fluido y que no tenga reverso sino que se repita sin pantalla negra»): fondo/f a la mitad de velocidad, interpolado a 30 fps (fluido), en bucle siempre hacia delante con un fundido de 0,6 s del final al principio. Plano: video/planos/01-letra.js. Los fotogramas de antes, en fondo/f-vuelta.
+- [x] Borrador v3 (pidió «las letras ponlas normal sin opacidad»): letra blanca sólida (sin el 70 %), en video/planos/01-letra.js.

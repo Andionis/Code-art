@@ -110,7 +110,7 @@ function letra(g, t) {
       c.setTransform(g.getTransform());
       escribe(c, p.texto, x0 + p.rel, Y + 6 * (1 - ents[j]));
       c.resetTransform();
-      g.save(); g.resetTransform(); g.globalAlpha = 0.7 * ents[j] * sal; g.drawImage(capa.cv, 0, 0); g.restore();
+      g.save(); g.resetTransform(); g.globalAlpha = ents[j] * sal; g.drawImage(capa.cv, 0, 0); g.restore();
     });
     g.restore();
     g.globalAlpha = 1;
