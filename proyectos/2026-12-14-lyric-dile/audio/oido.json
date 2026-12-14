@@ -1,0 +1,1374 @@
+{
+  "language_code": "spa",
+  "language_probability": 1,
+  "text": "Loquita. Esa necesidad de querer aparentar que tú ya no me necesitas. Intenta, que no te la creo. Tú eres mía desde chamaquita. Y ahora te dicen que si perreo algo, que tú eres demasiado y pa' ti nada tengo. Ignóralo, ellos no saben nada, yo ya soy hasta el diablo que te sube al cielo. Diles que solo yo te complazco, que nadie te lo hace como yo te lo hago. Otra vez te elevas en las nubes, hay que ver cómo el momento fluye. Echarte tres hasta las cuatro, aquí te espero por si algo. Bebecita.",
+  "words": [
+    {
+      "text": "Loquita.",
+      "start": 0.2,
+      "end": 0.9,
+      "type": "word",
+      "logprob": -0.18
+    },
+    {
+      "text": " ",
+      "start": 0.9,
+      "end": 0.9,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "Esa",
+      "start": 2.38,
+      "end": 2.62,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 2.62,
+      "end": 2.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "necesidad",
+      "start": 2.7,
+      "end": 3.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 3.56,
+      "end": 3.64,
+      "type": "spacing",
+      "logprob": -0.18
+    },
+    {
+      "text": "de",
+      "start": 3.64,
+      "end": 3.74,
+      "type": "word",
+      "logprob": -0.18
+    },
+    {
+      "text": " ",
+      "start": 3.74,
+      "end": 3.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "querer",
+      "start": 3.82,
+      "end": 4.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.18,
+      "end": 4.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "aparentar",
+      "start": 4.26,
+      "end": 4.86,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.86,
+      "end": 4.92,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 4.92,
+      "end": 5.04,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.04,
+      "end": 5.1,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "tú",
+      "start": 5.1,
+      "end": 5.22,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.22,
+      "end": 5.3,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ya",
+      "start": 5.3,
+      "end": 5.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.42,
+      "end": 5.48,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "no",
+      "start": 5.48,
+      "end": 5.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.62,
+      "end": 5.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "me",
+      "start": 5.68,
+      "end": 5.8,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.8,
+      "end": 5.86,
+      "type": "spacing",
+      "logprob": -0.63
+    },
+    {
+      "text": "necesitas.",
+      "start": 5.86,
+      "end": 6.9,
+      "type": "word",
+      "logprob": -0.57
+    },
+    {
+      "text": " ",
+      "start": 6.9,
+      "end": 6.9,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "Intenta,",
+      "start": 7.96,
+      "end": 8.34,
+      "type": "word",
+      "logprob": -0.07
+    },
+    {
+      "text": " ",
+      "start": 8.34,
+      "end": 8.44,
+      "type": "spacing",
+      "logprob": -0.35
+    },
+    {
+      "text": "que",
+      "start": 8.44,
+      "end": 8.6,
+      "type": "word",
+      "logprob": -0.35
+    },
+    {
+      "text": " ",
+      "start": 8.6,
+      "end": 8.66,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "no",
+      "start": 8.66,
+      "end": 8.76,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.76,
+      "end": 8.84,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 8.84,
+      "end": 8.94,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.94,
+      "end": 9,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "la",
+      "start": 9,
+      "end": 9.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.12,
+      "end": 9.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "creo.",
+      "start": 9.22,
+      "end": 9.96,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.96,
+      "end": 10.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Tú",
+      "start": 10.64,
+      "end": 10.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.72,
+      "end": 10.76,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "eres",
+      "start": 10.76,
+      "end": 11,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 11,
+      "end": 11.06,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "mía",
+      "start": 11.06,
+      "end": 11.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 11.34,
+      "end": 11.4,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "desde",
+      "start": 11.4,
+      "end": 11.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 11.68,
+      "end": 11.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "chamaquita.",
+      "start": 11.72,
+      "end": 12.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 12.68,
+      "end": 12.98,
+      "type": "spacing",
+      "logprob": -0.18
+    },
+    {
+      "text": "Y",
+      "start": 14.52,
+      "end": 14.56,
+      "type": "word",
+      "logprob": -0.18
+    },
+    {
+      "text": " ",
+      "start": 14.56,
+      "end": 14.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ahora",
+      "start": 14.64,
+      "end": 14.86,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.86,
+      "end": 14.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 14.94,
+      "end": 15.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.08,
+      "end": 15.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "dicen",
+      "start": 15.14,
+      "end": 15.44,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.44,
+      "end": 15.48,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 15.48,
+      "end": 15.6,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.6,
+      "end": 15.68,
+      "type": "spacing",
+      "logprob": -0.44
+    },
+    {
+      "text": "si",
+      "start": 15.68,
+      "end": 15.8,
+      "type": "word",
+      "logprob": -0.44
+    },
+    {
+      "text": " ",
+      "start": 15.8,
+      "end": 15.88,
+      "type": "spacing",
+      "logprob": -1.21
+    },
+    {
+      "text": "perreo",
+      "start": 15.88,
+      "end": 16.46,
+      "type": "word",
+      "logprob": -0.91
+    },
+    {
+      "text": " ",
+      "start": 16.46,
+      "end": 16.56,
+      "type": "spacing",
+      "logprob": -0.06
+    },
+    {
+      "text": "algo,",
+      "start": 16.56,
+      "end": 16.88,
+      "type": "word",
+      "logprob": -0.05
+    },
+    {
+      "text": " ",
+      "start": 16.88,
+      "end": 16.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 16.96,
+      "end": 17.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.12,
+      "end": 17.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "tú",
+      "start": 17.18,
+      "end": 17.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.34,
+      "end": 17.42,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "eres",
+      "start": 17.44,
+      "end": 17.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.64,
+      "end": 17.72,
+      "type": "spacing",
+      "logprob": -0.09
+    },
+    {
+      "text": "demasiado",
+      "start": 17.72,
+      "end": 18.26,
+      "type": "word",
+      "logprob": -0.09
+    },
+    {
+      "text": " ",
+      "start": 18.26,
+      "end": 18.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "y",
+      "start": 18.32,
+      "end": 18.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 18.38,
+      "end": 18.46,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "pa'",
+      "start": 18.46,
+      "end": 18.56,
+      "type": "word",
+      "logprob": -0.16
+    },
+    {
+      "text": " ",
+      "start": 18.56,
+      "end": 18.66,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ti",
+      "start": 18.66,
+      "end": 18.78,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 18.78,
+      "end": 18.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "nada",
+      "start": 18.86,
+      "end": 19.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.12,
+      "end": 19.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "tengo.",
+      "start": 19.24,
+      "end": 19.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.92,
+      "end": 20.52,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "Ignóralo,",
+      "start": 20.52,
+      "end": 21.14,
+      "type": "word",
+      "logprob": -0.07
+    },
+    {
+      "text": " ",
+      "start": 21.14,
+      "end": 21.28,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ellos",
+      "start": 21.28,
+      "end": 21.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.54,
+      "end": 21.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "no",
+      "start": 21.58,
+      "end": 21.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.7,
+      "end": 21.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "saben",
+      "start": 21.78,
+      "end": 22.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 22.1,
+      "end": 22.18,
+      "type": "spacing",
+      "logprob": -0.04
+    },
+    {
+      "text": "nada,",
+      "start": 22.18,
+      "end": 22.82,
+      "type": "word",
+      "logprob": -0.1
+    },
+    {
+      "text": " ",
+      "start": 22.82,
+      "end": 22.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "yo",
+      "start": 22.82,
+      "end": 22.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 22.84,
+      "end": 22.9,
+      "type": "spacing",
+      "logprob": -0.58
+    },
+    {
+      "text": "ya",
+      "start": 22.9,
+      "end": 23,
+      "type": "word",
+      "logprob": -0.58
+    },
+    {
+      "text": " ",
+      "start": 23,
+      "end": 23.08,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "soy",
+      "start": 23.08,
+      "end": 23.24,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.24,
+      "end": 23.28,
+      "type": "spacing",
+      "logprob": -0.77
+    },
+    {
+      "text": "hasta",
+      "start": 23.28,
+      "end": 23.52,
+      "type": "word",
+      "logprob": -0.77
+    },
+    {
+      "text": " ",
+      "start": 23.52,
+      "end": 23.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "el",
+      "start": 23.56,
+      "end": 23.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.62,
+      "end": 23.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "diablo",
+      "start": 23.64,
+      "end": 24.32,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.32,
+      "end": 24.38,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 24.38,
+      "end": 24.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.46,
+      "end": 24.54,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 24.54,
+      "end": 24.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.68,
+      "end": 24.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "sube",
+      "start": 24.78,
+      "end": 25.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.08,
+      "end": 25.12,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "al",
+      "start": 25.12,
+      "end": 25.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.2,
+      "end": 25.28,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "cielo.",
+      "start": 25.28,
+      "end": 25.76,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.76,
+      "end": 26.14,
+      "type": "spacing",
+      "logprob": -0.64
+    },
+    {
+      "text": "Diles",
+      "start": 26.98,
+      "end": 28.28,
+      "type": "word",
+      "logprob": -0.3
+    },
+    {
+      "text": " ",
+      "start": 28.28,
+      "end": 28.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 28.56,
+      "end": 28.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 28.7,
+      "end": 28.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "solo",
+      "start": 28.8,
+      "end": 29.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.14,
+      "end": 29.3,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "yo",
+      "start": 29.3,
+      "end": 29.48,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.48,
+      "end": 29.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 29.58,
+      "end": 29.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.72,
+      "end": 29.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "complazco,",
+      "start": 29.82,
+      "end": 31,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31,
+      "end": 31.74,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 31.74,
+      "end": 31.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.88,
+      "end": 31.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "nadie",
+      "start": 31.98,
+      "end": 32.439,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.439,
+      "end": 32.54,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 32.54,
+      "end": 32.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.7,
+      "end": 32.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "lo",
+      "start": 32.78,
+      "end": 33,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33,
+      "end": 33.1,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "hace",
+      "start": 33.1,
+      "end": 33.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.84,
+      "end": 34.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "como",
+      "start": 34.72,
+      "end": 35.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.06,
+      "end": 35.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "yo",
+      "start": 35.18,
+      "end": 35.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.4,
+      "end": 35.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 35.5,
+      "end": 35.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.68,
+      "end": 35.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "lo",
+      "start": 35.76,
+      "end": 36,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36,
+      "end": 36.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "hago.",
+      "start": 36.2,
+      "end": 36.94,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36.94,
+      "end": 37.62,
+      "type": "spacing",
+      "logprob": -0.11
+    },
+    {
+      "text": "Otra",
+      "start": 37.62,
+      "end": 37.84,
+      "type": "word",
+      "logprob": -0.11
+    },
+    {
+      "text": " ",
+      "start": 37.84,
+      "end": 37.9,
+      "type": "spacing",
+      "logprob": -0.1
+    },
+    {
+      "text": "vez",
+      "start": 37.9,
+      "end": 38.18,
+      "type": "word",
+      "logprob": -0.1
+    },
+    {
+      "text": " ",
+      "start": 38.18,
+      "end": 38.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 38.26,
+      "end": 38.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 38.38,
+      "end": 38.52,
+      "type": "spacing",
+      "logprob": -1.23
+    },
+    {
+      "text": "elevas",
+      "start": 38.52,
+      "end": 39.14,
+      "type": "word",
+      "logprob": -0.96
+    },
+    {
+      "text": " ",
+      "start": 39.14,
+      "end": 39.22,
+      "type": "spacing",
+      "logprob": -0.04
+    },
+    {
+      "text": "en",
+      "start": 39.22,
+      "end": 39.28,
+      "type": "word",
+      "logprob": -0.04
+    },
+    {
+      "text": " ",
+      "start": 39.28,
+      "end": 39.34,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "las",
+      "start": 39.34,
+      "end": 39.5,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 39.5,
+      "end": 39.62,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "nubes,",
+      "start": 39.62,
+      "end": 40.08,
+      "type": "word",
+      "logprob": -0.03
+    },
+    {
+      "text": " ",
+      "start": 40.08,
+      "end": 40.64,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "hay",
+      "start": 40.64,
+      "end": 40.78,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 40.78,
+      "end": 40.84,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "que",
+      "start": 40.84,
+      "end": 40.98,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 40.98,
+      "end": 41.04,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ver",
+      "start": 41.04,
+      "end": 41.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 41.18,
+      "end": 41.24,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "cómo",
+      "start": 41.24,
+      "end": 41.46,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 41.46,
+      "end": 41.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "el",
+      "start": 41.5,
+      "end": 41.58,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 41.58,
+      "end": 41.62,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "momento",
+      "start": 41.64,
+      "end": 42.48,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 42.48,
+      "end": 42.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "fluye.",
+      "start": 42.56,
+      "end": 43.14,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 43.14,
+      "end": 43.14,
+      "type": "spacing",
+      "logprob": -1.12
+    },
+    {
+      "text": "Echarte",
+      "start": 43.52,
+      "end": 43.94,
+      "type": "word",
+      "logprob": -0.16
+    },
+    {
+      "text": " ",
+      "start": 43.94,
+      "end": 44,
+      "type": "spacing",
+      "logprob": -0.07
+    },
+    {
+      "text": "tres",
+      "start": 44,
+      "end": 44.18,
+      "type": "word",
+      "logprob": -0.07
+    },
+    {
+      "text": " ",
+      "start": 44.18,
+      "end": 44.2,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "hasta",
+      "start": 44.2,
+      "end": 44.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 44.56,
+      "end": 44.62,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "las",
+      "start": 44.62,
+      "end": 44.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 44.88,
+      "end": 44.94,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "cuatro,",
+      "start": 44.94,
+      "end": 45.62,
+      "type": "word",
+      "logprob": -0.03
+    },
+    {
+      "text": " ",
+      "start": 45.62,
+      "end": 46.48,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "aquí",
+      "start": 46.48,
+      "end": 46.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 46.72,
+      "end": 46.74,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "te",
+      "start": 46.74,
+      "end": 46.82,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 46.82,
+      "end": 46.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "espero",
+      "start": 46.86,
+      "end": 47.28,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 47.28,
+      "end": 47.38,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "por",
+      "start": 47.38,
+      "end": 47.6,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 47.6,
+      "end": 47.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "si",
+      "start": 47.7,
+      "end": 47.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 47.84,
+      "end": 48.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "algo.",
+      "start": 48.02,
+      "end": 48.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 48.7,
+      "end": 49.36,
+      "type": "spacing",
+      "logprob": -0.14
+    },
+    {
+      "text": "Bebecita.",
+      "start": 49.36,
+      "end": 50.26,
+      "type": "word",
+      "logprob": -0.09
+    }
+  ],
+  "transcription_id": "DqaTNDvOVQ8w1gCl4rm3",
+  "audio_duration_secs": 50.3
+}

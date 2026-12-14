@@ -1,0 +1,72 @@
+{
+  "titulo": "Lyric video lyric-dile",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "Esa necesidad de querer aparentar que tú ya no me necesita'",
+      "clave": "necesidad"
+    },
+    {
+      "texto": "Intenta, que no te la creo",
+      "clave": "intenta"
+    },
+    {
+      "texto": "Tú ere' mía desde chamaquita",
+      "clave": "chamaquita"
+    },
+    {
+      "texto": "Y ahora te dicen que soy perro y no valgo",
+      "clave": "ahora"
+    },
+    {
+      "texto": "Que tú eres demasiado y pa' ti nada tengo",
+      "clave": "demasiado"
+    },
+    {
+      "texto": "Ignóralo', ellos no saben algo",
+      "clave": "ignoralo"
+    },
+    {
+      "texto": "Yo soy ese diablo que te sube al cielo",
+      "clave": "diablo"
+    },
+    {
+      "texto": "Dile",
+      "clave": "dile"
+    },
+    {
+      "texto": "Que solo yo te complazco",
+      "clave": "complazco"
+    },
+    {
+      "texto": "Que nadie te lo hace",
+      "clave": "nadie"
+    },
+    {
+      "texto": "Como yo te lo hago",
+      "clave": "como"
+    },
+    {
+      "texto": "Trabadita elevada a las nube'",
+      "clave": "trabadita"
+    },
+    {
+      "texto": "Hay que ver cómo el momento fluye",
+      "clave": "momento"
+    },
+    {
+      "texto": "Pa' echarte tres hasta las 4",
+      "clave": "echarte"
+    },
+    {
+      "texto": "Aquí te espero por si algo",
+      "clave": "espero"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 47.78,
+    "marca": false
+  }
+}

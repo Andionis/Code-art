@@ -1,0 +1,778 @@
+{
+  "firma": "cancion",
+  "duracion": 48.3,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Esa necesidad de querer aparentar que tú ya no me necesita'",
+      "clave": "necesidad",
+      "inicio": 1.38,
+      "fin": 5.784
+    },
+    {
+      "n": 2,
+      "texto": "Intenta, que no te la creo",
+      "clave": "intenta",
+      "inicio": 6.96,
+      "fin": 8.96
+    },
+    {
+      "n": 3,
+      "texto": "Tú ere' mía desde chamaquita",
+      "clave": "chamaquita",
+      "inicio": 9.64,
+      "fin": 11.68
+    },
+    {
+      "n": 4,
+      "texto": "Y ahora te dicen que soy perro y no valgo",
+      "clave": "ahora",
+      "inicio": 13.52,
+      "fin": 15.88
+    },
+    {
+      "n": 5,
+      "texto": "Que tú eres demasiado y pa' ti nada tengo",
+      "clave": "demasiado",
+      "inicio": 15.96,
+      "fin": 18.92
+    },
+    {
+      "n": 6,
+      "texto": "Ignóralo', ellos no saben algo",
+      "clave": "ignoralo",
+      "inicio": 19.52,
+      "fin": 21.84
+    },
+    {
+      "n": 7,
+      "texto": "Yo soy ese diablo que te sube al cielo",
+      "clave": "diablo",
+      "inicio": 21.9,
+      "fin": 24.76
+    },
+    {
+      "n": 8,
+      "texto": "Dile",
+      "clave": "dile",
+      "inicio": 25.98,
+      "fin": 27.02
+    },
+    {
+      "n": 9,
+      "texto": "Que solo yo te complazco",
+      "clave": "complazco",
+      "inicio": 27.56,
+      "fin": 30
+    },
+    {
+      "n": 10,
+      "texto": "Que nadie te lo hace",
+      "clave": "nadie",
+      "inicio": 30.74,
+      "fin": 32.84
+    },
+    {
+      "n": 11,
+      "texto": "Como yo te lo hago",
+      "clave": "como",
+      "inicio": 33.72,
+      "fin": 35.94
+    },
+    {
+      "n": 12,
+      "texto": "Trabadita elevada a las nube'",
+      "clave": "trabadita",
+      "inicio": 36.62,
+      "fin": 38.988
+    },
+    {
+      "n": 13,
+      "texto": "Hay que ver cómo el momento fluye",
+      "clave": "momento",
+      "inicio": 39.64,
+      "fin": 42.14
+    },
+    {
+      "n": 14,
+      "texto": "Pa' echarte tres hasta las 4",
+      "clave": "echarte",
+      "inicio": 42.267,
+      "fin": 45.1
+    },
+    {
+      "n": 15,
+      "texto": "Aquí te espero por si algo",
+      "clave": "espero",
+      "inicio": 45.48,
+      "fin": 47.7
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Esa",
+      "inicio": 1.38,
+      "fin": 1.62,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "necesidad",
+      "inicio": 1.7,
+      "fin": 2.56,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 2.64,
+      "fin": 2.74,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "querer",
+      "inicio": 2.82,
+      "fin": 3.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "aparentar",
+      "inicio": 3.26,
+      "fin": 3.86,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 3.92,
+      "fin": 4.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 4.1,
+      "fin": 4.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 4.3,
+      "fin": 4.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 4.48,
+      "fin": 4.62,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 4.68,
+      "fin": 4.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "necesita'",
+      "inicio": 4.86,
+      "fin": 5.784,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Intenta,",
+      "inicio": 6.96,
+      "fin": 7.34,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 7.44,
+      "fin": 7.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 7.66,
+      "fin": 7.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 7.84,
+      "fin": 7.94,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 8,
+      "fin": 8.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "creo",
+      "inicio": 8.22,
+      "fin": 8.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Tú",
+      "inicio": 9.64,
+      "fin": 9.72,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ere'",
+      "inicio": 9.76,
+      "fin": 9.94,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mía",
+      "inicio": 10.06,
+      "fin": 10.34,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "desde",
+      "inicio": 10.4,
+      "fin": 10.68,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "chamaquita",
+      "inicio": 10.72,
+      "fin": 11.68,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.52,
+      "fin": 13.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ahora",
+      "inicio": 13.64,
+      "fin": 13.86,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "te",
+      "inicio": 13.94,
+      "fin": 14.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "dicen",
+      "inicio": 14.14,
+      "fin": 14.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 14.48,
+      "fin": 14.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "soy",
+      "inicio": 14.68,
+      "fin": 14.8,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "perro",
+      "inicio": 14.88,
+      "fin": 15.317,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 15.292,
+      "fin": 15.372,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 15.292,
+      "fin": 15.46,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "valgo",
+      "inicio": 15.51,
+      "fin": 15.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 15.96,
+      "fin": 16.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 16.18,
+      "fin": 16.34,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "eres",
+      "inicio": 16.44,
+      "fin": 16.64,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "demasiado",
+      "inicio": 16.72,
+      "fin": 17.26,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 17.32,
+      "fin": 17.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pa'",
+      "inicio": 17.46,
+      "fin": 17.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ti",
+      "inicio": 17.66,
+      "fin": 17.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "nada",
+      "inicio": 17.86,
+      "fin": 18.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "tengo",
+      "inicio": 18.24,
+      "fin": 18.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Ignóralo',",
+      "inicio": 19.52,
+      "fin": 20.14,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "ellos",
+      "inicio": 20.28,
+      "fin": 20.54,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 20.58,
+      "fin": 20.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "saben",
+      "inicio": 20.78,
+      "fin": 21.34,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "algo",
+      "inicio": 21.34,
+      "fin": 21.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Yo",
+      "inicio": 21.9,
+      "fin": 22,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "soy",
+      "inicio": 22.08,
+      "fin": 22.24,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 22.328,
+      "fin": 22.59,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "diablo",
+      "inicio": 22.64,
+      "fin": 23.32,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 23.38,
+      "fin": 23.46,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 23.54,
+      "fin": 23.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sube",
+      "inicio": 23.78,
+      "fin": 24.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 24.12,
+      "fin": 24.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cielo",
+      "inicio": 24.28,
+      "fin": 24.76,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Dile",
+      "inicio": 25.98,
+      "fin": 27.02,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Que",
+      "inicio": 27.56,
+      "fin": 27.7,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "solo",
+      "inicio": 27.8,
+      "fin": 28.14,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 28.3,
+      "fin": 28.48,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 28.58,
+      "fin": 28.72,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "complazco",
+      "inicio": 28.82,
+      "fin": 30,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Que",
+      "inicio": 30.74,
+      "fin": 30.88,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "nadie",
+      "inicio": 30.98,
+      "fin": 31.439,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "te",
+      "inicio": 31.54,
+      "fin": 31.7,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.78,
+      "fin": 32,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "hace",
+      "inicio": 32.1,
+      "fin": 32.84,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Como",
+      "inicio": 33.72,
+      "fin": 34.06,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "yo",
+      "inicio": 34.18,
+      "fin": 34.4,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 34.5,
+      "fin": 34.68,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.76,
+      "fin": 35,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "hago",
+      "inicio": 35.2,
+      "fin": 35.94,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Trabadita",
+      "inicio": 36.62,
+      "fin": 37.38,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "elevada",
+      "inicio": 37.52,
+      "fin": 38.25,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 38.25,
+      "fin": 38.33,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 38.34,
+      "fin": 38.5,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "nube'",
+      "inicio": 38.62,
+      "fin": 38.988,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Hay",
+      "inicio": 39.64,
+      "fin": 39.78,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 39.84,
+      "fin": 39.98,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "ver",
+      "inicio": 40.04,
+      "fin": 40.18,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "cómo",
+      "inicio": 40.24,
+      "fin": 40.46,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 40.5,
+      "fin": 40.58,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "momento",
+      "inicio": 40.64,
+      "fin": 41.48,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "fluye",
+      "inicio": 41.56,
+      "fin": 42.14,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "Pa'",
+      "inicio": 42.267,
+      "fin": 42.468,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "echarte",
+      "inicio": 42.52,
+      "fin": 42.94,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "tres",
+      "inicio": 43,
+      "fin": 43.18,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 43.2,
+      "fin": 43.56,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 43.62,
+      "fin": 43.88,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "4",
+      "inicio": 43.94,
+      "fin": 45.1,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 45.48,
+      "fin": 45.72,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 45.74,
+      "fin": 45.82,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "espero",
+      "inicio": 45.86,
+      "fin": 46.28,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "por",
+      "inicio": 46.38,
+      "fin": 46.6,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 46.7,
+      "fin": 46.84,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "algo",
+      "inicio": 47.02,
+      "fin": 47.7,
+      "frase": 15,
+      "clave": false
+    }
+  ]
+}
