@@ -51,3 +51,8 @@
 - «Quiero guardarlo para que cuando yo pida hazme un video estilo ansiedad, me salga igualito como hice el último
   video»: el estilo Ansiedad es ahora el de Amanece (fondo más oscuro y opaco, bucle lento y suave sin tope ni imagen
   doble, marca 2000 LYRICS); ya está por defecto en `plantillas.md` y en `piezas/lyric/estilo-ansiedad.mjs`.
+- «Guarda este look para todos los lyrics» (Diosa Remix): en todos los lyric videos, el video de fondo **tal cual** («no
+  lo ponga lento ni le baje el brillo, que se vea claro»), y la letra **una sola palabra cada vez**, cuando se canta,
+  «un poco más grande» y con transparencia («que se vea un poco dentro de cada letra el video de fondo»). Sustituye a
+  lo de 3 palabras por línea, el fondo lento y más oscuro de Amanece. Ya está en `plantillas.md` y en
+  `piezas/planos/letra-ansiedad.js`.

@@ -43,8 +43,8 @@ palabras), la letra de ese tramo tal cual, y el video de fondo. Si dice «desde 
 Es su estilo **por defecto**: cuando diga «estilo Ansiedad» o similar, y también cuando mande un video de fondo
 (del formato que sea) o pida un lyric sin decir el estilo (`preferencias.md`). Solo lyric videos: los explicativos
 no cambian (`METODO.md`). Hazlo directamente: no preguntes
-el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-12-03-lyric-amanece`
-(final en `salida/2026-12-03-lyric-amanece/`; el primero fue `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`). No lleva guion, voz ni cierre: la canción es la voz.
+el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos/2026-12-13-lyric-diosa-remix`
+(final en `salida/2026-12-13-lyric-diosa-remix/`; antes, Amanece y `proyectos/2026-11-28-lyric-ansiedad-fuerza-regida`). No lleva guion, voz ni cierre: la canción es la voz.
 
 **Lo que se le pide** (en un solo mensaje, solo lo que falte; si ya lo mandó, no se pide):
 1. el video de fondo (si manda varios, se unen en el orden en que los subió, con un fundido corto de 0,3 s, al
@@ -63,27 +63,26 @@ el estilo ni repitas lo de abajo, ya está decidido. Modelo aprobado: `proyectos
    trozo, sin tocar la música grave. `--funde`: el segundo de la canción en que acaba la última
    palabra (míralo en lo oído: `audio/oido.json`).
 3. Preparar: `node piezas/lyric/estilo-ansiedad.mjs lyric-<canción> --cancion … --desde … --hasta … --letra …
-   --fondo … --funde …`. Deja el fondo a color en su formato (sin recortar), sin destellos, y el plano puesto.
+   --fondo … --funde …`. Deja el fondo a color en su formato (sin recortar), tal cual, sin destellos, y el plano puesto.
    Si la letra sincronizada no cuadra con lo oído, corrige `voz/tiempos.json` a mano.
 4. Mira 2-3 momentos con `ver.mjs` y haz el borrador: `node piezas/lyric/estilo-ansiedad.mjs <proyecto> --borrador
    --titulo "<Canción>"`. Enséñaselo.
 5. Aprobado: `node piezas/lyric/estilo-ansiedad.mjs <proyecto> --final --salida "<Artista> - <Canción> (letra).mp4"`.
    Sin miniatura ni descripciones, salvo que las pida.
 
-**El look aprobado** (en `piezas/planos/letra-ansiedad.js`; no se cambia salvo que lo pida):
-- Fondo (como en Amanece, lo pidió «que me salga igualito»): a color, en su formato original, sin recortar (el video
-  final queda en ese formato: horizontal si el fondo lo es), **más oscuro y opaco** (brillo 0,72 y color 0,8), con una
-  sombra suave abajo para leer la letra. En bucle de ida y vuelta **lento** (al 28 %), en onda: frena y arranca suave
-  en cada extremo, **sin tope y sin transparencias ni imagen doble** (sin mezclar fotogramas: el script le quita los
-  repetidos y le pone intermedios con minterpolate). Modelo: `proyectos/2026-12-03-lyric-amanece`.
+**El look aprobado** (en `piezas/planos/letra-ansiedad.js`; el de Diosa Remix: «guarda este look para todos los
+lyrics»; no se cambia salvo que lo pida):
+- Fondo **tal cual**: a color, en su formato original, sin recortar (el video final queda en ese formato), **a su
+  velocidad real y claro**: sin ponerlo lento ni bajarle el brillo («no lo ponga lento ni le baje el brillo, que se vea
+  claro»). Si la canción dura más que el video, sigue en ida y vuelta a la misma velocidad. Solo una sombra muy suave
+  abajo (35 %) para leer la letra. Los fotogramas del video, sin quitar ni repetir (30 fps como mucho).
 - Sin destellos (ni en las palabras ni fotogramas blancos del video), sin latidos ni zoom al ritmo.
-- Marca de agua: «2000 LYRICS» en un círculo chiquito que gira, arriba a la derecha (`#piezas/marca-agua.js`; la
-  pidió en Amanece, para todos sus videos).
-- Letra: Sofia Sans Extra Condensed Black (`letra/`, la más parecida a la foto que mandó: gruesa, estrecha, esquinas
-  algo redondeadas), mayúsculas, blanca `#ffffff` (más clara, lo pidió), sin brillo ni color, 60 px. Una sola línea,
-  abajo al centro, de 3 palabras como mucho; las palabras aparecen una a una cuando se cantan, y la línea va siempre
-  centrada en lo que ya salió (una palabra sola, en el medio; no se queda a un lado). Sin ad-libs. Modelo de la letra:
-  `proyectos/2026-12-02-lyric-la-monda`.
+- Marca de agua: «2000 LYRICS» en un círculo chiquito que gira, arriba a la derecha (`#piezas/marca-agua.js`).
+- Letra: Sofia Sans Extra Condensed Black (`letra/`), mayúsculas, blanca, **84 px**, **con transparencia (70 %)**: dentro
+  de cada letra se ve un poco el video. **Una sola palabra cada vez**, en el centro, cuando se canta; se queda hasta que
+  se canta la siguiente (o 0,8 s si hay pausa) y cambia en seco. Sin ad-libs.
+- Los tiempos de cada palabra (`voz/tiempos.json`): mira que ninguna empiece después de la siguiente; si una sale tarde,
+  la anterior se queda pegada en pantalla (en Diosa Remix pasó con «pa'trá'»).
 - Final: tras la última palabra la letra se va, la música sigue un momento y imagen y música se desvanecen a negro.
 
 ## Promo en celular: «comenta la palabra» (~25 s)
