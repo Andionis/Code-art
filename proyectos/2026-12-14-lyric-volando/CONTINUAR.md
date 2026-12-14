@@ -33,3 +33,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - Fondo: el video que mandó (1080x910).
 - Letra: la que mandó el creador.
 - [x] Borrador v1: revisar/Volando v1 (borrador).mp4
+- [x] Aprobado. Final: salida/2026-12-14-lyric-volando/Mora - Volando (letra).mp4
