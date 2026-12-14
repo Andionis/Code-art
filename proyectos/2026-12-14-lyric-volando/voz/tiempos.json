@@ -1,0 +1,750 @@
+{
+  "firma": "cancion",
+  "duracion": 38.85,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "De to'a esa' noche', de to' eso' gemido'",
+      "clave": "gemido",
+      "inicio": 1.26,
+      "fin": 4.163
+    },
+    {
+      "n": 2,
+      "texto": "Todavía escucho tu vo' cerquita de mi oído",
+      "clave": "cerquita",
+      "inicio": 4.38,
+      "fin": 7.4
+    },
+    {
+      "n": 3,
+      "texto": "Má' alante vive gente, pero no me he movido",
+      "clave": "alante",
+      "inicio": 7.52,
+      "fin": 10.42
+    },
+    {
+      "n": 4,
+      "texto": "Sigo estanca'o, en tus recuerdo' perdío'",
+      "clave": "estancao",
+      "inicio": 10.78,
+      "fin": 13.64
+    },
+    {
+      "n": 5,
+      "texto": "El DM explota'o, pero la' dejo en leído",
+      "clave": "explotao",
+      "inicio": 13.8,
+      "fin": 16.68
+    },
+    {
+      "n": 6,
+      "texto": "Mi' letra' siempre tienen tu nombre y apellido",
+      "clave": "apellido",
+      "inicio": 17.1,
+      "fin": 19.72
+    },
+    {
+      "n": 7,
+      "texto": "Viviendo con mil pregunta', el lápi' sin punta",
+      "clave": "viviendo",
+      "inicio": 19.8,
+      "fin": 23.06
+    },
+    {
+      "n": 8,
+      "texto": "De todo lo que escribo, ma', tú tiene' la culpa",
+      "clave": "escribo",
+      "inicio": 23.28,
+      "fin": 26.14
+    },
+    {
+      "n": 9,
+      "texto": "Llevo año' pagando la misma multa",
+      "clave": "pagando",
+      "inicio": 26.36,
+      "fin": 29.3
+    },
+    {
+      "n": 10,
+      "texto": "Tú ere' ese mal que no sé por qué me gusta",
+      "clave": "gusta",
+      "inicio": 29.5,
+      "fin": 32.44
+    },
+    {
+      "n": 11,
+      "texto": "El no poder olvidarte me frustra",
+      "clave": "olvidarte",
+      "inicio": 32.86,
+      "fin": 35.62
+    },
+    {
+      "n": 12,
+      "texto": "Te lo juro que me frustra",
+      "clave": "frustra",
+      "inicio": 36.94,
+      "fin": 38.8
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "De",
+      "inicio": 1.26,
+      "fin": 1.34,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "to'a",
+      "inicio": 1.46,
+      "fin": 1.764,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "esa'",
+      "inicio": 1.92,
+      "fin": 2.145,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "noche',",
+      "inicio": 2.28,
+      "fin": 2.663,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 2.82,
+      "fin": 2.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "to'",
+      "inicio": 3.059,
+      "fin": 3.172,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "eso'",
+      "inicio": 3.28,
+      "fin": 3.475,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "gemido'",
+      "inicio": 3.58,
+      "fin": 4.163,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Todavía",
+      "inicio": 4.38,
+      "fin": 4.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "escucho",
+      "inicio": 4.84,
+      "fin": 5.3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.38,
+      "fin": 5.5,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "vo'",
+      "inicio": 5.56,
+      "fin": 5.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cerquita",
+      "inicio": 5.94,
+      "fin": 6.48,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 6.52,
+      "fin": 6.62,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 6.68,
+      "fin": 6.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "oído",
+      "inicio": 6.86,
+      "fin": 7.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Má'",
+      "inicio": 7.52,
+      "fin": 7.627,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "alante",
+      "inicio": 7.78,
+      "fin": 8.22,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "vive",
+      "inicio": 8.28,
+      "fin": 8.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "gente,",
+      "inicio": 8.64,
+      "fin": 8.96,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pero",
+      "inicio": 9.08,
+      "fin": 9.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 9.44,
+      "fin": 9.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 9.6,
+      "fin": 9.68,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "he",
+      "inicio": 9.68,
+      "fin": 9.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "movido",
+      "inicio": 9.82,
+      "fin": 10.42,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Sigo",
+      "inicio": 10.78,
+      "fin": 11.06,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "estanca'o,",
+      "inicio": 11.12,
+      "fin": 11.94,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 12.02,
+      "fin": 12.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 12.18,
+      "fin": 12.3,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "recuerdo'",
+      "inicio": 12.38,
+      "fin": 12.824,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "perdío'",
+      "inicio": 12.94,
+      "fin": 13.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "El",
+      "inicio": 13.8,
+      "fin": 13.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "DM",
+      "inicio": 13.98,
+      "fin": 14.34,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "explota'o,",
+      "inicio": 14.38,
+      "fin": 14.96,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "pero",
+      "inicio": 15.16,
+      "fin": 15.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la'",
+      "inicio": 15.48,
+      "fin": 15.573,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "dejo",
+      "inicio": 15.7,
+      "fin": 15.9,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 15.94,
+      "fin": 16.02,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "leído",
+      "inicio": 16.06,
+      "fin": 16.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Mi'",
+      "inicio": 17.1,
+      "fin": 17.18,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "letra'",
+      "inicio": 17.26,
+      "fin": 17.51,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "siempre",
+      "inicio": 17.6,
+      "fin": 17.94,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tienen",
+      "inicio": 18.02,
+      "fin": 18.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 18.4,
+      "fin": 18.52,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "nombre",
+      "inicio": 18.58,
+      "fin": 18.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 18.94,
+      "fin": 19.02,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "apellido",
+      "inicio": 19.06,
+      "fin": 19.72,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Viviendo",
+      "inicio": 19.8,
+      "fin": 20.28,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 20.36,
+      "fin": 20.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.52,
+      "fin": 20.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pregunta',",
+      "inicio": 20.72,
+      "fin": 21.378,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 21.78,
+      "fin": 21.86,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lápi'",
+      "inicio": 21.9,
+      "fin": 22.188,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sin",
+      "inicio": 22.3,
+      "fin": 22.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "punta",
+      "inicio": 22.56,
+      "fin": 23.06,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "De",
+      "inicio": 23.28,
+      "fin": 23.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 23.48,
+      "fin": 23.78,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.84,
+      "fin": 23.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 24,
+      "fin": 24.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "escribo,",
+      "inicio": 24.12,
+      "fin": 24.56,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "ma',",
+      "inicio": 24.64,
+      "fin": 24.74,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 24.82,
+      "fin": 24.94,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tiene'",
+      "inicio": 25,
+      "fin": 25.283,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 25.4,
+      "fin": 25.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "culpa",
+      "inicio": 25.66,
+      "fin": 26.14,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Llevo",
+      "inicio": 26.36,
+      "fin": 26.58,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "año'",
+      "inicio": 26.66,
+      "fin": 26.84,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "pagando",
+      "inicio": 26.96,
+      "fin": 27.66,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "la",
+      "inicio": 28.16,
+      "fin": 28.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "misma",
+      "inicio": 28.34,
+      "fin": 28.7,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "multa",
+      "inicio": 28.78,
+      "fin": 29.3,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Tú",
+      "inicio": 29.5,
+      "fin": 29.58,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ere'",
+      "inicio": 29.64,
+      "fin": 29.775,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 29.94,
+      "fin": 30.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "mal",
+      "inicio": 30.3,
+      "fin": 30.6,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 30.66,
+      "fin": 30.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 30.86,
+      "fin": 30.98,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 31.04,
+      "fin": 31.18,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 31.24,
+      "fin": 31.4,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 31.439,
+      "fin": 31.58,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 31.659,
+      "fin": 31.88,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "gusta",
+      "inicio": 31.96,
+      "fin": 32.44,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 32.86,
+      "fin": 32.96,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 33.02,
+      "fin": 33.14,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "poder",
+      "inicio": 33.24,
+      "fin": 33.96,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "olvidarte",
+      "inicio": 34.06,
+      "fin": 34.68,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "me",
+      "inicio": 34.74,
+      "fin": 34.88,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "frustra",
+      "inicio": 34.96,
+      "fin": 35.62,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Te",
+      "inicio": 36.94,
+      "fin": 37.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 37.12,
+      "fin": 37.28,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "juro",
+      "inicio": 37.36,
+      "fin": 37.64,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 37.7,
+      "fin": 37.82,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 37.88,
+      "fin": 38.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "frustra",
+      "inicio": 38.12,
+      "fin": 38.8,
+      "frase": 12,
+      "clave": true
+    }
+  ]
+}

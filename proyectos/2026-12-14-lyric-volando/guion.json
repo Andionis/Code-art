@@ -1,0 +1,60 @@
+{
+  "titulo": "Lyric video lyric-volando",
+  "idioma": "es",
+  "subtitulos": "no",
+  "frases": [
+    {
+      "texto": "De to'a esa' noche', de to' eso' gemido'",
+      "clave": "gemido"
+    },
+    {
+      "texto": "Todavía escucho tu vo' cerquita de mi oído",
+      "clave": "cerquita"
+    },
+    {
+      "texto": "Má' alante vive gente, pero no me he movido",
+      "clave": "alante"
+    },
+    {
+      "texto": "Sigo estanca'o, en tus recuerdo' perdío'",
+      "clave": "estancao"
+    },
+    {
+      "texto": "El DM explota'o, pero la' dejo en leído",
+      "clave": "explotao"
+    },
+    {
+      "texto": "Mi' letra' siempre tienen tu nombre y apellido",
+      "clave": "apellido"
+    },
+    {
+      "texto": "Viviendo con mil pregunta', el lápi' sin punta",
+      "clave": "viviendo"
+    },
+    {
+      "texto": "De todo lo que escribo, ma', tú tiene' la culpa",
+      "clave": "escribo"
+    },
+    {
+      "texto": "Llevo año' pagando la misma multa",
+      "clave": "pagando"
+    },
+    {
+      "texto": "Tú ere' ese mal que no sé por qué me gusta",
+      "clave": "gusta"
+    },
+    {
+      "texto": "El no poder olvidarte me frustra",
+      "clave": "olvidarte"
+    },
+    {
+      "texto": "Te lo juro que me frustra",
+      "clave": "frustra"
+    }
+  ],
+  "lyric": {
+    "bn": false,
+    "funde": 38.68,
+    "marca": false
+  }
+}
