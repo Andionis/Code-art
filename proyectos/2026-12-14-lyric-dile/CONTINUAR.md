@@ -38,3 +38,4 @@ Abre una conversación nueva en la carpeta CODE ART y escribe: **«continúa el 
 - [x] Borrador v3 (pidió «las letras ponlas normal sin opacidad»): letra blanca sólida (sin el 70 %), en video/planos/01-letra.js.
 - [x] Borrador v4 (pidió «el fondo un poco azulejo y un poco oscuro, solo un poco»): velo #b9c9e8 en multiply sobre el fondo, en video/planos/01-letra.js.
 - [x] Borrador v5 («un poco más»): velo más azul y oscuro, #9fb3e0.
+- [x] Aprobado v5. Final: salida/2026-12-14-lyric-dile/Anuel AA - Dile (letra).mp4
